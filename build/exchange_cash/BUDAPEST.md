@@ -1,6 +1,6 @@
 # Budapest Stock Exchange
 
-Trades, quotes and bars from the Budapest Stock Exchange (BÉT), Hungary’s stock exchange, with history from January 2014. It includes the regulated market, the BETa market (where foreign stocks already listed elsewhere in the EU trade in forints) and the Xtend market for smaller companies. Covered stocks include constituents of the BUX index.
+Trades, quotes and bars from the Budapest Stock Exchange (B?T), Hungary’s stock exchange, with history from January 2014. It includes the regulated market, the BETa market (where foreign stocks already listed elsewhere in the EU trade in forints) and the Xtend market for smaller companies. Covered stocks include constituents of the BUX index.
 
 * Country: Hungary [HU]
 * Mkt Hours: 08:00-17:00
@@ -29,16 +29,16 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| Bond               |             52 | 1.02%        |
-| Corporate Bond     |            352 | 6.91%        |
-| ETF                |             42 | 0.82%        |
-| Equity             |             91 | 1.79%        |
-| Future             |            861 | 16.89%       |
-| Government Bond    |             49 | 0.96%        |
+| Bond               |             52 | 1.03%        |
+| Corporate Bond     |            349 | 6.93%        |
+| ETF                |             42 | 0.83%        |
+| Equity             |             91 | 1.81%        |
+| Future             |            811 | 16.1%        |
+| Government Bond    |             48 | 0.95%        |
 | Investment Fund    |             10 | 0.2%         |
-| Option             |           3315 | 65.04%       |
-| Structured Product |            325 | 6.38%        |
-| Total              |           5097 | 100%         |
+| Option             |           3321 | 65.93%       |
+| Structured Product |            313 | 6.21%        |
+| Total              |           5037 | 100%         |
 
 
 Consists of 3 Databases

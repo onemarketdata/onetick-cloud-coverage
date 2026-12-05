@@ -30,12 +30,12 @@ Includes the following coverage:
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
 | Bond            |              1 | 0.11%        |
-| ETC             |            140 | 15.38%       |
-| ETF             |            466 | 51.21%       |
-| Equity          |            301 | 33.08%       |
+| ETC             |            141 | 15.51%       |
+| ETF             |            465 | 51.16%       |
+| Equity          |            300 | 33.0%        |
 | Preferred Stock |              1 | 0.11%        |
 | Unknown         |              1 | 0.11%        |
-| Total           |            910 | 100%         |
+| Total           |            909 | 100%         |
 
 
 Consists of 3 Databases

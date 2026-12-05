@@ -8,14 +8,14 @@ The last 10 Market Holidays are listed
 
 | Activity Name     | Time Zone   | Start Date   | End Date   | Start Time   | End Time   |
 |-------------------|-------------|--------------|------------|--------------|------------|
+| Full Holiday      | Europe/Rome | 2026-12-31   | 2026-12-31 | 00:00        | 24:00      |
 | Non Trading Hours | Europe/Rome | 2026-12-30   | 2026-12-30 | 18:00        | 18:00      |
 | Non Trading Hours | Europe/Rome | 2026-12-29   | 2026-12-29 | 18:00        | 18:00      |
 | Non Trading Hours | Europe/Rome | 2026-12-28   | 2026-12-28 | 18:00        | 18:00      |
+| Full Holiday      | Europe/Rome | 2026-12-25   | 2026-12-25 | 00:00        | 24:00      |
+| Full Holiday      | Europe/Rome | 2026-12-24   | 2026-12-24 | 00:00        | 24:00      |
 | Non Trading Hours | Europe/Rome | 2026-12-23   | 2026-12-23 | 18:00        | 18:00      |
 | Non Trading Hours | Europe/Rome | 2026-12-22   | 2026-12-22 | 18:00        | 18:00      |
 | Non Trading Hours | Europe/Rome | 2026-12-21   | 2026-12-21 | 18:00        | 18:00      |
 | Non Trading Hours | Europe/Rome | 2026-12-08   | 2026-12-08 | 18:00        | 18:00      |
-| Non Trading Hours | Europe/Rome | 2026-12-07   | 2026-12-07 | 18:00        | 18:00      |
-| Non Trading Hours | Europe/Rome | 2026-08-28   | 2026-08-28 | 18:00        | 18:00      |
-| Non Trading Hours | Europe/Rome | 2026-08-27   | 2026-08-27 | 18:00        | 18:00      |
 

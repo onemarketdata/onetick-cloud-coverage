@@ -1,6 +1,6 @@
 # Vienna Stock Exchange
 
-Trades, quotes, bars and book depth, with real-time data, from the Vienna Stock Exchange (Wiener Börse), Austria’s stock exchange, with history from June 2012, covering its prime, standard, direct and global market segments. Covered stocks include ATX constituents, and Wiener Börse also calculates Central and Eastern European indices such as CECE; index values are in VIENNA_IDX.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
+Trades, quotes, bars and book depth, with real-time data, from the Vienna Stock Exchange (Wiener B?rse), Austria’s stock exchange, with history from June 2012, covering its prime, standard, direct and global market segments. Covered stocks include ATX constituents, and Wiener B?rse also calculates Central and Eastern European indices such as CECE; index values are in VIENNA_IDX.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
 
 * Country: Austria [AT]
 * Mkt Hours: 08:00-17:00
@@ -29,17 +29,17 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| Bond               |          37008 | 80.95%       |
-| Convertible Bond   |            303 | 0.66%        |
+| Bond               |          34375 | 79.55%       |
+| Convertible Bond   |            301 | 0.7%         |
 | Depository Receipt |             23 | 0.05%        |
-| ETF                |            384 | 0.84%        |
-| Equity             |           1135 | 2.48%        |
+| ETF                |            384 | 0.89%        |
+| Equity             |           1157 | 2.68%        |
 | Investment Fund    |              9 | 0.02%        |
-| Municipal Bond     |             48 | 0.1%         |
+| Municipal Bond     |             48 | 0.11%        |
 | Preferred Stock    |             14 | 0.03%        |
-| Structured Product |           6791 | 14.85%       |
+| Structured Product |           6898 | 15.96%       |
 | Unknown            |              1 | 0.0%         |
-| Total              |          45716 | 100%         |
+| Total              |          43210 | 100%         |
 
 
 Consists of 4 Databases

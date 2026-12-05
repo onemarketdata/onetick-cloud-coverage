@@ -29,18 +29,19 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| ETF             |             21 | 1.71%        |
-| Equity          |            413 | 33.71%       |
-| Index           |              1 | 0.08%        |
-| Mutual Fund     |              4 | 0.33%        |
-| Warrant         |            786 | 64.16%       |
-| Total           |           1225 | 100%         |
+| ETF             |             22 | 1.56%        |
+| Equity          |            419 | 29.67%       |
+| Index           |              1 | 0.07%        |
+| Mutual Fund     |              4 | 0.28%        |
+| Warrant         |            966 | 68.41%       |
+| Total           |           1412 | 100%         |
 
 
-Consists of 2 Databases
+Consists of 3 Databases
 
 * `HO_CHI_MINH`  - Tick Data
 * `HO_CHI_MINH_BARS`  - 1 Minute Bars
+* `HO_CHI_MINH_DAILY`  - End of Day Metrics
 
 
 
@@ -49,6 +50,7 @@ Consists of 2 Databases
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * IDX - Index values
 * LULD - Limit Up / Limit Down price levels
 * MKT - Market phase / instrument status information
@@ -64,10 +66,22 @@ Database includes the following tick types:
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * MKT - Market phase / instrument status information
 * QTE_1M - 1-minute quote bars
 * TRD_1D - Daily trade bars
 * TRD_1M - 1-minute trade bars
 * VWAP_1H - 1-hour VWAP bars
+
+
+
+
+
+## HO_CHI_MINH_DAILY
+
+Database includes the following tick types:
+
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
+* STAT - Static data, e.g. ISIN, description, security type
 
 

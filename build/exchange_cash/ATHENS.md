@@ -29,10 +29,10 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| Bond               |             63 | 29.17%       |
+| Bond               |             62 | 28.7%        |
 | Depository Receipt |              1 | 0.46%        |
 | ETF                |              1 | 0.46%        |
-| Equity             |            149 | 68.98%       |
+| Equity             |            150 | 69.44%       |
 | Preferred Stock    |              2 | 0.93%        |
 | Total              |            216 | 100%         |
 

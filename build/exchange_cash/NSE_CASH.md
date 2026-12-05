@@ -29,13 +29,14 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Total           |           2160 | 100%         |
+| Total           |           2190 | 100%         |
 
 
-Consists of 2 Databases
+Consists of 3 Databases
 
 * `NSE_CASH`  - Tick Data
 * `NSE_CASH_BARS`  - 1 Minute Bars
+* `NSE_CASH_DAILY`  - End of Day Metrics
 
 
 
@@ -63,5 +64,15 @@ Database includes the following tick types:
 * TRD_1D - Daily trade bars
 * TRD_1M - 1-minute trade bars
 * VWAP_1H - 1-hour VWAP bars
+
+
+
+
+
+## NSE_CASH_DAILY
+
+Database includes the following tick types:
+
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 
 

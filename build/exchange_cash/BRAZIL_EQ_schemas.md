@@ -9,6 +9,7 @@ Trades, quotes and bars for B3’s equities segment (formerly Bovespa), Brazil�
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * IDX - Index values
 * IND - Indicative pricing, e.g. indicative auction prices and imbalance
 * MKT - Market phase / instrument status information
@@ -18,6 +19,34 @@ Database includes the following tick types:
 * TRD_ODD_LOT - Trades from the odd lot book
 
 
+
+### BRAZIL_EQ - DAY
+
+Daily price and statistical data, e.g. closing price, settlement price, open interest
+
+#### BRAZIL_EQ - DAY Table Schema
+
+| Field                  | Data Type   | Description                                                                                                                                                                                                                            |
+|------------------------|-------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| SYMBOL_NAME            | string      | Symbol Name (Exchange Symbol for Equities & ETFs, and Starting with Exchange Product Code for Derivative Markets followed by expiry and strike as appropriate)                                                                         |
+| TIMESTAMP              | nsectime    | Event Timestamp (typically at a nano-second resolution)                                                                                                                                                                                |
+| VENUE_ID               | string[4]   | Venue to which the tick relates. Typically a MIC.                                                                                                                                                                                      |
+| OPEN                   | double      | Open price for the current trading day                                                                                                                                                                                                 |
+| HIGH                   | double      | DAY: High price for the current trading day  TRD_1M: Price of the highest-priced eligible trade in the current bar interval                                                                                                            |
+| LOW                    | double      | DAY: Low price for the current trading day.  TRD_1M: Price of the lowest-priced eligible trade in the current bar interval                                                                                                             |
+| CLOSE                  | double      | Closing price                                                                                                                                                                                                                          |
+| VOLUME                 | long        | DAY: Total volume traded on the current trading day  TRD_1M, VWAP_1H: Total volume of eligible trades in the current bar interval                                                                                                      |
+| TRADE_COUNT            | long        | Number of trades on the current trading day                                                                                                                                                                                            |
+| TRADE_VALUE            | double      | Total monetary value traded on the current trading day.  Note: The value will typically be rounded to the nearest integer.                                                                                                             |
+| VWAP                   | double      | Volume-weighted average price                                                                                                                                                                                                          |
+| VOLUME_LIT             | long        | Volume traded in a lit orderbook                                                                                                                                                                                                       |
+| VOLUME_DARK            | long        | Volume traded in a dark orderbook                                                                                                                                                                                                      |
+| OFF_BOOK_VOLUME        | long        | Total volume traded off-book                                                                                                                                                                                                           |
+| VOLUME_CONTINUOUS      | long        | Volume traded in the main orderbook during continuous trading                                                                                                                                                                          |
+| VOLUME_AUCTION         | long        | Volume traded during auctions. Includes all auction types.                                                                                                                                                                             |
+| VOLUME_OPENING_AUCTION | long        | Volume of the Opening Auction                                                                                                                                                                                                          |
+| VOLUME_CLOSING_AUCTION | long        | Volume of the Closing Auction                                                                                                                                                                                                          |
+| OMDSEQ                 | uint        | Sequence number allowing ticks of different types at the same timestamp to be sorted into the correct chronological order.  e.g. if a trade and a quote have the same timestamp, the one with the lower value of OMDSEQ arrived first. |
 
 ### BRAZIL_EQ - IDX
 
@@ -160,6 +189,7 @@ Trades from the odd lot book
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * MKT - Market phase / instrument status information
 * QTE_1M - 1-minute quote bars
 * TRD_1D - Daily trade bars
@@ -167,6 +197,33 @@ Database includes the following tick types:
 * VWAP_1H - 1-hour VWAP bars
 
 
+
+### BRAZIL_EQ_BARS - DAY
+
+Daily price and statistical data, e.g. closing price, settlement price, open interest
+
+#### BRAZIL_EQ_BARS - DAY Table Schema
+
+| Field                  | Data Type   | Description                                                                                                                                                                                                                            |
+|------------------------|-------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| SYMBOL_NAME            | string      | Symbol Name (Exchange Symbol for Equities & ETFs, and Starting with Exchange Product Code for Derivative Markets followed by expiry and strike as appropriate)                                                                         |
+| TIMESTAMP              | nsectime    | Event Timestamp (typically at a nano-second resolution)                                                                                                                                                                                |
+| OPEN                   | double      | Open price for the current trading day                                                                                                                                                                                                 |
+| HIGH                   | double      | DAY: High price for the current trading day  TRD_1M: Price of the highest-priced eligible trade in the current bar interval                                                                                                            |
+| LOW                    | double      | DAY: Low price for the current trading day.  TRD_1M: Price of the lowest-priced eligible trade in the current bar interval                                                                                                             |
+| CLOSE                  | double      | Closing price                                                                                                                                                                                                                          |
+| VOLUME                 | long        | DAY: Total volume traded on the current trading day  TRD_1M, VWAP_1H: Total volume of eligible trades in the current bar interval                                                                                                      |
+| TRADE_COUNT            | long        | Number of trades on the current trading day                                                                                                                                                                                            |
+| TRADE_VALUE            | double      | Total monetary value traded on the current trading day.  Note: The value will typically be rounded to the nearest integer.                                                                                                             |
+| VWAP                   | double      | Volume-weighted average price                                                                                                                                                                                                          |
+| VOLUME_LIT             | long        | Volume traded in a lit orderbook                                                                                                                                                                                                       |
+| VOLUME_DARK            | long        | Volume traded in a dark orderbook                                                                                                                                                                                                      |
+| OFF_BOOK_VOLUME        | long        | Total volume traded off-book                                                                                                                                                                                                           |
+| VOLUME_CONTINUOUS      | long        | Volume traded in the main orderbook during continuous trading                                                                                                                                                                          |
+| VOLUME_AUCTION         | long        | Volume traded during auctions. Includes all auction types.                                                                                                                                                                             |
+| VOLUME_OPENING_AUCTION | long        | Volume of the Opening Auction                                                                                                                                                                                                          |
+| VOLUME_CLOSING_AUCTION | long        | Volume of the Closing Auction                                                                                                                                                                                                          |
+| OMDSEQ                 | uint        | Sequence number allowing ticks of different types at the same timestamp to be sorted into the correct chronological order.  e.g. if a trade and a quote have the same timestamp, the one with the lower value of OMDSEQ arrived first. |
 
 ### BRAZIL_EQ_BARS - MKT
 
@@ -307,3 +364,73 @@ Daily trade bars
 | CURRENCY    | string[64]  | Currency in which the instrument’s price is expressed (or nominal currency for bonds traded as a % of nominal).                                                                                                                        |
 | CLOUD_DB    | string[32]  | In composite DBs: Identifies the source database for each tick.  In bars DBs: Identifies the database containing the tick data used to calculate the bars.                                                                             |
 | OMDSEQ      | uint        | Sequence number allowing ticks of different types at the same timestamp to be sorted into the correct chronological order.  e.g. if a trade and a quote have the same timestamp, the one with the lower value of OMDSEQ arrived first. |
+
+
+
+## BRAZIL_EQ_DAILY
+
+Database includes the following tick types:
+
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
+* STAT - Static data, e.g. ISIN, description, security type
+
+
+
+### BRAZIL_EQ_DAILY - DAY
+
+Daily price and statistical data, e.g. closing price, settlement price, open interest
+
+#### BRAZIL_EQ_DAILY - DAY Table Schema
+
+| Field                  | Data Type   | Description                                                                                                                                                                                                                            |
+|------------------------|-------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| SYMBOL_NAME            | string      | Symbol Name (Exchange Symbol for Equities & ETFs, and Starting with Exchange Product Code for Derivative Markets followed by expiry and strike as appropriate)                                                                         |
+| TIMESTAMP              | nsectime    | Event Timestamp (typically at a nano-second resolution)                                                                                                                                                                                |
+| OPEN                   | double      | Open price for the current trading day                                                                                                                                                                                                 |
+| HIGH                   | double      | DAY: High price for the current trading day  TRD_1M: Price of the highest-priced eligible trade in the current bar interval                                                                                                            |
+| LOW                    | double      | DAY: Low price for the current trading day.  TRD_1M: Price of the lowest-priced eligible trade in the current bar interval                                                                                                             |
+| CLOSE                  | double      | Closing price                                                                                                                                                                                                                          |
+| VOLUME                 | long        | DAY: Total volume traded on the current trading day  TRD_1M, VWAP_1H: Total volume of eligible trades in the current bar interval                                                                                                      |
+| TRADE_COUNT            | long        | Number of trades on the current trading day                                                                                                                                                                                            |
+| TRADE_VALUE            | double      | Total monetary value traded on the current trading day.  Note: The value will typically be rounded to the nearest integer.                                                                                                             |
+| VWAP                   | double      | Volume-weighted average price                                                                                                                                                                                                          |
+| VOLUME_LIT             | long        | Volume traded in a lit orderbook                                                                                                                                                                                                       |
+| VOLUME_DARK            | long        | Volume traded in a dark orderbook                                                                                                                                                                                                      |
+| OFF_BOOK_VOLUME        | long        | Total volume traded off-book                                                                                                                                                                                                           |
+| VOLUME_CONTINUOUS      | long        | Volume traded in the main orderbook during continuous trading                                                                                                                                                                          |
+| VOLUME_AUCTION         | long        | Volume traded during auctions. Includes all auction types.                                                                                                                                                                             |
+| VOLUME_OPENING_AUCTION | long        | Volume of the Opening Auction                                                                                                                                                                                                          |
+| VOLUME_CLOSING_AUCTION | long        | Volume of the Closing Auction                                                                                                                                                                                                          |
+| OMDSEQ                 | uint        | Sequence number allowing ticks of different types at the same timestamp to be sorted into the correct chronological order.  e.g. if a trade and a quote have the same timestamp, the one with the lower value of OMDSEQ arrived first. |
+
+### BRAZIL_EQ_DAILY - STAT
+
+Static data, e.g. ISIN, description, security type
+
+#### BRAZIL_EQ_DAILY - STAT Table Schema
+
+| Field             | Data Type   | Description                                                                                                                                                                                                                            |
+|-------------------|-------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| SYMBOL_NAME       | string      | Symbol Name (Exchange Symbol for Equities & ETFs, and Starting with Exchange Product Code for Derivative Markets followed by expiry and strike as appropriate)                                                                         |
+| TIMESTAMP         | nsectime    | Event Timestamp (typically at a nano-second resolution)                                                                                                                                                                                |
+| NAME              | string[120] | Description of the instrument                                                                                                                                                                                                          |
+| ISIN              | string[12]  | ISIN code                                                                                                                                                                                                                              |
+| SEDOL             | string[7]   | SEDOL code                                                                                                                                                                                                                             |
+| EXCH_SYMBOL       | string[20]  | Ticker symbol specified by the exchange                                                                                                                                                                                                |
+| RTS_SYMBOL        | string[32]  | Ticker symbol used by ICE Data Services                                                                                                                                                                                                |
+| BBG_TICKER        | string[40]  | Bloomberg ticker symbol                                                                                                                                                                                                                |
+| FIGI              | string[12]  | Financial Instrument Global Identifier, identifying an individual instrument traded on a specific venue                                                                                                                                |
+| COMPOSITE_FIGI    | string[12]  | Country-composite FIGI, identifying a security across all venues in a particular country                                                                                                                                               |
+| UNDERLYING_SYMBOL | string[40]  | Symbol of the underlying instrument                                                                                                                                                                                                    |
+| MIC               | string[4]   | Market Identifier Code (MIC, ISO 10383) identifying the market on which the instrument is traded                                                                                                                                       |
+| OPERATING_MIC     | string[4]   | Market Identifier Code (MIC, ISO 10383) of the exchange that operates the market on which the instrument is traded                                                                                                                     |
+| SEC_TYPE          | string[25]  | Security type, e.g. Equity, ETF, Future                                                                                                                                                                                                |
+| CURRENCY          | string[3]   | Currency in which the instrument’s price is expressed (or nominal currency for bonds traded as a % of nominal).                                                                                                                        |
+| LOT_SIZE          | double      | All standard order sizes must be an integer multiple of the Lot Size                                                                                                                                                                   |
+| CONTRACT_SIZE     | double      | Indicates a derivative’s underlying quantity                                                                                                                                                                                           |
+| EXPIRATION_DATE   | string[8]   | Date when a derivative expires (YYYYMMDD)                                                                                                                                                                                              |
+| STRIKE_PRICE      | double      | Exercise price for options / warrants                                                                                                                                                                                                  |
+| EXERCISE_TYPE     | string[1]   | Option exercise type (A - American, E - European, B - Bermudan, S - Asian)                                                                                                                                                             |
+| TICK_SIZE_TYPE    | string[8]   | Indicates the type of tick size carried by TICK_SIZE. Values are Static or Variable.                                                                                                                                                   |
+| TICK_SIZE         | string[100] | Tick size / minimum price increment. All order prices must be a multiple of the tick size.                                                                                                                                             |
+| OMDSEQ            | uint        | Sequence number allowing ticks of different types at the same timestamp to be sorted into the correct chronological order.  e.g. if a trade and a quote have the same timestamp, the one with the lower value of OMDSEQ arrived first. |

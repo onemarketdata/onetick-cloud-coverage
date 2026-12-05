@@ -8,5 +8,5 @@ Trading Hours are divided into multiple sessions
 
 | Session Name   | Time Zone   | Start Time   | End Time   |
 |----------------|-------------|--------------|------------|
-| MARKET         | Asia/Kuwait | 09:00        | 13:00      |
+| MARKET         | Asia/Kuwait | 09:00        | 13:15      |
 

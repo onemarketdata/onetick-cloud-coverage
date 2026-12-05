@@ -29,13 +29,13 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| Depository Receipt |              2 | 0.46%        |
-| ETF                |              2 | 0.46%        |
-| Equity             |            289 | 67.05%       |
-| Preferred Stock    |             98 | 22.74%       |
-| Unknown            |             39 | 9.05%        |
-| Warrant            |              1 | 0.23%        |
-| Total              |            431 | 100%         |
+| Depository Receipt |              2 | 0.47%        |
+| ETF                |              1 | 0.24%        |
+| Equity             |            287 | 67.53%       |
+| Preferred Stock    |             98 | 23.06%       |
+| Unknown            |             36 | 8.47%        |
+| Warrant            |              1 | 0.24%        |
+| Total              |            425 | 100%         |
 
 
 Consists of 3 Databases
@@ -51,6 +51,7 @@ Consists of 3 Databases
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * QTE - Best bid / offer quotes
 * QTE_ODD_LOT - BBO quotes from the Odd Lot book, for exchanges that have a separate order book for odd lots
 * STAT - Static data, e.g. ISIN, description, security type
@@ -64,6 +65,7 @@ Database includes the following tick types:
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * QTE_1M - 1-minute quote bars
 * TRD_1D - Daily trade bars
 * TRD_1M - 1-minute trade bars
@@ -77,6 +79,7 @@ Database includes the following tick types:
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * STAT - Static data, e.g. ISIN, description, security type
 
 

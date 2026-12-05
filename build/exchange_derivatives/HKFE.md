@@ -29,15 +29,16 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Future          |           1181 | 42.74%       |
-| Futures Spread  |           1582 | 57.26%       |
-| Total           |           2763 | 100%         |
+| Future          |           1228 | 45.57%       |
+| Futures Spread  |           1467 | 54.43%       |
+| Total           |           2695 | 100%         |
 
 
-Consists of 2 Databases
+Consists of 3 Databases
 
 * `HKFE`  - Tick Data
 * `HKFE_BARS`  - 1 Minute Bars
+* `HKFE_DAILY`  - End of Day Metrics
 
 
 
@@ -49,6 +50,7 @@ Database includes the following tick types:
 * MKT - Market phase / instrument status information
 * QTE - Best bid / offer quotes
 * STAT - Static data, e.g. ISIN, description, security type
+* TRD - Trades
 
 
 
@@ -60,5 +62,17 @@ Database includes the following tick types:
 
 * MKT - Market phase / instrument status information
 * QTE_1M - 1-minute quote bars
+* TRD_1M - 1-minute trade bars
+* VWAP_1H - 1-hour VWAP bars
+
+
+
+
+
+## HKFE_DAILY
+
+Database includes the following tick types:
+
+* STAT - Static data, e.g. ISIN, description, security type
 
 

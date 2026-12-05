@@ -29,9 +29,9 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Future          |            243 | 16.98%       |
-| Futures Spread  |           1188 | 83.02%       |
-| Total           |           1431 | 100%         |
+| Future          |            247 | 17.14%       |
+| Futures Spread  |           1194 | 82.86%       |
+| Total           |           1441 | 100%         |
 
 
 Consists of 3 Databases

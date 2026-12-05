@@ -32,11 +32,11 @@ Includes the following coverage:
 | Debenture       |              1 | 0.13%        |
 | ETF             |              1 | 0.13%        |
 | ETN             |              1 | 0.13%        |
-| Equity          |            739 | 98.4%        |
+| Equity          |            734 | 98.39%       |
 | Preferred Stock |              2 | 0.27%        |
 | Unknown         |              1 | 0.13%        |
 | Warrant         |              6 | 0.8%         |
-| Total           |            751 | 100%         |
+| Total           |            746 | 100%         |
 
 
 Consists of 2 Databases

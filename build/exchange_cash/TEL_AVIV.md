@@ -29,22 +29,23 @@ Includes the following coverage:
 
 | Security Type    |   # of Symbols | % of Total   |
 |------------------|----------------|--------------|
-| Bond             |            138 | 1.23%        |
-| Commercial Paper |             35 | 0.31%        |
+| Bond             |            144 | 1.24%        |
+| Commercial Paper |             39 | 0.33%        |
 | Commodity        |              1 | 0.01%        |
-| Convertible Bond |             33 | 0.29%        |
-| Corporate Bond   |            832 | 7.43%        |
-| ETF              |            509 | 4.54%        |
-| Equity           |            562 | 5.02%        |
+| Convertible Bond |             33 | 0.28%        |
+| Corporate Bond   |            841 | 7.22%        |
+| ETF              |            521 | 4.47%        |
+| Equity           |            557 | 4.78%        |
 | FX               |             14 | 0.12%        |
-| Future           |             12 | 0.11%        |
-| Government Bond  |             34 | 0.3%         |
-| Index            |            129 | 1.15%        |
-| Option           |           8809 | 78.64%       |
-| Treasury Bill    |             13 | 0.12%        |
-| Unknown          |              4 | 0.04%        |
-| Warrant          |             76 | 0.68%        |
-| Total            |          11201 | 100%         |
+| Future           |             12 | 0.1%         |
+| Government Bond  |             37 | 0.32%        |
+| Index            |            129 | 1.11%        |
+| Option           |           9229 | 79.21%       |
+| Right            |              2 | 0.02%        |
+| Treasury Bill    |             13 | 0.11%        |
+| Unknown          |              3 | 0.03%        |
+| Warrant          |             77 | 0.66%        |
+| Total            |          11652 | 100%         |
 
 
 Consists of 3 Databases

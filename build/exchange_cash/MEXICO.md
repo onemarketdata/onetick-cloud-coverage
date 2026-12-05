@@ -29,18 +29,19 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| ETF             |           1699 | 17.25%       |
-| Equity          |           2699 | 27.4%        |
-| Mutual Fund     |           4095 | 41.58%       |
-| Unknown         |             34 | 0.35%        |
-| Warrant         |           1322 | 13.42%       |
-| Total           |           9849 | 100%         |
+| ETF             |           1724 | 17.2%        |
+| Equity          |           2689 | 26.82%       |
+| Mutual Fund     |           4120 | 41.1%        |
+| Unknown         |             31 | 0.31%        |
+| Warrant         |           1461 | 14.57%       |
+| Total           |          10025 | 100%         |
 
 
-Consists of 2 Databases
+Consists of 3 Databases
 
 * `MEXICO`  - Tick Data
 * `MEXICO_BARS`  - 1 Minute Bars
+* `MEXICO_DAILY`  - End of Day Metrics
 
 
 
@@ -49,6 +50,7 @@ Consists of 2 Databases
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * IND - Indicative pricing, e.g. indicative auction prices and imbalance
 * MKT - Market phase / instrument status information
 * QTE - Best bid / offer quotes
@@ -63,10 +65,22 @@ Database includes the following tick types:
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * MKT - Market phase / instrument status information
 * QTE_1M - 1-minute quote bars
 * TRD_1D - Daily trade bars
 * TRD_1M - 1-minute trade bars
 * VWAP_1H - 1-hour VWAP bars
+
+
+
+
+
+## MEXICO_DAILY
+
+Database includes the following tick types:
+
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
+* STAT - Static data, e.g. ISIN, description, security type
 
 

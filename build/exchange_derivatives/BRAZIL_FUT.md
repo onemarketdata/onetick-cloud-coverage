@@ -30,12 +30,12 @@ Includes the following coverage:
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
 | Commodity       |              2 | 0.02%        |
-| FRA             |             86 | 0.88%        |
+| FRA             |             82 | 0.86%        |
 | Forward         |              2 | 0.02%        |
-| Future          |            661 | 6.78%        |
-| Futures Spread  |           1142 | 11.71%       |
-| Option          |           7861 | 80.59%       |
-| Total           |           9754 | 100%         |
+| Future          |            661 | 6.94%        |
+| Futures Spread  |           1084 | 11.38%       |
+| Option          |           7696 | 80.78%       |
+| Total           |           9527 | 100%         |
 
 
 Consists of 3 Databases

@@ -2695,8 +2695,34 @@ CFE	TRADE_TYPE	14	Spread trade
 CFE	TRADE_TYPE	17	Trade cancellation
 CFE	TRADE_TYPE	22	Block trade
 CFE	TRADE_TYPE	23	Exchange of contract for related position (ECRP)
+CFE	TRADE_TYPE	25	Inter-market spread trade
 CFE	TRADE_TYPE	4	Late reported (in correct sequence)
 CFE	TRADE_TYPE	5	Opening trade
+CIX	AGGRESSOR_SIDE	""	Undefined (e.g. off-book trades, auction trades)
+CIX	AGGRESSOR_SIDE	B	Buy
+CIX	AGGRESSOR_SIDE	S	Sell
+CIX	TRADE_TYPE	""	Regular trade
+CIX	TRADE_TYPE	H	Execution against hidden liquidity
+CIX	ODD_LOT	Y	Odd lot
+CIX	ODD_LOT	""	Board lot
+CIX	BYPASS	""	Not a bypass trade
+CIX	SPECIAL_TERMS	""	No special terms (standard settlement)
+CIX	TRADE_PERIOD	-	Regular trading
+CIX	BOOK_TYPE	0	Lit order book
+CIX	BOOK_TYPE	2	Dark book
+CIX	BOOK_TYPE	3	Odd lot book
+CIX	MKT_PHASE	C	End of day
+CIX	MKT_PHASE	E	End of trading
+CIX	MKT_PHASE	H	Halted
+CIX	MKT_PHASE	O	Start of day
+CIX	MKT_PHASE	Q	Start of trading
+CIX	MKT_PHASE	S	Accepting orders
+CIX	UPDATE_TYPE	A	Add
+CIX	UPDATE_TYPE	D	Delete
+CIX	UPDATE_TYPE	F	Fill
+CIX	UPDATE_TYPE	M	Modify
+CIX	UPDATE_TYPE	P	Partial fill
+CIX	ORDER_TYPE	L	Limit order
 CME	AGGRESSOR_SIDE	""	Undefined (e.g. auction trades, implied trades, off-book trades)
 CME	AGGRESSOR_SIDE	B	Buy
 CME	AGGRESSOR_SIDE	S	Sell
@@ -12565,7 +12591,7 @@ US_COMP	REASON_CODE	""	Unspecified
 US_COMP	REASON_CODE	1	Market-wide circuit breaker (MWCB) level 1 breached
 US_COMP	REASON_CODE	2	MWCB level 2 breached
 US_COMP	REASON_CODE	3	MWCB level 3 breached
-US_COMP	REASON_CODE	A	Additional information requested
+US_COMP	REASON_CODE	A	SIP outage, material SIP latency or extraordinary market activity
 US_COMP	REASON_CODE	C	Regulatory concern
 US_COMP	REASON_CODE	C11	Halt concluded by other regulatory authority, quotation / trading to resume
 US_COMP	REASON_CODE	C3	Issuer news not forthcoming, quotation / trading to resume
@@ -12573,7 +12599,7 @@ US_COMP	REASON_CODE	C4	Listing requirements met, quotation / trading to resume
 US_COMP	REASON_CODE	C9	Filings met, quotation / trading to resume
 US_COMP	REASON_CODE	D	News dissemination
 US_COMP	REASON_CODE	E	Merger effective
-US_COMP	REASON_CODE	F	ETF component prices not available
+US_COMP	REASON_CODE	F	ETF intraday indicative value / ETF component prices not available
 US_COMP	REASON_CODE	H10	SEC trading suspension
 US_COMP	REASON_CODE	H11	Regulatory concern
 US_COMP	REASON_CODE	H4	Non-compliance with listing requirements

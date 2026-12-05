@@ -3,7 +3,7 @@
 Opening and closing cross imbalance data (Net Order Imbalance Indicator, NOII) for the Nasdaq Stock Market, with history from January 2020 and real-time data available. Messages report paired shares, imbalance quantity and side, and near and far indicative clearing prices ahead of the Nasdaq Opening and Closing Crosses, which set official opening and closing prices for Nasdaq-listed stocks.
 
 * Country: USA United States [US]
-* Mkt Hours: 09:30-16:00
+* Mkt Hours: 21:00-20:00
 * Time Zone: America/New_York
 * Start Date: 20200102
 * Real Time Available: Yes
@@ -29,7 +29,7 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Total           |            372 | 100%         |
+| Total           |          13336 | 100%         |
 
 
 Consists of 1 Databases

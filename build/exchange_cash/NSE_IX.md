@@ -29,10 +29,10 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| Depository Receipt |             51 | 83.61%       |
-| Future             |              4 | 6.56%        |
-| Futures Spread     |              6 | 9.84%        |
-| Total              |             61 | 100%         |
+| Depository Receipt |             51 | 86.44%       |
+| Future             |              4 | 6.78%        |
+| Futures Spread     |              4 | 6.78%        |
+| Total              |             59 | 100%         |
 
 
 Consists of 3 Databases

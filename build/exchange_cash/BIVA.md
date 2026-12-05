@@ -30,12 +30,12 @@ Includes the following coverage:
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
 | Bond            |              8 | 0.14%        |
-| ETF             |             12 | 0.21%        |
-| Equity          |           3980 | 69.22%       |
-| Fund            |            393 | 6.83%        |
-| REIT            |             35 | 0.61%        |
-| Warrant         |           1322 | 22.99%       |
-| Total           |           5750 | 100%         |
+| ETF             |             12 | 0.2%         |
+| Equity          |           3991 | 67.67%       |
+| Fund            |            393 | 6.66%        |
+| REIT            |             36 | 0.61%        |
+| Warrant         |           1458 | 24.72%       |
+| Total           |           5898 | 100%         |
 
 
 Consists of 2 Databases

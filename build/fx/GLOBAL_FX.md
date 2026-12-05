@@ -29,10 +29,10 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| FX Forward      |           4925 | 56.69%       |
+| FX Forward      |           4914 | 56.63%       |
 | FX NDF          |            252 | 2.9%         |
-| FX Spot         |           3510 | 40.41%       |
-| Total           |           8687 | 100%         |
+| FX Spot         |           3511 | 40.46%       |
+| Total           |           8677 | 100%         |
 
 
 Consists of 3 Databases

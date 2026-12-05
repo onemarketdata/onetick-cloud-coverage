@@ -29,18 +29,19 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Bond            |             19 | 2.97%        |
-| Corporate Bond  |            313 | 48.98%       |
-| Equity          |            305 | 47.73%       |
+| Bond            |             19 | 3.01%        |
+| Corporate Bond  |            303 | 48.02%       |
+| Equity          |            307 | 48.65%       |
 | Mutual Fund     |              1 | 0.16%        |
 | Unknown         |              1 | 0.16%        |
-| Total           |            639 | 100%         |
+| Total           |            631 | 100%         |
 
 
-Consists of 2 Databases
+Consists of 3 Databases
 
 * `EGYPT`  - Tick Data
 * `EGYPT_BARS`  - 1 Minute Bars
+* `EGYPT_DAILY`  - End of Day Metrics
 
 
 
@@ -66,5 +67,16 @@ Database includes the following tick types:
 * DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * MKT - Market phase / instrument status information
 * QTE_1M - 1-minute quote bars
+
+
+
+
+
+## EGYPT_DAILY
+
+Database includes the following tick types:
+
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
+* STAT - Static data, e.g. ISIN, description, security type
 
 

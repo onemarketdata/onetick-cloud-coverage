@@ -29,11 +29,11 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| ETF             |            489 | 10.73%       |
-| Equity          |           3997 | 87.69%       |
+| ETF             |            496 | 10.85%       |
+| Equity          |           4005 | 87.58%       |
 | Preferred Stock |              9 | 0.2%         |
 | REIT            |             63 | 1.38%        |
-| Total           |           4558 | 100%         |
+| Total           |           4573 | 100%         |
 
 
 Consists of 3 Databases

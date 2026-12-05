@@ -29,23 +29,23 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| Bond               |           1371 | 5.73%        |
+| Bond               |           1378 | 5.6%         |
 | Depository Receipt |              2 | 0.01%        |
-| ETF                |            455 | 1.9%         |
-| Equity             |           2832 | 11.84%       |
-| Preferred Stock    |              1 | 0.0%         |
-| REIT               |             11 | 0.05%        |
-| Right              |              6 | 0.03%        |
+| ETF                |            458 | 1.86%        |
+| Equity             |           2822 | 11.47%       |
+| REIT               |             11 | 0.04%        |
+| Right              |              8 | 0.03%        |
 | Statistics         |              2 | 0.01%        |
-| Unknown            |           4285 | 17.91%       |
-| Warrant            |          14959 | 62.53%       |
-| Total              |          23924 | 100%         |
+| Unknown            |           5382 | 21.88%       |
+| Warrant            |          14532 | 59.09%       |
+| Total              |          24595 | 100%         |
 
 
-Consists of 2 Databases
+Consists of 3 Databases
 
 * `HKSE`  - Tick Data
 * `HKSE_BARS`  - 1 Minute Bars
+* `HKSE_DAILY`  - End of Day Metrics
 
 
 
@@ -54,6 +54,7 @@ Consists of 2 Databases
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * IDX - Index values
 * IND - Indicative pricing, e.g. indicative auction prices and imbalance
 * MKT - Market phase / instrument status information
@@ -69,10 +70,22 @@ Database includes the following tick types:
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * MKT - Market phase / instrument status information
 * QTE_1M - 1-minute quote bars
 * TRD_1D - Daily trade bars
 * TRD_1M - 1-minute trade bars
 * VWAP_1H - 1-hour VWAP bars
+
+
+
+
+
+## HKSE_DAILY
+
+Database includes the following tick types:
+
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
+* STAT - Static data, e.g. ISIN, description, security type
 
 

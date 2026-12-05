@@ -29,10 +29,10 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| CFD             |            222 | 2.74%        |
-| Future          |           6023 | 74.46%       |
-| Futures Spread  |           1844 | 22.8%        |
-| Total           |           8089 | 100%         |
+| CFD             |            222 | 2.48%        |
+| Future          |           7004 | 78.19%       |
+| Futures Spread  |           1732 | 19.33%       |
+| Total           |           8958 | 100%         |
 
 
 Consists of 3 Databases

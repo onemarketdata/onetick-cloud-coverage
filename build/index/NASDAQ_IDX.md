@@ -29,9 +29,9 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| INAV            |            381 | 3.57%        |
-| Index           |          10292 | 96.43%       |
-| Total           |          10673 | 100%         |
+| INAV            |            358 | 3.35%        |
+| Index           |          10322 | 96.65%       |
+| Total           |          10680 | 100%         |
 
 
 Consists of 1 Databases

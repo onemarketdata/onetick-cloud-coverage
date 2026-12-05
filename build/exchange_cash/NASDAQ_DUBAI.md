@@ -29,13 +29,7 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Bond            |            288 | 77.42%       |
-| ETF             |              2 | 0.54%        |
-| Equity          |              4 | 1.08%        |
-| Fund            |              2 | 0.54%        |
-| Future          |             75 | 20.16%       |
-| Unknown         |              1 | 0.27%        |
-| Total           |            372 | 100%         |
+| Total           |          13336 | 100%         |
 
 
 Consists of 3 Databases

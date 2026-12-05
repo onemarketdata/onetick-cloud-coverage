@@ -1,6 +1,6 @@
 # Madrid Stock Exchange (SIBE)
 
-Trades, quotes, bars and book depth from the Madrid Stock Exchange’s SIBE electronic platform, operated by BME (Bolsas y Mercados Españoles), with history from January 2012. Coverage includes the main Spanish market, BME Growth (formerly MAB) for smaller companies, and Latibex, the euro-denominated market for Latin American stocks. Covered stocks include IBEX 35 constituents.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
+Trades, quotes, bars and book depth from the Madrid Stock Exchange’s SIBE electronic platform, operated by BME (Bolsas y Mercados Espa?oles), with history from January 2012. Coverage includes the main Spanish market, BME Growth (formerly MAB) for smaller companies, and Latibex, the euro-denominated market for Latin American stocks. Covered stocks include IBEX 35 constituents.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
 
 * Country: Spain [ES]
 * Mkt Hours: 08:00-17:00
@@ -29,13 +29,12 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Certificate     |           2832 | 76.66%       |
-| ETF             |              7 | 0.19%        |
-| Equity          |            350 | 9.47%        |
-| Investment Fund |            497 | 13.45%       |
+| Certificate     |           3130 | 78.58%       |
+| ETF             |              7 | 0.18%        |
+| Equity          |            350 | 8.79%        |
+| Investment Fund |            495 | 12.43%       |
 | Right           |              1 | 0.03%        |
-| Unknown         |              7 | 0.19%        |
-| Total           |           3694 | 100%         |
+| Total           |           3983 | 100%         |
 
 
 Consists of 4 Databases

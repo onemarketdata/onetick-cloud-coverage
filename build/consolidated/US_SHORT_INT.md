@@ -29,20 +29,20 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| ADR                |            403 | 3.03%        |
-| Corporate Bond     |             57 | 0.43%        |
-| ETF                |           5662 | 42.51%       |
+| ADR                |            404 | 3.03%        |
+| Corporate Bond     |             55 | 0.41%        |
+| ETF                |           5740 | 43.0%        |
 | ETN                |             45 | 0.34%        |
-| ETV                |             90 | 0.68%        |
-| Equity             |           5267 | 39.54%       |
-| Fund               |            335 | 2.52%        |
-| Preferred Stock    |            430 | 3.23%        |
+| ETV                |             90 | 0.67%        |
+| Equity             |           5240 | 39.25%       |
+| Fund               |            334 | 2.5%         |
+| Preferred Stock    |            432 | 3.24%        |
 | Right              |            121 | 0.91%        |
 | Structured Product |            155 | 1.16%        |
-| Unit               |            310 | 2.33%        |
+| Unit               |            305 | 2.28%        |
 | Unknown            |             13 | 0.1%         |
-| Warrant            |            432 | 3.24%        |
-| Total              |          13320 | 100%         |
+| Warrant            |            416 | 3.12%        |
+| Total              |          13350 | 100%         |
 
 
 Consists of 1 Databases

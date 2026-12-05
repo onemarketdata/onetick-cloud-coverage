@@ -29,7 +29,7 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Total           |        1983428 | 100%         |
+| Total           |        1995364 | 100%         |
 
 
 Consists of 1 Databases

@@ -29,10 +29,10 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| ETF             |            108 | 1.52%        |
-| Equity          |           6742 | 94.97%       |
-| Unknown         |            249 | 3.51%        |
-| Total           |           7099 | 100%         |
+| ETF             |            119 | 1.47%        |
+| Equity          |           6801 | 84.12%       |
+| Unknown         |           1165 | 14.41%       |
+| Total           |           8085 | 100%         |
 
 
 Consists of 3 Databases

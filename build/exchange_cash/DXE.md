@@ -29,12 +29,12 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| ETC             |            233 | 3.81%        |
-| ETF             |           3152 | 51.55%       |
-| ETN             |             88 | 1.44%        |
-| Equity          |           2616 | 42.78%       |
-| Test            |             26 | 0.43%        |
-| Total           |           6115 | 100%         |
+| ETC             |            233 | 3.79%        |
+| ETF             |           3190 | 51.9%        |
+| ETN             |             98 | 1.59%        |
+| Equity          |           2600 | 42.3%        |
+| Test            |             26 | 0.42%        |
+| Total           |           6147 | 100%         |
 
 
 Consists of 3 Databases

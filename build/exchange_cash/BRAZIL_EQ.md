@@ -29,26 +29,27 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| Corporate Bond     |             20 | 0.02%        |
-| Depository Receipt |           1145 | 1.13%        |
-| ETF                |            242 | 0.24%        |
-| Equity             |           4379 | 4.34%        |
-| Forward            |            851 | 0.84%        |
-| Index              |            134 | 0.13%        |
-| Option             |          93596 | 92.77%       |
-| Preferred Stock    |            357 | 0.35%        |
-| Right              |              4 | 0.0%         |
+| Corporate Bond     |             16 | 0.02%        |
+| Depository Receipt |           1141 | 1.17%        |
+| ETF                |            257 | 0.26%        |
+| Equity             |           4350 | 4.47%        |
+| Forward            |            852 | 0.88%        |
+| Index              |            142 | 0.15%        |
+| Option             |          90094 | 92.63%       |
+| Preferred Stock    |            236 | 0.24%        |
+| Right              |             10 | 0.01%        |
 | Test               |             62 | 0.06%        |
 | Unit               |             41 | 0.04%        |
-| Unknown            |              5 | 0.0%         |
-| Warrant            |             50 | 0.05%        |
-| Total              |         100886 | 100%         |
+| Unknown            |             10 | 0.01%        |
+| Warrant            |             52 | 0.05%        |
+| Total              |          97263 | 100%         |
 
 
-Consists of 2 Databases
+Consists of 3 Databases
 
 * `BRAZIL_EQ`  - Tick Data
 * `BRAZIL_EQ_BARS`  - 1 Minute Bars
+* `BRAZIL_EQ_DAILY`  - End of Day Metrics
 
 
 
@@ -57,6 +58,7 @@ Consists of 2 Databases
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * IDX - Index values
 * IND - Indicative pricing, e.g. indicative auction prices and imbalance
 * MKT - Market phase / instrument status information
@@ -73,10 +75,22 @@ Database includes the following tick types:
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * MKT - Market phase / instrument status information
 * QTE_1M - 1-minute quote bars
 * TRD_1D - Daily trade bars
 * TRD_1M - 1-minute trade bars
 * VWAP_1H - 1-hour VWAP bars
+
+
+
+
+
+## BRAZIL_EQ_DAILY
+
+Database includes the following tick types:
+
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
+* STAT - Static data, e.g. ISIN, description, security type
 
 

@@ -8,6 +8,7 @@ The last 10 Market Holidays are listed
 
 | Activity Name   | Time Zone         | Start Date   | End Date   | Start Time   | End Time   |
 |-----------------|-------------------|--------------|------------|--------------|------------|
+| Full Holiday    | Asia/Kuala_Lumpur | 2026-12-25   | 2026-12-25 | 00:00        | 24:00      |
 | Full Holiday    | Asia/Kuala_Lumpur | 2026-11-09   | 2026-11-09 | 00:00        | 24:00      |
 | Full Holiday    | Asia/Kuala_Lumpur | 2026-09-16   | 2026-09-16 | 00:00        | 24:00      |
 | Full Holiday    | Asia/Kuala_Lumpur | 2026-08-31   | 2026-08-31 | 00:00        | 24:00      |
@@ -17,5 +18,4 @@ The last 10 Market Holidays are listed
 | Full Holiday    | Asia/Kuala_Lumpur | 2026-06-01   | 2026-06-01 | 00:00        | 24:00      |
 | Full Holiday    | Asia/Kuala_Lumpur | 2026-05-27   | 2026-05-27 | 00:00        | 24:00      |
 | Full Holiday    | Asia/Kuala_Lumpur | 2026-05-01   | 2026-05-01 | 00:00        | 24:00      |
-| Full Holiday    | Asia/Kuala_Lumpur | 2026-03-23   | 2026-03-23 | 00:00        | 24:00      |
 

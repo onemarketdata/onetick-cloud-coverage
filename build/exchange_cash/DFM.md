@@ -29,18 +29,14 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| ETF             |              2 | 2.35%        |
-| Equity          |             67 | 78.82%       |
-| Fund            |              2 | 2.35%        |
-| Index           |             13 | 15.29%       |
-| Mutual Fund     |              1 | 1.18%        |
-| Total           |             85 | 100%         |
+| Total           |         103977 | 100%         |
 
 
-Consists of 2 Databases
+Consists of 3 Databases
 
 * `DFM`  - Tick Data
 * `DFM_BARS`  - 1 Minute Bars
+* `DFM_DAILY`  - End of Day Metrics
 
 
 
@@ -49,6 +45,7 @@ Consists of 2 Databases
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * IDX - Index values
 * MKT - Market phase / instrument status information
 * QTE - Best bid / offer quotes
@@ -63,10 +60,22 @@ Database includes the following tick types:
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * MKT - Market phase / instrument status information
 * QTE_1M - 1-minute quote bars
 * TRD_1D - Daily trade bars
 * TRD_1M - 1-minute trade bars
 * VWAP_1H - 1-hour VWAP bars
+
+
+
+
+
+## DFM_DAILY
+
+Database includes the following tick types:
+
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
+* STAT - Static data, e.g. ISIN, description, security type
 
 

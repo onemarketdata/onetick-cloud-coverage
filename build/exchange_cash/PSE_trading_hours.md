@@ -9,5 +9,6 @@ Trading Hours are divided into multiple sessions
 | Session Name   | Time Zone   | Start Time   | End Time   |
 |----------------|-------------|--------------|------------|
 | PRE_MARKET     | Asia/Manila | 09:00        | 09:30      |
-| MARKET         | Asia/Manila | 09:30        | 13:00      |
+| MARKET         | Asia/Manila | 09:30        | 15:01      |
+| X_LUNCH_BREAK  | Asia/Manila | 12:00        | 13:00      |
 

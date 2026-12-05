@@ -29,16 +29,17 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| ETF             |           1185 | 27.19%       |
-| ETN             |            377 | 8.65%        |
-| Warrant         |           2797 | 64.17%       |
-| Total           |           4359 | 100%         |
+| ETF             |           1197 | 30.65%       |
+| ETN             |            371 | 9.5%         |
+| Warrant         |           2337 | 59.85%       |
+| Total           |           3905 | 100%         |
 
 
-Consists of 2 Databases
+Consists of 3 Databases
 
 * `KOREA_ETF`  - Tick Data
 * `KOREA_ETF_BARS`  - 1 Minute Bars
+* `KOREA_ETF_DAILY`  - End of Day Metrics
 
 
 
@@ -47,6 +48,7 @@ Consists of 2 Databases
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * QTE - Best bid / offer quotes
 * STAT - Static data, e.g. ISIN, description, security type
 * TRD - Trades
@@ -59,9 +61,21 @@ Database includes the following tick types:
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * QTE_1M - 1-minute quote bars
 * TRD_1D - Daily trade bars
 * TRD_1M - 1-minute trade bars
 * VWAP_1H - 1-hour VWAP bars
+
+
+
+
+
+## KOREA_ETF_DAILY
+
+Database includes the following tick types:
+
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
+* STAT - Static data, e.g. ISIN, description, security type
 
 

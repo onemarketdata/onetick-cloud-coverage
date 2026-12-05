@@ -12,6 +12,7 @@ INAV	Indicative Net Asset Value (iNAV) for ETFs
 IND	Indicative pricing, e.g. indicative auction prices and imbalance
 IND_ODD_LOT	Indicative auction prices from the Odd Lot book, for exchanges that have a separate order book for odd lots
 INTRADAY	Intraday Bid / Offer Quotes
+KEY_DATA	Key metrics including Industry Sector, Shares Outstanding, Free Float, Returns, Total Returns, SMA, ADV and Volatility
 LAT_1M	1-minute Latency bars for real time delivered data
 LULD	Limit Up / Limit Down price levels
 MKT	Market phase / instrument status information
@@ -32,11 +33,12 @@ PRL_ODD_LOT	Odd lot orderbook data, for exchanges that have a separate book for 
 PRL_SI	Systematic Internaliser quotes
 PROC_EVENTS	Database Daily Loading Events including Start and Completion Time
 QTE	Best bid / offer quotes
-QTE_COMP	Best Bid & Offer Quotes from Even and Odd Lots
 QTE_1M	1-minute quote bars
 QTE_AUCT	BBO quotes for trading in a special auction book (e.g. for public offerings held outside the main orderbook)
 QTE_BUY_IN	BBO quotes for trading on the Buy-in market (e.g. SGX, Kuwait)
 QTE_CASH	BBO quotes for Cash (T+0) trading (e.g. Indonesia)
+QTE_COMP	Best Bid & Offer Quotes from Even and Odd Lots
+QTE_IND	Indicative BBO quotes
 QTE_ODD_LOT	BBO quotes from the Odd Lot book, for exchanges that have a separate order book for odd lots
 QTE_NBBO_DAY	Daily Quote Metrics by Venue related to the NBBO
 REF_PRICE	Benchmark / reference prices

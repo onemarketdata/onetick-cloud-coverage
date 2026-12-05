@@ -30,13 +30,12 @@ Includes the following coverage:
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
 | ETC                |              2 | 0.02%        |
-| ETF                |             72 | 0.59%        |
-| Equity             |           1271 | 10.44%       |
-| Investment Fund    |             48 | 0.39%        |
-| REIT               |             16 | 0.13%        |
-| Right              |              2 | 0.02%        |
-| Structured Product |          10759 | 88.41%       |
-| Total              |          12170 | 100%         |
+| ETF                |             72 | 0.79%        |
+| Equity             |           1265 | 13.79%       |
+| Investment Fund    |             48 | 0.52%        |
+| REIT               |             16 | 0.17%        |
+| Structured Product |           7767 | 84.7%        |
+| Total              |           9170 | 100%         |
 
 
 Consists of 3 Databases

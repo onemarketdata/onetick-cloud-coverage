@@ -27,13 +27,14 @@ Includes the following coverage:
 
 #### CME -  Coverage
 
-| Security Type   |   # of Symbols | % of Total   |
-|-----------------|----------------|--------------|
-| Future          |             38 | 0.1%         |
-| Futures Spread  |             43 | 0.11%        |
-| Option          |          10904 | 28.48%       |
-| Option Spread   |          27307 | 71.31%       |
-| Total           |          38292 | 100%         |
+| Security Type      |   # of Symbols | % of Total   |
+|--------------------|----------------|--------------|
+| Future             |          54122 | 5.46%        |
+| Futures Spread     |          97749 | 9.85%        |
+| Interest Rate Swap |             48 | 0.0%         |
+| Option             |         733260 | 73.91%       |
+| Option Spread      |         106870 | 10.77%       |
+| Total              |         992049 | 100%         |
 
 
 Consists of 3 Databases

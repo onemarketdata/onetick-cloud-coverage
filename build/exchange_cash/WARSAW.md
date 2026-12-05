@@ -29,14 +29,15 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| Bond               |            440 | 9.18%        |
-| ETF                |             48 | 1.0%         |
-| Equity             |            780 | 16.28%       |
-| Investment Fund    |             23 | 0.48%        |
-| Municipal Bond     |            506 | 10.56%       |
+| Bond               |            432 | 9.19%        |
+| ETF                |             50 | 1.06%        |
+| Equity             |            778 | 16.55%       |
+| Investment Fund    |             22 | 0.47%        |
+| Municipal Bond     |            498 | 10.6%        |
 | Preferred Stock    |              2 | 0.04%        |
-| Structured Product |           2992 | 62.45%       |
-| Total              |           4791 | 100%         |
+| Right              |              1 | 0.02%        |
+| Structured Product |           2917 | 62.06%       |
+| Total              |           4700 | 100%         |
 
 
 Consists of 3 Databases

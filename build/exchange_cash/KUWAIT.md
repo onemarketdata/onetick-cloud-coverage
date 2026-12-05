@@ -29,17 +29,19 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Equity          |            139 | 86.34%       |
-| Index           |             20 | 12.42%       |
-| REIT            |              1 | 0.62%        |
-| Right           |              1 | 0.62%        |
-| Total           |            161 | 100%         |
+| Bond            |              1 | 0.61%        |
+| Equity          |            140 | 85.37%       |
+| Index           |             20 | 12.2%        |
+| REIT            |              1 | 0.61%        |
+| Right           |              2 | 1.22%        |
+| Total           |            164 | 100%         |
 
 
-Consists of 2 Databases
+Consists of 3 Databases
 
 * `KUWAIT`  - Tick Data
 * `KUWAIT_BARS`  - 1 Minute Bars
+* `KUWAIT_DAILY`  - End of Day Metrics
 
 
 
@@ -48,6 +50,7 @@ Consists of 2 Databases
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * IDX - Index values
 * MKT - Market phase / instrument status information
 * QTE - Best bid / offer quotes
@@ -63,10 +66,22 @@ Database includes the following tick types:
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * MKT - Market phase / instrument status information
 * QTE_1M - 1-minute quote bars
 * TRD_1D - Daily trade bars
 * TRD_1M - 1-minute trade bars
 * VWAP_1H - 1-hour VWAP bars
+
+
+
+
+
+## KUWAIT_DAILY
+
+Database includes the following tick types:
+
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
+* STAT - Static data, e.g. ISIN, description, security type
 
 

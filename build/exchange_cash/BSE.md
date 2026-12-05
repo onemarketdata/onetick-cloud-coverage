@@ -29,16 +29,17 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Corporate Bond  |          10108 | 16.33%       |
-| ETF             |            108 | 0.17%        |
-| Equity          |           6746 | 10.9%        |
-| Future          |            641 | 1.04%        |
+| Bond            |             10 | 0.02%        |
+| Corporate Bond  |          10528 | 16.52%       |
+| ETF             |            119 | 0.19%        |
+| Equity          |           6801 | 10.67%       |
+| Future          |            657 | 1.03%        |
 | Futures Spread  |             63 | 0.1%         |
-| Government Bond |           2709 | 4.38%        |
-| Option          |          40562 | 65.52%       |
-| Option Spread   |            718 | 1.16%        |
-| Unknown         |            249 | 0.4%         |
-| Total           |          61904 | 100%         |
+| Government Bond |           2732 | 4.29%        |
+| Option          |          40842 | 64.11%       |
+| Option Spread   |            793 | 1.24%        |
+| Unknown         |           1165 | 1.83%        |
+| Total           |          63710 | 100%         |
 
 
 Consists of 3 Databases

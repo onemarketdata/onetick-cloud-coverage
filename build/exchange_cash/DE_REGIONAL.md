@@ -1,6 +1,6 @@
 # German Regional Exchanges (Berlin, Munich, Dusseldorf, Hamburg, Hannover)
 
-Trades, quotes and bars from Germany’s regional exchanges in Berlin, Munich, Düsseldorf, Hamburg and Hanover, with history from January 2017. These venues are popular with retail investors and use market makers to quote a very wide range of German and international shares, bonds and funds, often outside Xetra hours. Use them with XETRA and FRANKFURT for a full view of German trading in stocks such as DAX constituents.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
+Trades, quotes and bars from Germany’s regional exchanges in Berlin, Munich, D?sseldorf, Hamburg and Hanover, with history from January 2017. These venues are popular with retail investors and use market makers to quote a very wide range of German and international shares, bonds and funds, often outside Xetra hours. Use them with XETRA and FRANKFURT for a full view of German trading in stocks such as DAX constituents.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
 
 * Country: Germany [DE]
 * Mkt Hours: 08:00-17:00
@@ -27,15 +27,16 @@ Includes the following coverage:
 
 #### DE_REGIONAL -  Coverage
 
-| Security Type   |   # of Symbols | % of Total   |
-|-----------------|----------------|--------------|
-| Bond            |          48965 | 48.35%       |
-| ETC             |            597 | 0.59%        |
-| ETF             |          10482 | 10.35%       |
-| ETN             |            952 | 0.94%        |
-| Equity          |          28506 | 28.15%       |
-| Fund            |          11770 | 11.62%       |
-| Total           |         101272 | 100%         |
+| Security Type      |   # of Symbols | % of Total   |
+|--------------------|----------------|--------------|
+| Bond               |          50805 | 48.86%       |
+| Depository Receipt |              1 | 0.0%         |
+| ETC                |            605 | 0.58%        |
+| ETF                |          10890 | 10.47%       |
+| ETN                |            974 | 0.94%        |
+| Equity             |          28753 | 27.65%       |
+| Fund               |          11949 | 11.49%       |
+| Total              |         103977 | 100%         |
 
 
 Consists of 3 Databases

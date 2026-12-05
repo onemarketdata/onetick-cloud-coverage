@@ -29,11 +29,11 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Bond            |          11293 | 79.11%       |
-| ETF             |           1774 | 12.43%       |
-| Equity          |           1202 | 8.42%        |
+| Bond            |          11512 | 79.54%       |
+| ETF             |           1761 | 12.17%       |
+| Equity          |           1194 | 8.25%        |
 | Test            |              6 | 0.04%        |
-| Total           |          14275 | 100%         |
+| Total           |          14473 | 100%         |
 
 
 Consists of 4 Databases

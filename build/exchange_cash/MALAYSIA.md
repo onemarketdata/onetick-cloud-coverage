@@ -29,22 +29,22 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Bond            |              1 | 0.03%        |
-| ETF             |             14 | 0.48%        |
-| Equity          |           1116 | 38.31%       |
-| Fixed Income    |              5 | 0.17%        |
-| Preferred Stock |             16 | 0.55%        |
-| REIT            |              1 | 0.03%        |
-| Right           |              2 | 0.07%        |
-| Unknown         |             21 | 0.72%        |
-| Warrant         |           1737 | 59.63%       |
-| Total           |           2913 | 100%         |
+| Bond            |              1 | 0.04%        |
+| ETF             |             16 | 0.59%        |
+| Equity          |           1121 | 41.24%       |
+| Fixed Income    |              5 | 0.18%        |
+| Preferred Stock |             15 | 0.55%        |
+| REIT            |              1 | 0.04%        |
+| Unknown         |             24 | 0.88%        |
+| Warrant         |           1535 | 56.48%       |
+| Total           |           2718 | 100%         |
 
 
-Consists of 2 Databases
+Consists of 3 Databases
 
 * `MALAYSIA`  - Tick Data
 * `MALAYSIA_BARS`  - 1 Minute Bars
+* `MALAYSIA_DAILY`  - End of Day Metrics
 
 
 
@@ -53,6 +53,7 @@ Consists of 2 Databases
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * QTE - Best bid / offer quotes
 * QTE_ODD_LOT - BBO quotes from the Odd Lot book, for exchanges that have a separate order book for odd lots
 * STAT - Static data, e.g. ISIN, description, security type
@@ -66,9 +67,21 @@ Database includes the following tick types:
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * QTE_1M - 1-minute quote bars
 * TRD_1D - Daily trade bars
 * TRD_1M - 1-minute trade bars
 * VWAP_1H - 1-hour VWAP bars
+
+
+
+
+
+## MALAYSIA_DAILY
+
+Database includes the following tick types:
+
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
+* STAT - Static data, e.g. ISIN, description, security type
 
 

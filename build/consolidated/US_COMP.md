@@ -3,7 +3,7 @@
 Consolidated trades, NBBO and exchange quotes, plus bars for US stocks and ETFs from the US SIPs (CTA and UTP), covering all US equity exchanges, including newer venues such as 24X National Exchange and the Texas Stock Exchange, plus FINRA trade reporting facilities. History is available from January 1993 and data is also available in real time. OTC-traded securities are excluded, and are found in the US_OTC dataset.
 
 * Country: USA United States [US]
-* Mkt Hours: 09:30-16:00
+* Mkt Hours: 21:00-20:00
 * Time Zone: America/New_York
 * Start Date: 19930104
 * Real Time Available: Yes
@@ -29,20 +29,20 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| ADR                |            403 | 3.03%        |
-| Corporate Bond     |             57 | 0.43%        |
-| ETF                |           5662 | 42.51%       |
+| ADR                |            404 | 3.03%        |
+| Corporate Bond     |             55 | 0.41%        |
+| ETF                |           5740 | 43.0%        |
 | ETN                |             45 | 0.34%        |
-| ETV                |             90 | 0.68%        |
-| Equity             |           5267 | 39.54%       |
-| Fund               |            335 | 2.52%        |
-| Preferred Stock    |            430 | 3.23%        |
+| ETV                |             90 | 0.67%        |
+| Equity             |           5240 | 39.25%       |
+| Fund               |            334 | 2.5%         |
+| Preferred Stock    |            432 | 3.24%        |
 | Right              |            121 | 0.91%        |
 | Structured Product |            155 | 1.16%        |
-| Unit               |            310 | 2.33%        |
+| Unit               |            305 | 2.28%        |
 | Unknown            |             13 | 0.1%         |
-| Warrant            |            432 | 3.24%        |
-| Total              |          13320 | 100%         |
+| Warrant            |            416 | 3.12%        |
+| Total              |          13350 | 100%         |
 
 
 Consists of 6 Databases
@@ -97,6 +97,7 @@ Database includes the following tick types:
 
 * DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * EVENT - Events such as Earnings, and Company Conference Calls
+* KEY_DATA - Key metrics including Industry Sector, Shares Outstanding, Free Float, Returns, Total Returns, SMA, ADV and Volatility
 * STAT - Static data, e.g. ISIN, description, security type
 
 

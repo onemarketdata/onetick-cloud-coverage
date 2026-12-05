@@ -29,17 +29,17 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| ETF                |             13 | 0.23%        |
-| Equity             |           2334 | 40.93%       |
-| Fund               |             50 | 0.88%        |
-| Index              |             58 | 1.02%        |
-| NVDR               |           1576 | 27.63%       |
-| Preferred Stock    |             16 | 0.28%        |
-| REIT               |             64 | 1.12%        |
-| Structured Product |           1509 | 26.46%       |
-| Unknown            |              1 | 0.02%        |
-| Warrant            |             82 | 1.44%        |
-| Total              |           5703 | 100%         |
+| ETF                |             13 | 0.22%        |
+| Equity             |           2364 | 39.57%       |
+| Fund               |             53 | 0.89%        |
+| Index              |             58 | 0.97%        |
+| NVDR               |           1604 | 26.85%       |
+| Preferred Stock    |             16 | 0.27%        |
+| REIT               |             64 | 1.07%        |
+| Structured Product |           1720 | 28.79%       |
+| Unknown            |              2 | 0.03%        |
+| Warrant            |             80 | 1.34%        |
+| Total              |           5974 | 100%         |
 
 
 Consists of 3 Databases

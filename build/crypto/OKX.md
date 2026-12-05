@@ -29,10 +29,10 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| FX Spot         |           1182 | 26.28%       |
-| Future          |            793 | 17.63%       |
-| Option          |           2522 | 56.08%       |
-| Total           |           4497 | 100%         |
+| FX Spot         |           1254 | 26.94%       |
+| Future          |            845 | 18.16%       |
+| Option          |           2555 | 54.9%        |
+| Total           |           4654 | 100%         |
 
 
 Consists of 2 Databases

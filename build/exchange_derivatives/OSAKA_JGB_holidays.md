@@ -8,6 +8,7 @@ The last 10 Market Holidays are listed
 
 | Activity Name         | Time Zone   | Start Date   | End Date   | Start Time   | End Time   |
 |-----------------------|-------------|--------------|------------|--------------|------------|
+| Limited Trading Hours | Asia/Tokyo  | 2026-12-31   | 2026-12-31 | 00:00        | 24:00      |
 | Limited Trading Hours | Asia/Tokyo  | 2026-11-24   | 2026-11-24 | 00:00        | 24:00      |
 | Limited Trading Hours | Asia/Tokyo  | 2026-11-23   | 2026-11-23 | 00:00        | 24:00      |
 | Limited Trading Hours | Asia/Tokyo  | 2026-11-04   | 2026-11-04 | 00:00        | 24:00      |
@@ -17,5 +18,4 @@ The last 10 Market Holidays are listed
 | Limited Trading Hours | Asia/Tokyo  | 2026-09-24   | 2026-09-24 | 00:00        | 24:00      |
 | Full Holiday          | Asia/Tokyo  | 2026-09-23   | 2026-09-23 | 00:00        | 24:00      |
 | Full Holiday          | Asia/Tokyo  | 2026-09-22   | 2026-09-22 | 00:00        | 24:00      |
-| Limited Trading Hours | Asia/Tokyo  | 2026-09-21   | 2026-09-21 | 00:00        | 24:00      |
 

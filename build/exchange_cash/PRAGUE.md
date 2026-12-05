@@ -29,14 +29,14 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| Bond               |            137 | 54.8%        |
-| Convertible Bond   |              1 | 0.4%         |
-| ETF                |              2 | 0.8%         |
-| Equity             |             63 | 25.2%        |
-| Investment Fund    |             36 | 14.4%        |
-| Preferred Stock    |              1 | 0.4%         |
-| Structured Product |             10 | 4.0%         |
-| Total              |            250 | 100%         |
+| Bond               |            144 | 56.25%       |
+| Convertible Bond   |              1 | 0.39%        |
+| ETF                |              2 | 0.78%        |
+| Equity             |             63 | 24.61%       |
+| Investment Fund    |             36 | 14.06%       |
+| Preferred Stock    |              1 | 0.39%        |
+| Structured Product |              9 | 3.52%        |
+| Total              |            256 | 100%         |
 
 
 Consists of 3 Databases

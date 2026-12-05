@@ -8,14 +8,14 @@ The last 10 Market Holidays are listed
 
 | Activity Name         | Time Zone        | Start Date   | End Date   | Start Time   | End Time   |
 |-----------------------|------------------|--------------|------------|--------------|------------|
+| Limited Trading Hours | America/Santiago | 2026-12-31   | 2026-12-31 | 00:00        | 24:00      |
+| Full Holiday          | America/Santiago | 2026-12-25   | 2026-12-25 | 00:00        | 24:00      |
+| Limited Trading Hours | America/Santiago | 2026-12-24   | 2026-12-24 | 09:30        | 13:00      |
+| Full Holiday          | America/Santiago | 2026-12-08   | 2026-12-08 | 00:00        | 24:00      |
 | Full Holiday          | America/Santiago | 2026-10-12   | 2026-10-12 | 00:00        | 24:00      |
 | Full Holiday          | America/Santiago | 2026-09-18   | 2026-09-18 | 00:00        | 24:00      |
-| Limited Trading Hours | America/Santiago | 2026-09-17   | 2026-09-17 | 09:30        | 13:00      |
+| Limited Trading Hours | America/Santiago | 2026-09-17   | 2026-09-17 | 08:45        | 13:05      |
 | Full Holiday          | America/Santiago | 2026-07-16   | 2026-07-16 | 00:00        | 24:00      |
 | Full Holiday          | America/Santiago | 2026-06-29   | 2026-06-29 | 00:00        | 24:00      |
 | Full Holiday          | America/Santiago | 2026-05-21   | 2026-05-21 | 00:00        | 24:00      |
-| Full Holiday          | America/Santiago | 2026-05-01   | 2026-05-01 | 00:00        | 24:00      |
-| Full Holiday          | America/Santiago | 2026-04-03   | 2026-04-03 | 00:00        | 24:00      |
-| Limited Trading Hours | America/Santiago | 2026-04-02   | 2026-04-02 | 09:30        | 13:00      |
-| Full Holiday          | America/Santiago | 2026-01-01   | 2026-01-01 | 00:00        | 24:00      |
 

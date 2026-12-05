@@ -29,15 +29,15 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| Depository Receipt |              6 | 0.02%        |
-| ETF                |            229 | 0.58%        |
-| ETN                |             15 | 0.04%        |
-| Equity             |           1103 | 2.77%        |
-| Government Bond    |            148 | 0.37%        |
-| Preferred Stock    |             27 | 0.07%        |
-| REIT               |              6 | 0.02%        |
-| Structured Product |          38273 | 96.15%       |
-| Total              |          39807 | 100%         |
+| Depository Receipt |              6 | 0.01%        |
+| ETF                |            235 | 0.54%        |
+| ETN                |             14 | 0.03%        |
+| Equity             |           1112 | 2.57%        |
+| Government Bond    |            150 | 0.35%        |
+| Preferred Stock    |             27 | 0.06%        |
+| REIT               |              6 | 0.01%        |
+| Structured Product |          41781 | 96.42%       |
+| Total              |          43331 | 100%         |
 
 
 Consists of 3 Databases

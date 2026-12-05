@@ -1,6 +1,6 @@
 # Xetra Exchange
 
-Trades, quotes, bars and book depth, with real-time data, from Xetra, Deutsche Börse’s electronic trading platform and Germany’s main venue for equities and ETFs, with history from January 2012. Xetra’s closing auction sets the reference prices for German stocks. Covered stocks include constituents of the DAX, MDAX, SDAX and TecDAX.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
+Trades, quotes, bars and book depth, with real-time data, from Xetra, Deutsche B?rse’s electronic trading platform and Germany’s main venue for equities and ETFs, with history from January 2012. Xetra’s closing auction sets the reference prices for German stocks. Covered stocks include constituents of the DAX, MDAX, SDAX and TecDAX.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
 
 * Country: Germany [DE]
 * Mkt Hours: 08:00-17:00
@@ -29,11 +29,12 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| ETC             |            206 | 3.73%        |
-| ETF             |           3172 | 57.43%       |
-| ETN             |            388 | 7.03%        |
-| Equity          |           1757 | 31.81%       |
-| Total           |           5523 | 100%         |
+| ETC             |            207 | 3.69%        |
+| ETF             |           3249 | 57.97%       |
+| ETN             |            396 | 7.07%        |
+| Equity          |           1749 | 31.2%        |
+| Unknown         |              4 | 0.07%        |
+| Total           |           5605 | 100%         |
 
 
 Consists of 4 Databases

@@ -29,10 +29,10 @@ Includes the following coverage:
 
 | Security Type    |   # of Symbols | % of Total   |
 |------------------|----------------|--------------|
-| Bond             |             20 | 17.39%       |
-| Convertible Bond |              1 | 0.87%        |
-| Equity           |             94 | 81.74%       |
-| Total            |            115 | 100%         |
+| Bond             |             21 | 18.1%        |
+| Convertible Bond |              1 | 0.86%        |
+| Equity           |             94 | 81.03%       |
+| Total            |            116 | 100%         |
 
 
 Consists of 2 Databases

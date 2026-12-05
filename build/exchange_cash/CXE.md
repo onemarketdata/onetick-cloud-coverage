@@ -29,14 +29,14 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| Depository Receipt |             36 | 0.37%        |
-| ETC                |            514 | 5.24%        |
-| ETF                |           5477 | 55.8%        |
-| ETN                |            206 | 2.1%         |
-| Equity             |           3547 | 36.14%       |
+| Depository Receipt |             36 | 0.36%        |
+| ETC                |            517 | 5.23%        |
+| ETF                |           5539 | 56.07%       |
+| ETN                |            219 | 2.22%        |
+| Equity             |           3511 | 35.54%       |
 | Test               |             26 | 0.26%        |
-| Unknown            |              9 | 0.09%        |
-| Total              |           9815 | 100%         |
+| Unknown            |             30 | 0.3%         |
+| Total              |           9878 | 100%         |
 
 
 Consists of 3 Databases

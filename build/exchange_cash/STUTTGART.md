@@ -29,14 +29,13 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| ETF             |           5498 | 34.97%       |
-| ETN             |              1 | 0.01%        |
-| Equity          |          10156 | 64.59%       |
+| ETF             |           5767 | 36.17%       |
+| Equity          |          10106 | 63.39%       |
 | Investment Fund |             28 | 0.18%        |
 | Preferred Stock |             30 | 0.19%        |
 | Right           |             10 | 0.06%        |
 | Unknown         |              1 | 0.01%        |
-| Total           |          15724 | 100%         |
+| Total           |          15942 | 100%         |
 
 
 Consists of 3 Databases

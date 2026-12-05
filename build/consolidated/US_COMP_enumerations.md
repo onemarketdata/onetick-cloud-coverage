@@ -361,7 +361,7 @@ The following fields have Enumerations:
 | 1                | Market-wide circuit breaker (MWCB) level 1 breached                         |
 | 2                | MWCB level 2 breached                                                       |
 | 3                | MWCB level 3 breached                                                       |
-| A                | Additional information requested                                            |
+| A                | SIP outage, material SIP latency or extraordinary market activity           |
 | C                | Regulatory concern                                                          |
 | C11              | Halt concluded by other regulatory authority, quotation / trading to resume |
 | C3               | Issuer news not forthcoming, quotation / trading to resume                  |
@@ -369,7 +369,7 @@ The following fields have Enumerations:
 | C9               | Filings met, quotation / trading to resume                                  |
 | D                | News dissemination                                                          |
 | E                | Merger effective                                                            |
-| F                | ETF component prices not available                                          |
+| F                | ETF intraday indicative value / ETF component prices not available          |
 | H10              | SEC trading suspension                                                      |
 | H11              | Regulatory concern                                                          |
 | H4               | Non-compliance with listing requirements                                    |

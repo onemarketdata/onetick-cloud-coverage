@@ -1,6 +1,6 @@
 # Equiduct Exchange
 
-Trades, Quotes and Book depth from Equiduct, a pan-European trading venue operated as a market segment of Börse Berlin, with history from October 2015. Equiduct focuses on retail order flow: market makers execute retail brokers’ orders at or better than a European best bid and offer built from the main European venues, covering Europe’s most liquid equities and ETFs. This makes it useful for studying retail execution quality in stocks such as EURO STOXX 50 and FTSE 100 constituents.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
+Trades, Quotes and Book depth from Equiduct, a pan-European trading venue operated as a market segment of B?rse Berlin, with history from October 2015. Equiduct focuses on retail order flow: market makers execute retail brokers’ orders at or better than a European best bid and offer built from the main European venues, covering Europe’s most liquid equities and ETFs. This makes it useful for studying retail execution quality in stocks such as EURO STOXX 50 and FTSE 100 constituents.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
 
 * Country: Austria Belgium Switzerland Czechia Germany Denmark Spain Finland France UK United Kindom Greece Hungary Ireland Iceland Italy Luxembourg Netherlands Norway Poland Portugal Sweden [AT BE CH CY CZ DE DK ES FI FR GB GR HU IE IS IT NL NO PL PT SE]
 * Mkt Hours: 08:00-17:00
@@ -29,17 +29,18 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| Depository Receipt |              6 | 0.24%        |
+| Depository Receipt |              6 | 0.23%        |
 | ETC                |              2 | 0.08%        |
-| ETF                |             34 | 1.33%        |
-| Equity             |           2502 | 98.08%       |
+| ETF                |             45 | 1.76%        |
+| Equity             |           2496 | 97.65%       |
 | REIT               |              7 | 0.27%        |
-| Total              |           2551 | 100%         |
+| Total              |           2556 | 100%         |
 
 
-Consists of 1 Databases
+Consists of 2 Databases
 
 * `EQUIDUCT`  - Tick Data
+* `EQUIDUCT_DAILY`  - End of Day Metrics
 
 
 
@@ -54,5 +55,16 @@ Database includes the following tick types:
 * QTE - Best bid / offer quotes
 * STAT - Static data, e.g. ISIN, description, security type
 * TRD - Trades
+
+
+
+
+
+## EQUIDUCT_DAILY
+
+Database includes the following tick types:
+
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
+* STAT - Static data, e.g. ISIN, description, security type
 
 

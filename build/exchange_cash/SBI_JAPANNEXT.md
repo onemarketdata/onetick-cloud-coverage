@@ -32,10 +32,11 @@ Includes the following coverage:
 | Total           |            476 | 100%         |
 
 
-Consists of 2 Databases
+Consists of 3 Databases
 
 * `SBI_JAPANNEXT`  - Tick Data
 * `SBI_JAPANNEXT_BARS`  - 1 Minute Bars
+* `SBI_JAPANNEXT_DAILY`  - End of Day Metrics
 
 
 
@@ -44,6 +45,7 @@ Consists of 2 Databases
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * MKT - Market phase / instrument status information
 * PRL - Market depth data, aggregated by price point (MBP)
 * QTE - Best bid / offer quotes
@@ -57,10 +59,21 @@ Database includes the following tick types:
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * MKT - Market phase / instrument status information
 * QTE_1M - 1-minute quote bars
 * TRD_1D - Daily trade bars
 * TRD_1M - 1-minute trade bars
 * VWAP_1H - 1-hour VWAP bars
+
+
+
+
+
+## SBI_JAPANNEXT_DAILY
+
+Database includes the following tick types:
+
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 
 

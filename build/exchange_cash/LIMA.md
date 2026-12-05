@@ -29,18 +29,19 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Bond            |            466 | 34.14%       |
-| ETF             |            341 | 24.98%       |
-| Equity          |            452 | 33.11%       |
+| Bond            |            460 | 33.7%        |
+| ETF             |            345 | 25.27%       |
+| Equity          |            458 | 33.55%       |
 | Index           |              3 | 0.22%        |
-| Unknown         |            103 | 7.55%        |
+| Unknown         |             99 | 7.25%        |
 | Total           |           1365 | 100%         |
 
 
-Consists of 2 Databases
+Consists of 3 Databases
 
 * `LIMA`  - Tick Data
 * `LIMA_BARS`  - 1 Minute Bars
+* `LIMA_DAILY`  - End of Day Metrics
 
 
 
@@ -68,5 +69,15 @@ Database includes the following tick types:
 * TRD_1D - Daily trade bars
 * TRD_1M - 1-minute trade bars
 * VWAP_1H - 1-hour VWAP bars
+
+
+
+
+
+## LIMA_DAILY
+
+Database includes the following tick types:
+
+* STAT - Static data, e.g. ISIN, description, security type
 
 

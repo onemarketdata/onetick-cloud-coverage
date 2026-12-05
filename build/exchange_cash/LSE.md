@@ -29,19 +29,19 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| Bond               |           2861 | 4.98%        |
-| Convertible Bond   |             49 | 0.09%        |
-| Corporate Bond     |          41454 | 72.11%       |
+| Bond               |           2948 | 5.0%         |
+| Convertible Bond   |             51 | 0.09%        |
+| Corporate Bond     |          42756 | 72.56%       |
 | Depository Receipt |            134 | 0.23%        |
-| ETC                |            320 | 0.56%        |
-| ETF                |           4053 | 7.05%        |
-| ETN                |            870 | 1.51%        |
-| Equity             |           4649 | 8.09%        |
-| Government Bond    |           1026 | 1.78%        |
-| Structured Product |           1874 | 3.26%        |
+| ETC                |            321 | 0.54%        |
+| ETF                |           4118 | 6.99%        |
+| ETN                |            947 | 1.61%        |
+| Equity             |           4610 | 7.82%        |
+| Government Bond    |           1027 | 1.74%        |
+| Structured Product |           1826 | 3.1%         |
 | Test               |             53 | 0.09%        |
-| Warrant            |            141 | 0.25%        |
-| Total              |          57484 | 100%         |
+| Warrant            |            134 | 0.23%        |
+| Total              |          58925 | 100%         |
 
 
 Consists of 4 Databases

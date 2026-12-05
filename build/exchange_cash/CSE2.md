@@ -29,17 +29,17 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| Debenture          |             64 | 1.06%        |
-| Depositary Receipt |            216 | 3.57%        |
-| ETF                |           2121 | 35.09%       |
+| Debenture          |             61 | 1.0%         |
+| Depositary Receipt |            219 | 3.59%        |
+| ETF                |           2175 | 35.7%        |
 | ETN                |              1 | 0.02%        |
-| Equity             |           3268 | 54.06%       |
-| Preferred Stock    |            287 | 4.75%        |
-| Right              |              5 | 0.08%        |
+| Equity             |           3249 | 53.33%       |
+| Preferred Stock    |            305 | 5.01%        |
+| Right              |              6 | 0.1%         |
 | Test               |             11 | 0.18%        |
-| Unknown            |              4 | 0.07%        |
-| Warrant            |             68 | 1.12%        |
-| Total              |           6045 | 100%         |
+| Unknown            |              3 | 0.05%        |
+| Warrant            |             62 | 1.02%        |
+| Total              |           6092 | 100%         |
 
 
 Consists of 2 Databases

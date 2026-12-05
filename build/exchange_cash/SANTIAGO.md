@@ -29,12 +29,11 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| ETF             |           1734 | 10.13%       |
-| Equity          |          15273 | 89.23%       |
-| Index           |             15 | 0.09%        |
-| Mutual Fund     |             88 | 0.51%        |
-| Unknown         |              6 | 0.04%        |
-| Total           |          17116 | 100%         |
+| ETF             |           1734 | 10.09%       |
+| Equity          |          15367 | 89.38%       |
+| Index           |             10 | 0.06%        |
+| Mutual Fund     |             82 | 0.48%        |
+| Total           |          17193 | 100%         |
 
 
 Consists of 3 Databases
@@ -50,6 +49,7 @@ Consists of 3 Databases
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * IDX - Index values
 * IND - Indicative pricing, e.g. indicative auction prices and imbalance
 * MKT - Market phase / instrument status information
@@ -65,6 +65,7 @@ Database includes the following tick types:
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * MKT - Market phase / instrument status information
 * QTE_1M - 1-minute quote bars
 * TRD_1D - Daily trade bars
@@ -79,6 +80,7 @@ Database includes the following tick types:
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * STAT - Static data, e.g. ISIN, description, security type
 
 

@@ -29,11 +29,11 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| Depository Receipt |             70 | 5.85%        |
-| ETF                |            175 | 14.62%       |
+| Depository Receipt |             70 | 5.86%        |
+| ETF                |            175 | 14.64%       |
 | ETN                |              4 | 0.33%        |
-| Equity             |            948 | 79.2%        |
-| Total              |           1197 | 100%         |
+| Equity             |            946 | 79.16%       |
+| Total              |           1195 | 100%         |
 
 
 Consists of 3 Databases

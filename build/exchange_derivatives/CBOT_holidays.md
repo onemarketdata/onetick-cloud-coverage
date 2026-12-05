@@ -8,9 +8,10 @@ The last 10 Market Holidays are listed
 
 | Activity Name         | Time Zone       | Start Date   | End Date   | Start Time   | End Time   |
 |-----------------------|-----------------|--------------|------------|--------------|------------|
+| Full Holiday          | America/Chicago | 2026-12-25   | 2026-12-25 | 00:00        | 24:00      |
+| Limited Trading Hours | America/Chicago | 2026-12-24   | 2026-12-24 | 00:00        | 24:00      |
 | Limited Trading Hours | America/Chicago | 2026-11-27   | 2026-11-27 | 00:00        | 24:00      |
 | Limited Trading Hours | America/Chicago | 2026-11-26   | 2026-11-26 | 00:00        | 24:00      |
 | Limited Trading Hours | America/Chicago | 2026-09-07   | 2026-09-07 | 00:00        | 24:00      |
 | Limited Trading Hours | America/Chicago | 2026-07-03   | 2026-07-03 | 00:00        | 24:00      |
-| Limited Trading Hours | America/Chicago | 2026-06-19   | 2026-06-19 | 00:00        | 24:00      |
 

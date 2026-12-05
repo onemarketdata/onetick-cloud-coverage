@@ -51,6 +51,18 @@ AVG_LATENCY_COLLECTION	LAT_1M	Average Latency of Real Time Collection.  Differen
 AVG_LATENCY_LOAD	LAT_1M	Average Latency of Real Time Loading.  Difference between the collection timestamp and availability within the Memory Database.
 MAX_LATENCY_COLLECTION	LAT_1M	Maximum Latency of Real Time Collection.  Difference between Exchange timestamp and collection timestamp.
 MAX_LATENCY_LOAD	LAT_1M	Maximum Latency of Real Time Loading.  Difference between the collection timestamp and availability within the Memory Database.
+AVERAGE_DAILY_VOLUME_5D	KEY_DATA	Average daily traded volume over the last 5 trading days
+AVERAGE_DAILY_VOLUME_10D	KEY_DATA	Average daily traded volume over the last 10 trading days
+AVERAGE_DAILY_VOLUME_20D	KEY_DATA	Average daily traded volume over the last 20 trading days
+AVERAGE_DAILY_VOLUME_30D	KEY_DATA	Average daily traded volume over the last 30 trading days
+AVERAGE_DAILY_VOLUME_50D	KEY_DATA	Average daily traded volume over the last 50 trading days
+AVERAGE_DAILY_VOLUME_252D	KEY_DATA	Average daily traded volume over the last 252 trading days
+AVERAGE_DAILY_VALUE_5D	KEY_DATA	Average daily traded value over the last 5 trading days
+AVERAGE_DAILY_VALUE_10D	KEY_DATA	Average daily traded value over the last 10 trading days
+AVERAGE_DAILY_VALUE_20D	KEY_DATA	Average daily traded value over the last 20 trading days
+AVERAGE_DAILY_VALUE_30D	KEY_DATA	Average daily traded value over the last 30 trading days
+AVERAGE_DAILY_VALUE_50D	KEY_DATA	Average daily traded value over the last 50 trading days
+AVERAGE_DAILY_VALUE_252D	KEY_DATA	Average daily traded value over the last 252 trading days
 BARGAIN_COND	TRD	Identifies trades that were determined by factors other than the market price
 BBG_TICKER	STAT	Bloomberg ticker symbol
 BBG_UNIQUE_ID	STAT	Bloomberg Unique ID
@@ -89,14 +101,14 @@ BOND_OPTIONALITY	STAT	Free text field defining properties of a bond with an embe
 BOND_TYPE	STAT	Type of bond, e.g. "Ordinary", "Index-linked", "Convertible"
 BOOK_TYPE	TRD, TRD_TCA	Type of order book or trading mechanism through which a trade was executed.
 BROKER_ID	PRL_FULL	Identifies the market participant that entered an order / quote
-BUYER	TRD	ID of the market participant on the buy side of a trade
+BUYER	TRD, TRD_TCA	ID of the market participant on the buy side of a trade
 BUYER_TYPE	TRD	Type of market participant on the buy side of a trade
 BUY_ALGO_TYPE	TRD	Type of algorithm / routing properties associated with the order on the buy side of a trade
 BUY_ORDER_CAPACITY	TRD	Indicates whether the buyer was acting in a Principal / Agency / Custodial capacity
 BUY_ORDER_ID	TRD	ID of the buy order involved in a trade
 BUY_SELL_FLAG	PRL, PRL_FULL	Orderbook side (0 - Buy, 1 - Sell)
 BUY_VOLUME	TRD_1M, TRD_1D, DAY	Traded volume originating from incoming buy orders.  Excludes trades involving hidden orders, as well as off-book trades and auction trades, for the which the side of the aggressive order is undefined or unknown.
-BYPASS	TRD	Identifies whether the trade resulted from a Bypass order
+BYPASS	TRD, TRD_TCA	Identifies whether the trade resulted from a Bypass order
 CALL_PUT_IND	STAT	"C" - Call option, "P" - Put option
 CAVEAT_EMPTOR	STAT	Caveat Emptor flag, indicating whether additional care should be taken before investing in the security ("Y" - Yes, "N" - No)
 CFI_CODE	STAT, PCF_LONG	Classification of Financial Instruments code (ISO 10962), indicating the type of security
@@ -104,11 +116,11 @@ CITY_ID	QTE, IDX	City where a participant is located
 CLEARING_PRICE	IND	Price at which the order imbalance would be reduced to 0, disregarding auction price limits.  Indicates how far the market would have to move to negate the auction imbalance.
 CLEARING_PRICE_AUCTION_BOOK	IND	Price at which the imbalance in the auction book (i.e. excluding orders in the continuous book) would be reduced to 0, disregarding auction price limits
 CLIENT_ID	PRL_FULL	Identifies the client on whose behalf a broker entered an order
-CLOSE	DAY, DPRC, PCF, PCF_LONG, SNAP_TRD, SNAP	Closing price
+CLOSE	DAY, DPRC, PCF, PCF_LONG, SNAP_TRD, SNAP, TRD_TCA	Closing price
 CLOSE_DATE	SNAP_TRD, SNAP	Date for Closing Price
 CLOSE_TYPE	DAY	Type of closing price
 CLOSE_YIELD	DAY	Yield corresponding to the closing price
-CLOUD_DB	TRD_1M, QTE_1M, QTE_ODD_LOT, TRD_1D, VWAP_1H, QTE, TRD, NBBO, STAT	In composite DBs: Identifies the source database for each tick.  In bars DBs: Identifies the database containing the tick data used to calculate the bars.
+CLOUD_DB	TRD_1M, QTE_1M, QTE_ODD_LOT, TRD_1D, VWAP_1H, QTE, TRD, NBBO, STAT, TRD_TCA	In composite DBs: Identifies the source database for each tick.  In bars DBs: Identifies the database containing the tick data used to calculate the bars.
 COMBO_TRADE_ID	TRD	Links leg trades in outright instruments with the spread trade that generated them
 COMMENT	COMPLETENESS	Commentary
 COMPOSITE_FIGI	STAT	Country-composite FIGI, identifying a security across all venues in a particular country
@@ -216,6 +228,7 @@ FLOOR_SESSION	MKT	Free text field indicating the current floor trading session
 FORWARD_POINT_VALUE	STAT	(For FX forwards) Indicates the value of 1 forward point - e.g. if set to 0.0001, a forward price of 1 represents a premium of 0.0001 relative to the spot rate
 FRACTIONAL_PRICE_FORMAT	STAT	Indicates the denominator of the fractional portion of the price, for instruments whose price is conventionally displayed in fractional format. If the display price has a fraction and a subfraction, both are provided, separated by "-". 
 FRACTIONAL_SIZE	TRD, TRD_TCA	Trade size, as a floating-point number
+FREE_FLOAT	KEY_DATA	Number of shares available for public trading
 FUND_DIST	STAT	Fund distribution type ("Acc" - Accumulation fund, "Inc" - Income fund)
 FUTURES	COMPLETENESS	If the Database includes Futures [ Y / N ]
 GAMMA	DAY	Option gamma, i.e. the rate of change of an option's delta relative to the underlying asset price
@@ -225,7 +238,9 @@ HEDGE_LEGS	STAT	Comma-separated list of symbols for the hedge portion of a sprea
 HEDGE_PRICE	STAT	Comma-separated list of prices for the hedge portion of a futures / options spread. Prices are listed in the same order as the symbols in HEDGE_LEGS.
 HEDGE_RATIO	STAT	Comma-separated list of ratios for the hedge portion of a futures / options spread. Ratios are listed in the same order as the symbols in HEDGE_LEGS.
 HEDGED_TRADE	TRD	Indicates whether a trade was hedged ("H" - Hedged transaction, "" - Not a hedged transaction)
-HIGH	DAY, TRD_1M, TRD_1D, DFUT, DPRC, SNAP_TRD, SNAP	DAY: High price for the current trading day  TRD_1M: Price of the highest-priced eligible trade in the current bar interval
+HIGH	DAY, TRD_1M, TRD_1D, DFUT, DPRC, SNAP_TRD, SNAP, TRD_TCA	DAY: High price for the current trading day  TRD_1M: Price of the highest-priced eligible trade in the current bar interval
+HIGH_52W	KEY_DATA	Highest price over the last 52 weeks
+HIGH_52W_DATE	KEY_DATA	Date of the 52-week high
 HIGH_BID	QTE_1M	Highest bid price in the current bar interval
 HIGH_BID_SIZE	QTE_1M	Size of the bid quote that set HIGH_BID.  If there are multiple quotes at that price, the first one is used.
 HIGH_BID_TIME	QTE_1M	Time of the bid quote that set HIGH_BID.  If there are multiple quotes at that price, the first one is used.
@@ -252,6 +267,7 @@ IND_PRICE	IND	Indicative auction price
 IND_SIZE	IND	Indicative auction size
 IND_TYPE	IND	Type of indicative price update
 INDUSTRY_NAME	STAT	Industry classification
+INDUSTRY_SECTOR	KEY_DATA	Broad industry classification 
 INSTR_CODE	Any	Morningstar instrument type.
 INVESTOR_TYPE	PRL_FULL	Type of investor that submitted an order
 IOC_FLAG	PRL_FULL	"Y" - Immediate or Cancel (IOC) order, "N" - Not an IOC order
@@ -293,7 +309,9 @@ LOCAL_CODE	STAT	Code used to identify the security locally (generally a national
 LOCATION	WH_STOCKS	Location to which the update refers. If blank, the update refers to all locations.
 LOT_SIZE	STAT, PCF_LONG	All standard order sizes must be an integer multiple of the Lot Size
 LOT_SIZE_TYPE	STAT	Indicates the type of lot size carried by LOT_SIZE. Values are "Static" or "Variable".
-LOW	DAY, TRD_1M, TRD_1D, DFUT, DPRC, SNAP_TRD, SNAP	DAY: Low price for the current trading day.  TRD_1M: Price of the lowest-priced eligible trade in the current bar interval
+LOW	DAY, TRD_1M, TRD_1D, DFUT, DPRC, SNAP_TRD, SNAP, TRD_TCA	DAY: Low price for the current trading day.  TRD_1M: Price of the lowest-priced eligible trade in the current bar interval
+LOW_52W	KEY_DATA	Lowest price over the last 52 weeks
+LOW_52W_DATE	KEY_DATA	Date of the 52-week low
 LOW_ASK	QTE_1M	Lowest ask price in the current bar interval
 LOW_ASK_SIZE	QTE_1M	Size of the ask quote that set LOW_ASK.  If there are multiple quotes at that price, the first one is used.
 LOW_ASK_TIME	QTE_1M	Time of the bid quote that set LOW_ASK.  If there are multiple quotes at that price, the first one is used.
@@ -401,9 +419,9 @@ NUM_UNCHANGED	DAY	Number of instruments whose price is unchanged (i.e. equal to 
 NVDR_SHORT_SELLING_ALLOWED	STAT	Indicates whether short selling of NVDRs is permitted ("Y" - Yes, "N" - No)
 NVDR_TRADING_ALLOWED	STAT	Indicates whether Non-Voting Depository Receipts (NVDRs) are available for trading.  "Y" - Yes, "N" - No, "Sell only" - NVDRs can be sold but not bought
 NYSE_INDUSTRY_CODE	STAT	Industry classification, as defined by NYSE
-ODD_LOT	TRD	Indicates whether a trade was an odd lot
+ODD_LOT	TRD, TRD_TCA	Indicates whether a trade was an odd lot
 OFF_BOOK_STATUS	MKT	Indicates the availability of off-book trade reporting
-OFF_BOOK_VOLUME	DAY	Total volume traded off-book
+OFF_BOOK_VOLUME	DAY, TRD_NBBO_DAY	Total volume traded off-book
 OLD_ORDER_ID	PRL_FULL	Previous order ID, where a modification results in a new order ID being issued
 OLD_ORDER_POSITION	PRL_FULL	Indicates the order's position in the order queue before the orderbook update was applied. e.g. if set to 1, this indicates that the order was at the front of the order queue before the orderbook update. Always 0 for new orders.
 OLD_PRICE	PRL_FULL	Previous price of an order
@@ -413,7 +431,7 @@ OMD_COND	TRD	Free text field containing any annotations inserted by OneMarketDat
 OMDSEQ	TRD, TRD_TCA, QTE, QTE_COMP, QTE_ODD_LOT, NBBO, NBBO_COMP, PRL, PRL_FULL, IND, MKT, LAT_1M, TRD_1M, TRD_1D, QTE_1M, DAY, STAT, SHORT_INT, LULD, VWAP_1H, FIXING, RFQ, IDX, CACT, CACS, CASH, CONSTITUENTS, DES, SHO, DFUT, DPRC, FX_RATE, MKTCAL, PCF, PCF_LONG, EVENT, NAV, INAV	Sequence number allowing ticks of different types at the same timestamp to be sorted into the correct chronological order.  e.g. if a trade and a quote have the same timestamp, the one with the lower value of OMDSEQ arrived first.
 OMD_STATUS	QTE, MKT	Indicates an instrument's current trading status. Values are normalized across all DBs.
 ON_BOOK_VOLUME	DAY	Total volume traded through the orderbook
-OPEN	DAY,DFUT, DPRC, SNAP_TRD, SNAP	Open price for the current trading day
+OPEN	DAY,DFUT, DPRC, SNAP_TRD, SNAP, TRD_TCA	Open price for the current trading day
 OPEN_INT_SESSION	DAY	Trading session to which the open interest relates.
 OPENING_RANGE_HIGH	IND	Upper end of the expected opening price range
 OPENING_RANGE_LOW	IND	Lower end of the expected opening price range
@@ -474,6 +492,16 @@ REPORTING_PARTY_SIDE	TRD	Indicates whether the trade was reported by the buyer o
 REPORTING_PARTY_TYPE	TRD	Type of participant that reported the trade
 RESTRICTION_IND	QTE, QTE_COMP	Indicates whether short selling is permitted
 RETAIL_MKT_SIZE	STAT	Retail Market Size used to calculate the Retail version of the volume-weighted spread (VW_BID_RMS, VW_ASK_RMS)
+RETURN_YTD	KEY_DATA	Price return year to date
+RETURN_MTD	KEY_DATA	Price return month to date
+RETURN_1D	KEY_DATA	Price return over the last 1 trading day
+RETURN_5D	KEY_DATA	Price return over the last 5 trading days
+RETURN_10D	KEY_DATA	Price return over the last 10 trading days
+RETURN_20D	KEY_DATA	Price return over the last 20 trading days
+RETURN_30D	KEY_DATA	Price return over the last 30 trading days
+RETURN_50D	KEY_DATA	Price return over the last 50 trading days
+RETURN_90D	KEY_DATA	Price return over the last 90 trading days
+RETURN_252D	KEY_DATA	Price return over the last 252 trading days
 RFC_CLIENT_ID	RFC	Identifies the client on whose behalf a broker initiated a Request for Cross
 RFC_END_TIME	RFC	Time when the RFC response period is scheduled to end
 RFC_ID	RFC	Uniquely identifies a Request for Cross
@@ -495,7 +523,7 @@ SECTOR	STAT	Sector for instrument
 SECURITY_STATUS_IND	QTE	Security status
 SEDOL	STAT, PCF_LONG	SEDOL code
 SELL_ALGO_TYPE	TRD	Type of algorithm / routing properties associated with the order on the sell side of a trade
-SELLER	TRD	ID of the market participant on the sell side of a trade
+SELLER	TRD, TRD_TCA	ID of the market participant on the sell side of a trade
 SELLER_TYPE	TRD	Type of market participant on the sell side of a trade
 SELL_ORDER_CAPACITY	TRD	Indicates whether the seller was acting in a Principal / Agency / Custodial capacity
 SELL_ORDER_ID	TRD	ID of the sell order involved in a trade
@@ -513,7 +541,7 @@ SETTLE_PRICE_TYPE	DAY	Type of settlement price.
 SHARE_CLASS	STAT	Class of share, e.g. "A"
 SHARE_CLASS_FIGI	STAT	Share Class FIGI, identifying a tradable security across all venues where it is traded
 SHARES	SHO	Shares / quantity outstanding
-SHARES_OUTSTANDING	STAT	Shares / quantity outstanding
+SHARES_OUTSTANDING	KEY_DATA, STAT	Shares / quantity outstanding
 SHORT_EXEMPT_VOLUME	DAY	Total short selling volume exempt from Regulation SHO restrictions
 SHORT_INT	SHORT_INT	Total short position held in the security
 SHORT_INT_CHG	SHORT_INT	Short interest net change
@@ -530,10 +558,16 @@ SIZE	TRD, TRD_TCA, IND, PRL, PRL_FULL, RFQ, RFC, SNAP_TRD, SNAP	TRD: Trade size,
 SIZE_AHEAD	PRL_FULL	Total order volume ahead of the order in the order queue, after the order update is applied. Always 0 for order deletions.
 SIZE_TYPE	TRD	Indicates any special conditions applicable to the SIZE field
 SKIP_FLAG	TRD	Indicates whether the trade should be excluded from price statistics. "X" - Excluded, "" - Not excluded
+SMA_5D	KEY_DATA	Simple moving average of price over the last 5 trading days
+SMA_10D	KEY_DATA	Simple moving average of price over the last 10 trading days
+SMA_20D	KEY_DATA	Simple moving average of price over the last 20 trading days
+SMA_30D	KEY_DATA	Simple moving average of price over the last 30 trading days
+SMA_50D	KEY_DATA	Simple moving average of price over the last 50 trading days
+SMA_252D	KEY_DATA	Simple moving average of price over the last 252 trading days
 SMS	VBBO	Standard Market Size used to calculate the volume-weighted spread (VW_BID_SMS, VW_ASK_SMS)
 SOURCE	TRD, TRD_TCA, QTE, QTE_COMP	Source from which an update originates
 SOURCE_FILE_NAME	PROC_EVENTS	Category of Daily Database Loading
-SPECIAL_TERMS	TRD	Indicates any non-standard settlement / execution terms associated with a trade
+SPECIAL_TERMS	TRD, TRD_TCA	Indicates any non-standard settlement / execution terms associated with a trade
 SPREAD_LAST	QTE_1M	Last value of (best ask price - best bid price) over the current bar interval.  [Note: May be zero or negative if the book was locked/crossed. One-sided or empty quotes are excluded from the calculation]
 SPREAD_MAX	QTE_1M	Widest bid/ask spread, i.e. the highest value of (best ask price - best bid price) over the current bar interval.   [Note: May be zero or negative if the book was locked/crossed. One-sided or empty quotes are excluded from the calculation]
 SPREAD_MEDIAN	QTE_1M	Median value of (best ask price - best bid price) over the current bar interval.   [Note: May be zero or negative if the book was locked/crossed. One-sided or empty quotes are excluded from the calculation]
@@ -567,8 +601,8 @@ SYM_HIGHEST_VOLUME	CONT	Symbol used for building continuous futures contracts, r
 SYMBOLOGY	COMPLETENESS	Symbology assigned to the Database
 SYMBOL	SNAP, SNAP_TRD, SNAP_QTE, SNAP_NBBO	Symbol associated with the latest trade or quote.
 SYMBOL_COUNT	COMPLETENESS	Count of Symbols loaded into the Database Table for the specified day.
-SYMBOL_NAME	TRD, TRD_TCA, IDX, IND, PRL, PRL_FULL, FIXING, RFC, NAV, INAV, STAT, DAY, QTE, QTE_ODD_LOT, NBBO, RFQ, QTE_COMP, NBBO_COMP, SNAP, SNAP_TRD, SNAP_NBBO, SNAP_QTE, LULD, MKT, TRD_1M, QTE_1M, TRD_1D, VWAP_1H, QTE_NBBO_DAY, TRD_NBBO_DAY, PROC_EVENTS, COMPLETENESS, CACT, DPRC, DFUT, DES, MKTCAL, SHO, CASH, CONSTITUENTS, FX_RATE, PCF, PCF_LONG	Symbol Name (Exchange Symbol for Equities & ETFs, and Starting with Exchange Product Code for Derivative Markets followed by expiry and strike as appropriate)
-TIMESTAMP	TRD, TRD_TCA, IDX, IND, PRL, PRL_FULL, FIXING, RFC, NAV, INAV, STAT, DAY, QTE, QTE_ODD_LOT, NBBO, RFQ, QTE_COMP, NBBO_COMP, SNAP, SNAP_TRD, SNAP_NBBO, SNAP_QTE, LULD, MKT, TRD_1M, QTE_1M, TRD_1D, VWAP_1H, QTE_NBBO_DAY, TRD_NBBO_DAY, PROC_EVENTS, COMPLETENESS, CACT, DPRC, DFUT, DES, MKTCAL, SHO, CASH, CONSTITUENTS, FX_RATE, PCF, PCF_LONG	Event Timestamp (typically at a nano-second resolution)
+SYMBOL_NAME	TRD, TRD_TCA, IDX, IND, PRL, PRL_FULL, FIXING, RFC, NAV, INAV, STAT, DAY, QTE, QTE_ODD_LOT, NBBO, RFQ, QTE_COMP, NBBO_COMP, SNAP, SNAP_TRD, SNAP_NBBO, SNAP_QTE, LULD, MKT, TRD_1M, QTE_1M, TRD_1D, VWAP_1H, QTE_NBBO_DAY, TRD_NBBO_DAY, PROC_EVENTS, COMPLETENESS, CACT, DPRC, DFUT, DES, MKTCAL, SHO, CASH, CONSTITUENTS, FX_RATE, PCF, PCF_LONG, EVENT, KEY_DATA	Symbol Name (Exchange Symbol for Equities & ETFs, and Starting with Exchange Product Code for Derivative Markets followed by expiry and strike as appropriate)
+TIMESTAMP	TRD, TRD_TCA, IDX, IND, PRL, PRL_FULL, FIXING, RFC, NAV, INAV, STAT, DAY, QTE, QTE_ODD_LOT, NBBO, RFQ, QTE_COMP, NBBO_COMP, SNAP, SNAP_TRD, SNAP_NBBO, SNAP_QTE, LULD, MKT, TRD_1M, QTE_1M, TRD_1D, VWAP_1H, QTE_NBBO_DAY, TRD_NBBO_DAY, PROC_EVENTS, COMPLETENESS, CACT, DPRC, DFUT, DES, MKTCAL, SHO, CASH, CONSTITUENTS, FX_RATE, PCF, PCF_LONG, EVENT, KEY_DATA	Event Timestamp (typically at a nano-second resolution)
 TEST_SYMBOL	STAT	"Y" - Test symbol, "N" - Not a test symbol
 THETA	DAY	Option theta, i.e. the rate of time decay in the value of an option or its premium
 TICKER	TRD, TRD_TCA, QTE, DES, CONSTITUENTS, PCF, PCF_LONG	Ticker symbol, as specified by the data source
@@ -584,10 +618,25 @@ TIME_PRIORITY	PRL_FULL	Time priority of an order in the order queue.  If two sta
 TIMEZONE	COMPLETENESS, PROC_EVENTS	Time Zone for the Database
 TOTAL_CASH	STAT, CASH	Total cash per ETF creation unit
 TOTAL_RETURN	IDX	Total Return value of an index
+TOTAL_RETURN_YTD	KEY_DATA	Total return (including dividends) year to date
+TOTAL_RETURN_MTD	KEY_DATA	Total return (including dividends) month to date
+TOTAL_RETURN_1D	KEY_DATA	Total return (including dividends) over the last 1 trading day
+TOTAL_RETURN_5D	KEY_DATA	Total return (including dividends) over the last 5 trading days
+TOTAL_RETURN_10D	KEY_DATA	Total return (including dividends) over the last 10 trading days
+TOTAL_RETURN_20D	KEY_DATA	Total return (including dividends) over the last 20 trading days
+TOTAL_RETURN_30D	KEY_DATA	Total return (including dividends) over the last 30 trading days
+TOTAL_RETURN_50D	KEY_DATA	Total return (including dividends) over the last 50 trading days
+TOTAL_RETURN_90D	KEY_DATA	Total return (including dividends) over the last 90 trading days
+TOTAL_RETURN_252D	KEY_DATA	Total return (including dividends) over the last 252 trading days
 TRADABLE_ON_MARGIN	STAT	Indicates whether the instrument can be traded on margin ("Y" - Yes, "N" - No)
 TRADE_ALT_ID	TRD	Secondary trade identifier
 TRADE_COND	TRD	***Deprecated, will be removed in future***
 TRADE_COUNT	DAY, TRD_NBBO_DAY	Number of trades on the current trading day
+TRADE_COUNT_AUCTION	TRD_NBBO_DAY	Trade Count during auctions. Includes all auction types.
+TRADE_COUNT_CONTINUOUS	TRD_NBBO_DAY	Trade Count in the main orderbook during continuous trading
+TRADE_COUNT_OFF_BOOK	TRD_NBBO_DAY	Trade Count traded off-book
+TRADE_COUNT_DARK	TRD_NBBO_DAY	Trade Count traded in a dark orderbook
+TRADE_COUNT_LIT	TRD_NBBO_DAY	Trade Count traded in a lit orderbook
 TRADE_COUNT_MAIN_SESSION	TRD_NBBO_DAY	Main Session Trade Count
 TRADE_COUNT_AT_MID	TRD_NBBO_DAY	Main Session Trade Count for Trades at the NBBO Mid
 TRADE_COUNT_AT_NBBO	TRD_NBBO_DAY	Main Session Trade Count for Trades at the NBBO
@@ -613,6 +662,11 @@ TRADE_TICK_COUNT	TRD_1M, TRD_1D	Number of eligible trades in the current bar int
 TRADE_TYPE	TRD, TRD_TCA	Type of trade
 TRADE_TYPE_EXT	TRD	Extended trade type code
 TRADE_VALUE	DAY, TRD_NBBO_DAY	Total monetary value traded on the current trading day.  Note: The value will typically be rounded to the nearest integer.
+TRADE_VALUE_AUCTION	TRD_NBBO_DAY	Traded Value traded during auctions. Includes all auction types.
+TRADE_VALUE_OFF_BOOK	TRD_NBBO_DAY	Traded Value traded off-book
+TRADE_VALUE_DARK	TRD_NBBO_DAY	Traded Value traded in a dark orderbook
+TRADE_VALUE_LIT	TRD_NBBO_DAY	Traded Value traded in a lit orderbook
+TRADE_VALUE_CONTINUOUS	TRD_NBBO_DAY	Traded Value in the main orderbook during continuous trading
 TRADE_VALUE_MAIN_SESSION	TRD_NBBO_DAY	Main Session Trade Value
 TRADE_VALUE_AT_MID	TRD_NBBO_DAY	Main Session Traded Value for Trades at the NBBO Mid
 TRADE_VALUE_AT_NBBO	TRD_NBBO_DAY	Main Session Traded Value for Trades at the NBBO
@@ -625,7 +679,7 @@ TRADE_VALUE_ROUND_LOT	TRD_NBBO_DAY	Traded Value for Round Lot Trades
 TRADE_VALUE_PRE_MARKET	TRD_NBBO_DAY	Trade Value of the Pre-Market Trading Session
 TRADE_VALUE_POST_MARKET	TRD_NBBO_DAY	Trade Value of the Post-Market Trading Session
 TRADE_VALUE_BLOCK	TRD_NBBO_DAY	Block Traded Value where block is a trade with value > $200,000 or volume > 10,000
-TRADE_VENUE	TRD	Identifies the venue where a trade was executed.   Typically a MIC, with the special values "XOFF" for off-exchange and "SINT" for Systematic Internaliser trades.
+TRADE_VENUE	TRD, TRD_TCA	Identifies the venue where a trade was executed.   Typically a MIC, with the special values "XOFF" for off-exchange and "SINT" for Systematic Internaliser trades.
 TRADE_YIELD	TRD	Yield equivalent to the trade price
 TRADER_ID	QTE	Identifies the individual trader / dealer that published a quote
 TRADING_CODE	STAT	ID used to identify the instrument in the trading system
@@ -652,22 +706,28 @@ UNDERLYING_SEC_TYPE	STAT	Underlying asset class
 UNDERLYING_SYMBOL	STAT	Symbol of the underlying instrument
 UNPAIRED_SIDE	IND	During a closing auction on NYSE, indicates if one side of the orderbook has excess executable orders at the imbalance reference price.
 UNPAIRED_VOLUME	IND	For NYSE closing auctions, indicates the volume of excess orders on the side of the imbalance that are priced at or better than the imbalance reference price.
-UPDATE_TYPE	DAY, QTE, PRL_FULL, REF_PRICE	Type of update
+UPDATE_TYPE	DAY, QTE, PRL_FULL, REF_PRICE, RFC	Type of update
 VALOREN	STAT	Valor number
 VEGA	DAY	Option vega, i.e. the rate of change of an option's price relative to the implied volatility of its underlying
-VENUE_ID	MKT, DAY	Venue to which the tick relates. Typically a MIC.
+VENUE_ID	MKT, DAY, QTE_NBBO_DAY, TRD_NBBO_DAY	Venue to which the tick relates. Typically a MIC.
+VOLATILITY_5D	KEY_DATA	Price volatility over the last 5 trading days
+VOLATILITY_10D	KEY_DATA	Price volatility over the last 10 trading days
+VOLATILITY_20D	KEY_DATA	Price volatility over the last 20 trading days
+VOLATILITY_30D	KEY_DATA	Price volatility over the last 30 trading days
+VOLATILITY_50D	KEY_DATA	Price volatility over the last 50 trading days
+VOLATILITY_252D	KEY_DATA	Price volatility over the last 252 trading days
 VOLUME	DAY, TRD_1M, TRD_1D, VWAP_1H, DPRC, DFUT, TRD_NBBO_DAY, SNAP_TRD, SNAP	DAY: Total volume traded on the current trading day  TRD_1M, VWAP_1H: Total volume of eligible trades in the current bar interval
 VW_ASK_RMS	VBBO	Volume-weighted ask at the Retail Market Size (RMS).  [i.e. if a buy order was entered with size equal to the RMS, this would be the expected volume-weighted execution price]
 VW_ASK_SMS	VBBO	Volume-weighted ask at the Standard Market Size (SMS)
 VW_BID_RMS	VBBO	Volume-weighted bid at the Retail Market Size (RMS)  [i.e. if a sell order was entered with size equal to the RMS, this would be the expected volume-weighted execution price]
 VW_BID_SMS	VBBO	Volume-weighted bid at the Standard Market Size (SMS)
-VOLUME_AUCTION	DAY	Volume traded during auctions. Includes all auction types.
-VOLUME_CONTINUOUS	DAY	Volume traded in the main orderbook during continuous trading
-VOLUME_DARK	DAY	Volume traded in a dark orderbook
+VOLUME_AUCTION	DAY, TRD_NBBO_DAY	Volume traded during auctions. Includes all auction types.
+VOLUME_CONTINUOUS	DAY, TRD_NBBO_DAY	Volume traded in the main orderbook during continuous trading
+VOLUME_DARK	DAY, TRD_NBBO_DAY	Volume traded in a dark orderbook
 VOLUME_EXTENDED	SNAP_TRD, SNAP	Volume of the Pre and Post-Market Trading Sessions
 VOLUME_GREY	DAY	Volume traded against non-displayed orders in a lit orderbook
 VOLUME_HIDDEN	DAY	Volume traded against hidden orders in a lit orderbook
-VOLUME_LIT	DAY	Volume traded in a lit orderbook
+VOLUME_LIT	DAY, TRD_NBBO_DAY	Volume traded in a lit orderbook
 VOLUME_AT_MID	TRD_NBBO_DAY	Main Session Volume for Trades at the NBBO Mid
 VOLUME_AT_NBBO	TRD_NBBO_DAY	Main Session Volume for Trades at the NBBO
 VOLUME_INSIDE_NBBO	TRD_NBBO_DAY	Main Session Volume for Trades inside the NBBO, excluding Mid

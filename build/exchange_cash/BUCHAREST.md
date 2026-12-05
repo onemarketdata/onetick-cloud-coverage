@@ -29,13 +29,13 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| Bond               |            255 | 28.62%       |
+| Bond               |            262 | 29.34%       |
 | ETF                |             11 | 1.23%        |
-| Equity             |            348 | 39.06%       |
-| Index              |             12 | 1.35%        |
+| Equity             |            348 | 38.97%       |
+| Index              |             14 | 1.57%        |
 | Investment Fund    |              3 | 0.34%        |
-| Structured Product |            262 | 29.41%       |
-| Total              |            891 | 100%         |
+| Structured Product |            255 | 28.56%       |
+| Total              |            893 | 100%         |
 
 
 Consists of 2 Databases

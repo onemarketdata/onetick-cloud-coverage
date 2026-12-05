@@ -8,6 +8,7 @@ The last 10 Market Holidays are listed
 
 | Activity Name   | Time Zone        | Start Date   | End Date   | Start Time   | End Time   |
 |-----------------|------------------|--------------|------------|--------------|------------|
+| Full Holiday    | Europe/Bucharest | 2026-12-25   | 2026-12-25 | 00:00        | 24:00      |
 | Full Holiday    | Europe/Bucharest | 2026-12-01   | 2026-12-01 | 00:00        | 24:00      |
 | Full Holiday    | Europe/Bucharest | 2026-11-30   | 2026-11-30 | 00:00        | 24:00      |
 | Full Holiday    | Europe/Bucharest | 2026-06-01   | 2026-06-01 | 00:00        | 24:00      |
@@ -17,5 +18,4 @@ The last 10 Market Holidays are listed
 | Full Holiday    | Europe/Bucharest | 2026-01-07   | 2026-01-07 | 00:00        | 24:00      |
 | Full Holiday    | Europe/Bucharest | 2026-01-06   | 2026-01-06 | 00:00        | 24:00      |
 | Full Holiday    | Europe/Bucharest | 2026-01-02   | 2026-01-02 | 00:00        | 24:00      |
-| Full Holiday    | Europe/Bucharest | 2026-01-01   | 2026-01-01 | 00:00        | 24:00      |
 

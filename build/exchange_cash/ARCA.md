@@ -3,7 +3,7 @@
 Trades, Quotes, Auction Imbalances and Book depth from NYSE Arca, a fully electronic US equities exchange owned by NYSE’s parent company, Intercontinental Exchange, with history from May 2025. Originally the Archipelago Exchange (ArcaEx), it merged with the NYSE in 2006, and it is now the leading listing and trading venue for exchange-traded products such as ETFs and ETNs. Full L1 history for NYSE Arca from the Consolidated Tape is available in the US_COMP dataset.
 
 * Country: USA United States [US]
-* Mkt Hours: 09:30-16:00
+* Mkt Hours: 21:00-20:00
 * Time Zone: America/New_York
 * Start Date: 20250501
 * Real Time Available: No
@@ -29,21 +29,21 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| ADR                |            403 | 3.03%        |
-| Corporate Bond     |             57 | 0.43%        |
-| ETF                |           5652 | 42.43%       |
+| ADR                |            404 | 3.03%        |
+| Corporate Bond     |             55 | 0.41%        |
+| ETF                |           5726 | 42.89%       |
 | ETN                |             45 | 0.34%        |
-| ETV                |             90 | 0.68%        |
-| Equity             |           5233 | 39.29%       |
-| Fund               |            335 | 2.52%        |
-| Preferred Stock    |            429 | 3.22%        |
+| ETV                |             90 | 0.67%        |
+| Equity             |           5204 | 38.98%       |
+| Fund               |            334 | 2.5%         |
+| Preferred Stock    |            431 | 3.23%        |
 | Right              |            121 | 0.91%        |
 | Structured Product |            155 | 1.16%        |
-| Test               |             57 | 0.43%        |
-| Unit               |            310 | 2.33%        |
-| Unknown            |              1 | 0.01%        |
-| Warrant            |            432 | 3.24%        |
-| Total              |          13320 | 100%         |
+| Test               |             58 | 0.43%        |
+| Unit               |            305 | 2.28%        |
+| Unknown            |              7 | 0.05%        |
+| Warrant            |            415 | 3.11%        |
+| Total              |          13350 | 100%         |
 
 
 Consists of 2 Databases

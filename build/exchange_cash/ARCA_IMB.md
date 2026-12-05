@@ -3,7 +3,7 @@
 Opening and closing auction imbalance messages for NYSE Arca, with history from August 2025 and real-time data available. Each message reports paired shares, imbalance size and side and indicative match prices ahead of the auction, which matters most for ETFs because NYSE Arca is the main listing venue for US exchange-traded products.
 
 * Country: USA United States [US]
-* Mkt Hours: 09:30-16:00
+* Mkt Hours: 21:00-20:00
 * Time Zone: America/New_York
 * Start Date: 20250825
 * Real Time Available: Yes
@@ -29,7 +29,7 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Total           |           4149 | 100%         |
+| Total           |           4105 | 100%         |
 
 
 Consists of 1 Databases

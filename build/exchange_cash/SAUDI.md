@@ -30,8 +30,8 @@ Includes the following coverage:
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
 | Bond            |             62 | 13.03%       |
-| ETF             |             14 | 2.94%        |
-| Equity          |            377 | 79.2%        |
+| ETF             |             15 | 3.15%        |
+| Equity          |            376 | 78.99%       |
 | Mutual Fund     |              3 | 0.63%        |
 | REIT            |             20 | 4.2%         |
 | Total           |            476 | 100%         |
@@ -80,5 +80,6 @@ Database includes the following tick types:
 Database includes the following tick types:
 
 * DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
+* STAT - Static data, e.g. ISIN, description, security type
 
 

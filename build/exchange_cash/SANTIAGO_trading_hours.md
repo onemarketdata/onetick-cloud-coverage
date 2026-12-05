@@ -8,6 +8,7 @@ Trading Hours are divided into multiple sessions
 
 | Session Name   | Time Zone        | Start Time   | End Time   |
 |----------------|------------------|--------------|------------|
-| PRE_MARKET     | America/Santiago | 09:00        | 09:25      |
-| MARKET         | America/Santiago | 09:30        | 17:01      |
+| PRE_MARKET     | America/Santiago | 08:45        | 09:05      |
+| MARKET         | America/Santiago | 09:05        | 16:00      |
+| POST_MARKET    | America/Santiago | 16:00        | 16:05      |
 

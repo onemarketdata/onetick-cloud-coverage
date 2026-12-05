@@ -29,11 +29,11 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| ETF             |             52 | 3.22%        |
-| Equity          |            963 | 59.67%       |
-| Index           |             45 | 2.79%        |
-| Warrant         |            554 | 34.32%       |
-| Total           |           1614 | 100%         |
+| ETF             |             51 | 3.45%        |
+| Equity          |            944 | 63.91%       |
+| Index           |             46 | 3.11%        |
+| Warrant         |            436 | 29.52%       |
+| Total           |           1477 | 100%         |
 
 
 Consists of 3 Databases

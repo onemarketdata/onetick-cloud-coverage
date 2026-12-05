@@ -1,6 +1,6 @@
 # Frankfurt Stock Exchange
 
-Trades, quotes and bars from Börse Frankfurt, the Frankfurt Stock Exchange’s specialist-based market operated by Deutsche Börse, with history from December 2018. It is aimed at retail investors and offers a very large range of international shares, bonds, ETFs and funds with specialist quotes; for Germany’s main electronic market use XETRA. Covered stocks include DAX constituents.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
+Trades, quotes and bars from B?rse Frankfurt, the Frankfurt Stock Exchange’s specialist-based market operated by Deutsche B?rse, with history from December 2018. It is aimed at retail investors and offers a very large range of international shares, bonds, ETFs and funds with specialist quotes; for Germany’s main electronic market use XETRA. Covered stocks include DAX constituents.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
 
 * Country: Germany [DE]
 * Mkt Hours: 08:00-17:00
@@ -29,14 +29,13 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Bond            |          35758 | 63.7%        |
-| ETC             |            201 | 0.36%        |
-| ETF             |           2999 | 5.34%        |
-| ETN             |            364 | 0.65%        |
-| Equity          |          14551 | 25.92%       |
-| Fund            |           2259 | 4.02%        |
-| Right           |              1 | 0.0%         |
-| Total           |          56133 | 100%         |
+| Bond            |          35809 | 63.59%       |
+| ETC             |            202 | 0.36%        |
+| ETF             |           3066 | 5.44%        |
+| ETN             |            373 | 0.66%        |
+| Equity          |          14623 | 25.97%       |
+| Fund            |           2242 | 3.98%        |
+| Total           |          56315 | 100%         |
 
 
 Consists of 3 Databases

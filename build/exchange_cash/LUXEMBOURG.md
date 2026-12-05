@@ -29,21 +29,22 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| Bond               |          48113 | 83.91%       |
-| Convertible Bond   |              9 | 0.02%        |
-| Corporate Bond     |            180 | 0.31%        |
+| Bond               |          48643 | 83.45%       |
+| Convertible Bond   |             11 | 0.02%        |
+| Corporate Bond     |            189 | 0.32%        |
 | Depository Receipt |             97 | 0.17%        |
-| ETF                |            154 | 0.27%        |
-| Equity             |             28 | 0.05%        |
+| ETF                |            160 | 0.27%        |
+| Equity             |             26 | 0.04%        |
 | Index              |             33 | 0.06%        |
-| Investment Fund    |           2185 | 3.81%        |
-| Mortgage Bond      |            267 | 0.47%        |
-| Municipal Bond     |            359 | 0.63%        |
+| Investment Fund    |           2217 | 3.8%         |
+| Mortgage Bond      |            269 | 0.46%        |
+| Municipal Bond     |            361 | 0.62%        |
 | Preferred Stock    |              4 | 0.01%        |
-| REIT               |              4 | 0.01%        |
-| Structured Product |           5067 | 8.84%        |
-| Warrant            |            837 | 1.46%        |
-| Total              |          57337 | 100%         |
+| REIT               |              3 | 0.01%        |
+| Right              |              1 | 0.0%         |
+| Structured Product |           5454 | 9.36%        |
+| Warrant            |            825 | 1.42%        |
+| Total              |          58293 | 100%         |
 
 
 Consists of 3 Databases

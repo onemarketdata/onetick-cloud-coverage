@@ -68,6 +68,7 @@ The following fields have Enumerations:
 |               17 | Trade cancellation                               |
 |               22 | Block trade                                      |
 |               23 | Exchange of contract for related position (ECRP) |
+|               25 | Inter-market spread trade                        |
 |                4 | Late reported (in correct sequence)              |
 |                5 | Opening trade                                    |
 

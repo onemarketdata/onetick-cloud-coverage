@@ -30,21 +30,22 @@ Includes the following coverage:
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
 | Depository Receipt |              1 | 0.09%        |
-| Equity             |            891 | 77.41%       |
-| Index              |             64 | 5.56%        |
+| Equity             |            889 | 77.64%       |
+| Index              |             64 | 5.59%        |
 | Mutual Fund        |              1 | 0.09%        |
-| Preferred Stock    |            111 | 9.64%        |
-| REIT               |             23 | 2.0%         |
-| Right              |             20 | 1.74%        |
-| Unknown            |             37 | 3.21%        |
+| Preferred Stock    |            107 | 9.34%        |
+| REIT               |             22 | 1.92%        |
+| Right              |             18 | 1.57%        |
+| Unknown            |             40 | 3.49%        |
 | Warrant            |              3 | 0.26%        |
-| Total              |           1151 | 100%         |
+| Total              |           1145 | 100%         |
 
 
-Consists of 2 Databases
+Consists of 3 Databases
 
 * `KOREA_EQ`  - Tick Data
 * `KOREA_EQ_BARS`  - 1 Minute Bars
+* `KOREA_EQ_DAILY`  - End of Day Metrics
 
 
 
@@ -53,6 +54,7 @@ Consists of 2 Databases
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * IDX - Index values
 * QTE - Best bid / offer quotes
 * STAT - Static data, e.g. ISIN, description, security type
@@ -66,9 +68,20 @@ Database includes the following tick types:
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * QTE_1M - 1-minute quote bars
 * TRD_1D - Daily trade bars
 * TRD_1M - 1-minute trade bars
 * VWAP_1H - 1-hour VWAP bars
+
+
+
+
+
+## KOREA_EQ_DAILY
+
+Database includes the following tick types:
+
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 
 

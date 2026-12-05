@@ -26,11 +26,12 @@ It covers:
 * `BYX` - Cboe BYX
 * `BZX` - Cboe BZX Equities
 * `CBOE_APA` - Cboe Europe Trade Reporting
-* `CBOE_AU` - TMX Australia (CXA)
+* `CBOE_AU` - TMX Australia (formerly Cboe Australia) (CXA)
 * `CBOE_JP` - Cboe Japan
 * `COLOMBIA` - Colombia Stock Exchange
 * `CSE` - Canadian Securities Exchange
 * `CSE2` - CSE2 Exchange
+* `CIX` - CIX Trading
 * `CX2` - Nasdaq CX2
 * `CXC` - Nasdaq CXC
 * `CXE` - Cboe CXE (Chi-X Europe)

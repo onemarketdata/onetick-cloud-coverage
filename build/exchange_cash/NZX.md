@@ -29,14 +29,14 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Bond            |             17 | 8.63%        |
-| ETF             |             44 | 22.34%       |
-| Equity          |            124 | 62.94%       |
-| Fund            |              5 | 2.54%        |
+| Bond            |             16 | 8.21%        |
+| ETF             |             44 | 22.56%       |
+| Equity          |            123 | 63.08%       |
+| Fund            |              5 | 2.56%        |
 | Preferred Stock |              1 | 0.51%        |
 | Right           |              1 | 0.51%        |
-| Warrant         |              5 | 2.54%        |
-| Total           |            197 | 100%         |
+| Warrant         |              5 | 2.56%        |
+| Total           |            195 | 100%         |
 
 
 Consists of 3 Databases

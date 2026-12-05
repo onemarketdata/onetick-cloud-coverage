@@ -29,8 +29,8 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Unknown         |          13004 | 100.0%       |
-| Total           |          13004 | 100%         |
+| Unknown         |          13002 | 100.0%       |
+| Total           |          13002 | 100%         |
 
 
 Consists of 2 Databases

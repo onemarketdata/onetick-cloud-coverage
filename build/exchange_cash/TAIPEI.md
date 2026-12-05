@@ -29,16 +29,16 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Corporate Bond  |            396 | 2.82%        |
-| ETF             |            117 | 0.83%        |
+| Corporate Bond  |            394 | 2.67%        |
+| ETF             |            117 | 0.79%        |
 | ETN             |              6 | 0.04%        |
-| Equity          |           1265 | 9.02%        |
-| Index           |            101 | 0.72%        |
+| Equity          |           1279 | 8.66%        |
+| Index           |            100 | 0.68%        |
 | Investment Fund |              3 | 0.02%        |
 | Preferred Stock |              1 | 0.01%        |
-| Unknown         |             28 | 0.2%         |
-| Warrant         |          12107 | 86.33%       |
-| Total           |          14024 | 100%         |
+| Unknown         |             34 | 0.23%        |
+| Warrant         |          12829 | 86.9%        |
+| Total           |          14763 | 100%         |
 
 
 Consists of 3 Databases
@@ -87,6 +87,5 @@ Database includes the following tick types:
 Database includes the following tick types:
 
 * DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
-* STAT - Static data, e.g. ISIN, description, security type
 
 

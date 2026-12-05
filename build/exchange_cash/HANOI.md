@@ -33,10 +33,11 @@ Includes the following coverage:
 | Total           |            304 | 100%         |
 
 
-Consists of 2 Databases
+Consists of 3 Databases
 
 * `HANOI`  - Tick Data
 * `HANOI_BARS`  - 1 Minute Bars
+* `HANOI_DAILY`  - End of Day Metrics
 
 
 
@@ -65,5 +66,15 @@ Database includes the following tick types:
 * TRD_1D - Daily trade bars
 * TRD_1M - 1-minute trade bars
 * VWAP_1H - 1-hour VWAP bars
+
+
+
+
+
+## HANOI_DAILY
+
+Database includes the following tick types:
+
+* STAT - Static data, e.g. ISIN, description, security type
 
 

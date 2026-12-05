@@ -29,17 +29,16 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| Bond               |           9239 | 87.66%       |
-| Depository Receipt |             44 | 0.42%        |
-| ETF                |            110 | 1.04%        |
-| Equity             |            569 | 5.4%         |
+| Bond               |           9320 | 87.64%       |
+| Depository Receipt |             44 | 0.41%        |
+| ETF                |            112 | 1.05%        |
+| Equity             |            571 | 5.37%        |
 | Investment Fund    |              3 | 0.03%        |
 | Preferred Stock    |              2 | 0.02%        |
-| REIT               |             26 | 0.25%        |
-| Right              |              2 | 0.02%        |
-| Structured Product |            524 | 4.97%        |
+| REIT               |             26 | 0.24%        |
+| Structured Product |            537 | 5.05%        |
 | Unit Trust         |             20 | 0.19%        |
-| Total              |          10539 | 100%         |
+| Total              |          10635 | 100%         |
 
 
 Consists of 3 Databases
@@ -87,6 +86,7 @@ Database includes the following tick types:
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * STAT - Static data, e.g. ISIN, description, security type
 
 

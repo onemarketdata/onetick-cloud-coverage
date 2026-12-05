@@ -30,15 +30,15 @@ Includes the following coverage:
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
 | Debenture       |              3 | 0.17%        |
-| Equity          |           1674 | 95.71%       |
+| Equity          |           1671 | 95.87%       |
 | Fund            |              2 | 0.11%        |
 | Preferred Stock |              7 | 0.4%         |
 | REIT            |              7 | 0.4%         |
-| Right           |              2 | 0.11%        |
+| Right           |              3 | 0.17%        |
 | Test            |             12 | 0.69%        |
 | Unknown         |              1 | 0.06%        |
-| Warrant         |             41 | 2.34%        |
-| Total           |           1749 | 100%         |
+| Warrant         |             37 | 2.12%        |
+| Total           |           1743 | 100%         |
 
 
 Consists of 3 Databases

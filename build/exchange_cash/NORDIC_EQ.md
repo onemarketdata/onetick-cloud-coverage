@@ -29,16 +29,16 @@ Includes the following coverage:
 
 | Security Type      |   # of Symbols | % of Total   |
 |--------------------|----------------|--------------|
-| Bond               |             65 | 3.01%        |
+| Bond               |             60 | 2.74%        |
 | Depository Receipt |              5 | 0.23%        |
-| ETF                |             32 | 1.48%        |
-| ETN                |             16 | 0.74%        |
-| Equity             |           1429 | 66.16%       |
-| Investment Fund    |            496 | 22.96%       |
-| Preferred Stock    |              9 | 0.42%        |
-| Right              |             14 | 0.65%        |
-| Unknown            |             94 | 4.35%        |
-| Total              |           2160 | 100%         |
+| ETF                |             34 | 1.55%        |
+| ETN                |             16 | 0.73%        |
+| Equity             |           1433 | 65.43%       |
+| Investment Fund    |            495 | 22.6%        |
+| Preferred Stock    |              9 | 0.41%        |
+| Right              |             32 | 1.46%        |
+| Unknown            |            106 | 4.84%        |
+| Total              |           2190 | 100%         |
 
 
 Consists of 4 Databases

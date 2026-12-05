@@ -29,17 +29,17 @@ Includes the following coverage:
 
 | Security Type    |   # of Symbols | % of Total   |
 |------------------|----------------|--------------|
-| Bond             |           1701 | 7.07%        |
-| Convertible Bond |            161 | 0.67%        |
-| Corporate Bond   |           3169 | 13.17%       |
-| ETF              |            766 | 3.18%        |
-| Equity           |           2942 | 12.22%       |
-| Government Bond  |          14932 | 62.04%       |
-| Mutual Fund      |            345 | 1.43%        |
+| Bond             |           1747 | 7.13%        |
+| Convertible Bond |            163 | 0.67%        |
+| Corporate Bond   |           3218 | 13.14%       |
+| ETF              |            782 | 3.19%        |
+| Equity           |           2941 | 12.01%       |
+| Government Bond  |          15267 | 62.32%       |
+| Mutual Fund      |            344 | 1.4%         |
 | Preferred Stock  |              2 | 0.01%        |
-| REIT             |             29 | 0.12%        |
-| Unknown          |             23 | 0.1%         |
-| Total            |          24070 | 100%         |
+| REIT             |             32 | 0.13%        |
+| Unknown          |              1 | 0.0%         |
+| Total            |          24497 | 100%         |
 
 
 Consists of 3 Databases
@@ -55,6 +55,7 @@ Consists of 3 Databases
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * LULD - Limit Up / Limit Down price levels
 * MKT - Market phase / instrument status information
 * QTE - Best bid / offer quotes
@@ -69,6 +70,7 @@ Database includes the following tick types:
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * MKT - Market phase / instrument status information
 * QTE_1M - 1-minute quote bars
 * TRD_1D - Daily trade bars
@@ -83,6 +85,7 @@ Database includes the following tick types:
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * STAT - Static data, e.g. ISIN, description, security type
 
 

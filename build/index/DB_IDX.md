@@ -1,6 +1,6 @@
 # Deutsche Boerse / STOXX Indices
 
-Index values from Deutsche Börse and STOXX, with volatility indices and iNAVs from August 2013 and all other DAX and STOXX indices from January 2017. Key indices include the DAX, MDAX, SDAX and TecDAX, the EURO STOXX 50 and STOXX Europe 600, the VSTOXX and VDAX-NEW volatility indices, and intraday indicative net asset values (iNAVs) for ETFs.
+Index values from Deutsche B?rse and STOXX, with volatility indices and iNAVs from August 2013 and all other DAX and STOXX indices from January 2017. Key indices include the DAX, MDAX, SDAX and TecDAX, the EURO STOXX 50 and STOXX Europe 600, the VSTOXX and VDAX-NEW volatility indices, and intraday indicative net asset values (iNAVs) for ETFs.
 
 * Country: Germany [DE]
 * Mkt Hours: 08:00-17:00
@@ -30,8 +30,8 @@ Includes the following coverage:
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
 | INAV            |             44 | 0.31%        |
-| Index           |          14195 | 99.69%       |
-| Total           |          14239 | 100%         |
+| Index           |          14232 | 99.69%       |
+| Total           |          14276 | 100%         |
 
 
 Consists of 2 Databases

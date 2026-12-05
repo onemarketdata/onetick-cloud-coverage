@@ -29,12 +29,12 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Bond            |            428 | 63.98%       |
-| ETF             |             88 | 13.15%       |
-| Equity          |            138 | 20.63%       |
-| Index           |             10 | 1.49%        |
-| Unknown         |              5 | 0.75%        |
-| Total           |            669 | 100%         |
+| Bond            |            474 | 66.67%       |
+| ETF             |             88 | 12.38%       |
+| Equity          |            138 | 19.41%       |
+| Index           |             10 | 1.41%        |
+| Unknown         |              1 | 0.14%        |
+| Total           |            711 | 100%         |
 
 
 Consists of 3 Databases

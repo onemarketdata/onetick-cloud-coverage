@@ -29,8 +29,8 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Future          |             36 | 100.0%       |
-| Total           |             36 | 100%         |
+| Future          |             42 | 100.0%       |
+| Total           |             42 | 100%         |
 
 
 Consists of 2 Databases

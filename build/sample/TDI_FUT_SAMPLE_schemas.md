@@ -9,11 +9,29 @@ A sample of the TDI_FUT database, a curated list of more than 280 of the most li
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * QTE - Best bid / offer quotes
 * STAT - Static data, e.g. ISIN, description, security type
 * TRD - Trades
 
 
+
+### TDI_FUT_SAMPLE - DAY
+
+Daily price and statistical data, e.g. closing price, settlement price, open interest
+
+#### TDI_FUT_SAMPLE - DAY Table Schema
+
+| Field        | Data Type   | Description                                                                                                                                                    |
+|--------------|-------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| SYMBOL_NAME  | string      | Symbol Name (Exchange Symbol for Equities & ETFs, and Starting with Exchange Product Code for Derivative Markets followed by expiry and strike as appropriate) |
+| TIMESTAMP    | nsectime    | Event Timestamp (typically at a nano-second resolution)                                                                                                        |
+| OPEN         | double      | Open price for the current trading day                                                                                                                         |
+| HIGH         | double      | DAY: High price for the current trading day  TRD_1M: Price of the highest-priced eligible trade in the current bar interval                                    |
+| LOW          | double      | DAY: Low price for the current trading day.  TRD_1M: Price of the lowest-priced eligible trade in the current bar interval                                     |
+| SETTLE_PRICE | double      | Settlement price                                                                                                                                               |
+| VOLUME       | long        | DAY: Total volume traded on the current trading day  TRD_1M, VWAP_1H: Total volume of eligible trades in the current bar interval                              |
+| OPEN_INT     | double      | Open interest for futures / options                                                                                                                            |
 
 ### TDI_FUT_SAMPLE - QTE
 
@@ -158,3 +176,52 @@ Database includes the following tick types:
 | TRADE_TICK_COUNT | long        | Number of eligible trades in the current bar interval                                                                                                                                                                                  |
 | CLOUD_DB         | string[32]  | In composite DBs: Identifies the source database for each tick.  In bars DBs: Identifies the database containing the tick data used to calculate the bars.                                                                             |
 | OMDSEQ           | uint        | Sequence number allowing ticks of different types at the same timestamp to be sorted into the correct chronological order.  e.g. if a trade and a quote have the same timestamp, the one with the lower value of OMDSEQ arrived first. |
+
+
+
+## TDI_FUT_SAMPLE_DAILY
+
+Database includes the following tick types:
+
+* STAT - Static data, e.g. ISIN, description, security type
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
+
+
+
+### TDI_FUT_SAMPLE_DAILY - STAT
+
+Static data, e.g. ISIN, description, security type
+
+#### TDI_FUT_SAMPLE_DAILY - STAT Table Schema
+
+| Field           | Data Type   | Description                                                                                                                                                                                                                                |
+|-----------------|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| SYMBOL_NAME     | string      | Symbol Name (Exchange Symbol for Equities & ETFs, and Starting with Exchange Product Code for Derivative Markets followed by expiry and strike as appropriate)                                                                             |
+| TIMESTAMP       | nsectime    | Event Timestamp (typically at a nano-second resolution)                                                                                                                                                                                    |
+| CONTRACT_SIZE   | double      | Indicates a derivative’s underlying quantity                                                                                                                                                                                               |
+| TICK_VALUE      | double      | Tick value, i.e. the profit / loss per contract resulting from a price movement equal to TICK_SIZE.                                                                                                                                        |
+| NAME            | string[200] | Description of the instrument                                                                                                                                                                                                              |
+| EXCH_SYMBOL     | string[20]  | Ticker symbol specified by the exchange                                                                                                                                                                                                    |
+| PRODUCT_CODE    | string[10]  | Root code of a futures / options product, as specified by the exchange (e.g. CL for Crude Oil futures on NYMEX).   For inter-product spreads, PRODUCT_CODE will include both products, e.g. AB-CD for a spread between products AB and CD. |
+| CURRENCY        | string[3]   | Currency in which the instrument’s price is expressed (or nominal currency for bonds traded as a % of nominal).                                                                                                                            |
+| EXPIRATION_DATE | string[8]   | Date when a derivative expires (YYYYMMDD)                                                                                                                                                                                                  |
+| TICK_SIZE_TYPE  | string[8]   | Indicates the type of tick size carried by TICK_SIZE. Values are Static or Variable.                                                                                                                                                       |
+| TICK_SIZE       | string[50]  | Tick size / minimum price increment. All order prices must be a multiple of the tick size.                                                                                                                                                 |
+| TDI_MULTIPLIER  | string[64]  | Multiplier                                                                                                                                                                                                                                 |
+
+### TDI_FUT_SAMPLE_DAILY - DAY
+
+Daily price and statistical data, e.g. closing price, settlement price, open interest
+
+#### TDI_FUT_SAMPLE_DAILY - DAY Table Schema
+
+| Field        | Data Type   | Description                                                                                                                                                    |
+|--------------|-------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| SYMBOL_NAME  | string      | Symbol Name (Exchange Symbol for Equities & ETFs, and Starting with Exchange Product Code for Derivative Markets followed by expiry and strike as appropriate) |
+| TIMESTAMP    | nsectime    | Event Timestamp (typically at a nano-second resolution)                                                                                                        |
+| OPEN         | double      | Open price for the current trading day                                                                                                                         |
+| HIGH         | double      | DAY: High price for the current trading day  TRD_1M: Price of the highest-priced eligible trade in the current bar interval                                    |
+| LOW          | double      | DAY: Low price for the current trading day.  TRD_1M: Price of the lowest-priced eligible trade in the current bar interval                                     |
+| SETTLE_PRICE | double      | Settlement price                                                                                                                                               |
+| VOLUME       | long        | DAY: Total volume traded on the current trading day  TRD_1M, VWAP_1H: Total volume of eligible trades in the current bar interval                              |
+| OPEN_INT     | double      | Open interest for futures / options                                                                                                                            |

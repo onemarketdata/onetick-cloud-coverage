@@ -29,12 +29,12 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Bond            |              2 | 0.04%        |
-| ETF             |           2547 | 55.05%       |
-| Equity          |           2003 | 43.29%       |
-| Investment Fund |             72 | 1.56%        |
-| Preferred Stock |              3 | 0.06%        |
-| Total           |           4627 | 100%         |
+| Bond            |              2 | 0.08%        |
+| ETF             |             16 | 0.64%        |
+| Equity          |           2419 | 96.18%       |
+| Investment Fund |             72 | 2.86%        |
+| Preferred Stock |              6 | 0.24%        |
+| Total           |           2515 | 100%         |
 
 
 Consists of 4 Databases

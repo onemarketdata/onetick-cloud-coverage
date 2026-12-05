@@ -1,6 +1,6 @@
 # European Energy Exchange (EEX)
 
-Futures with Trades, Quotes and bars from the European Energy Exchange (EEX), the Leipzig-based exchange in Deutsche Börse Group, with history from August 2019. EEX is the main European venue for power futures, such as German, French and Italian baseload and peakload contracts, and also lists natural gas, EU emissions allowances and freight contracts.
+Futures with Trades, Quotes and bars from the European Energy Exchange (EEX), the Leipzig-based exchange in Deutsche B?rse Group, with history from August 2019. EEX is the main European venue for power futures, such as German, French and Italian baseload and peakload contracts, and also lists natural gas, EU emissions allowances and freight contracts.
 
 * Country: Germany [DE]
 * Mkt Hours: 08:00-17:00
@@ -29,10 +29,10 @@ Includes the following coverage:
 
 | Security Type   |   # of Symbols | % of Total   |
 |-----------------|----------------|--------------|
-| Future          |           3898 | 7.1%         |
-| Futures Spread  |           2549 | 4.65%        |
-| Option          |          48422 | 88.25%       |
-| Total           |          54869 | 100%         |
+| Future          |           3921 | 7.25%        |
+| Futures Spread  |           2833 | 5.24%        |
+| Option          |          47334 | 87.51%       |
+| Total           |          54088 | 100%         |
 
 
 Consists of 3 Databases
