@@ -9,6 +9,7 @@ Trades, quotes and bars from the Colombia Stock Exchange (Bolsa de Valores de Co
 
 Database includes the following tick types:
 
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
 * IDX - Index values
 * MKT - Market phase / instrument status information
 * QTE - Best bid / offer quotes
@@ -16,6 +17,23 @@ Database includes the following tick types:
 * TRD - Trades
 
 
+
+### COLOMBIA - DAY
+
+Daily price and statistical data, e.g. closing price, settlement price, open interest
+
+#### COLOMBIA - DAY Table Schema
+
+| Field       | Data Type   | Description                                                                                                                                                                                                                            |
+|-------------|-------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| SYMBOL_NAME | string      | Symbol Name (Exchange Symbol for Equities & ETFs, and Starting with Exchange Product Code for Derivative Markets followed by expiry and strike as appropriate)                                                                         |
+| TIMESTAMP   | nsectime    | Event Timestamp (typically at a nano-second resolution)                                                                                                                                                                                |
+| OPEN        | double      | Open price for the current trading day                                                                                                                                                                                                 |
+| HIGH        | double      | DAY: High price for the current trading day  TRD_1M: Price of the highest-priced eligible trade in the current bar interval                                                                                                            |
+| LOW         | double      | DAY: Low price for the current trading day.  TRD_1M: Price of the lowest-priced eligible trade in the current bar interval                                                                                                             |
+| CLOSE       | double      | Closing price                                                                                                                                                                                                                          |
+| VOLUME      | long        | DAY: Total volume traded on the current trading day  TRD_1M, VWAP_1H: Total volume of eligible trades in the current bar interval                                                                                                      |
+| OMDSEQ      | uint        | Sequence number allowing ticks of different types at the same timestamp to be sorted into the correct chronological order.  e.g. if a trade and a quote have the same timestamp, the one with the lower value of OMDSEQ arrived first. |
 
 ### COLOMBIA - IDX
 

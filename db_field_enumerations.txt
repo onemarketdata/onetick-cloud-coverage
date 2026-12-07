@@ -2024,7 +2024,7 @@ CA_COMP	BUYER	84	Independent Trading Group
 CA_COMP	BUYER	85	Scotia Capital Inc.
 CA_COMP	BUYER	86	Pictet Canada L.P.
 CA_COMP	BUYER	87	Beacon Securities Ltd.
-CA_COMP	BUYER	88	AvisoﬂFinancial Inc.
+CA_COMP	BUYER	88	Aviso√üFinancial Inc.
 CA_COMP	BUYER	89	Raymond James Ltd.
 CA_COMP	BUYER	9	BMO Nesbitt Burns Inc.
 CA_COMP	BUYER	90	Barclays Capital Canada Inc.
@@ -2134,7 +2134,7 @@ CA_COMP	SELLER	84	Independent Trading Group
 CA_COMP	SELLER	85	Scotia Capital Inc.
 CA_COMP	SELLER	86	Pictet Canada L.P.
 CA_COMP	SELLER	87	Beacon Securities Ltd.
-CA_COMP	SELLER	88	AvisoﬂFinancial Inc.
+CA_COMP	SELLER	88	Aviso√üFinancial Inc.
 CA_COMP	SELLER	89	Raymond James Ltd.
 CA_COMP	SELLER	9	BMO Nesbitt Burns Inc.
 CA_COMP	SELLER	90	Barclays Capital Canada Inc.
@@ -2255,7 +2255,7 @@ CA_COMP_SAMPLE	BUYER	84	Independent Trading Group
 CA_COMP_SAMPLE	BUYER	85	Scotia Capital Inc.
 CA_COMP_SAMPLE	BUYER	86	Pictet Canada L.P.
 CA_COMP_SAMPLE	BUYER	87	Beacon Securities Ltd.
-CA_COMP_SAMPLE	BUYER	88	AvisoﬂFinancial Inc.
+CA_COMP_SAMPLE	BUYER	88	Aviso√üFinancial Inc.
 CA_COMP_SAMPLE	BUYER	89	Raymond James Ltd.
 CA_COMP_SAMPLE	BUYER	9	BMO Nesbitt Burns Inc.
 CA_COMP_SAMPLE	BUYER	90	Barclays Capital Canada Inc.
@@ -2365,7 +2365,7 @@ CA_COMP_SAMPLE	SELLER	84	Independent Trading Group
 CA_COMP_SAMPLE	SELLER	85	Scotia Capital Inc.
 CA_COMP_SAMPLE	SELLER	86	Pictet Canada L.P.
 CA_COMP_SAMPLE	SELLER	87	Beacon Securities Ltd.
-CA_COMP_SAMPLE	SELLER	88	AvisoﬂFinancial Inc.
+CA_COMP_SAMPLE	SELLER	88	Aviso√üFinancial Inc.
 CA_COMP_SAMPLE	SELLER	89	Raymond James Ltd.
 CA_COMP_SAMPLE	SELLER	9	BMO Nesbitt Burns Inc.
 CA_COMP_SAMPLE	SELLER	90	Barclays Capital Canada Inc.

@@ -23,6 +23,7 @@ It covers:
 * `SHANGHAI_IDX` - Shanghai Stock Exchange - Indices
 * `SHENZHEN_IDX` - Shenzhen Stock Exchange - Indices
 * `SP_IDX` - S&P Indices
+* `SPAIN_REGIONAL_IDX` - Spanish Regional Indices
 * `ST_IDX` - Straits Times Indices
 * `SWISS_IDX` - SIX Swiss Exchange - Indices
 * `TOKYO_IDX` - Tokyo Stock Exchange - Indices

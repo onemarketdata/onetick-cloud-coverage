@@ -102,7 +102,7 @@ The following fields have Enumerations:
 |               85 | Scotia Capital Inc.                                           |
 |               86 | Pictet Canada L.P.                                            |
 |               87 | Beacon Securities Ltd.                                        |
-|               88 | Aviso?Financial Inc.                                          |
+|               88 | AvisoßFinancial Inc.                                          |
 |               89 | Raymond James Ltd.                                            |
 |                9 | BMO Nesbitt Burns Inc.                                        |
 |               90 | Barclays Capital Canada Inc.                                  |
@@ -237,7 +237,7 @@ The following fields have Enumerations:
 |               85 | Scotia Capital Inc.                                           |
 |               86 | Pictet Canada L.P.                                            |
 |               87 | Beacon Securities Ltd.                                        |
-|               88 | Aviso?Financial Inc.                                          |
+|               88 | AvisoßFinancial Inc.                                          |
 |               89 | Raymond James Ltd.                                            |
 |                9 | BMO Nesbitt Burns Inc.                                        |
 |               90 | Barclays Capital Canada Inc.                                  |

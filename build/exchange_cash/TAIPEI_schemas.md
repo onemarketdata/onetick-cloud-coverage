@@ -367,6 +367,7 @@ Daily trade bars
 Database includes the following tick types:
 
 * DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
+* STAT - Static data, e.g. ISIN, description, security type
 
 
 
@@ -397,3 +398,27 @@ Daily price and statistical data, e.g. closing price, settlement price, open int
 | VOLUME_OPENING_AUCTION | long        | Volume of the Opening Auction                                                                                                                                                                                                          |
 | VOLUME_CLOSING_AUCTION | long        | Volume of the Closing Auction                                                                                                                                                                                                          |
 | OMDSEQ                 | uint        | Sequence number allowing ticks of different types at the same timestamp to be sorted into the correct chronological order.  e.g. if a trade and a quote have the same timestamp, the one with the lower value of OMDSEQ arrived first. |
+
+### TAIPEI_DAILY - STAT
+
+Static data, e.g. ISIN, description, security type
+
+#### TAIPEI_DAILY - STAT Table Schema
+
+| Field           | Data Type   | Description                                                                                                                                                                                                                            |
+|-----------------|-------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| SYMBOL_NAME     | string      | Symbol Name (Exchange Symbol for Equities & ETFs, and Starting with Exchange Product Code for Derivative Markets followed by expiry and strike as appropriate)                                                                         |
+| TIMESTAMP       | nsectime    | Event Timestamp (typically at a nano-second resolution)                                                                                                                                                                                |
+| NAME            | string[160] | Description of the instrument                                                                                                                                                                                                          |
+| ISIN            | string[12]  | ISIN code                                                                                                                                                                                                                              |
+| EXCH_SYMBOL     | string[32]  | Ticker symbol specified by the exchange                                                                                                                                                                                                |
+| MIC             | string[4]   | Market Identifier Code (MIC, ISO 10383) identifying the market on which the instrument is traded                                                                                                                                       |
+| OPERATING_MIC   | string[4]   | Market Identifier Code (MIC, ISO 10383) of the exchange that operates the market on which the instrument is traded                                                                                                                     |
+| SEC_TYPE        | string[40]  | Security type, e.g. Equity, ETF, Future                                                                                                                                                                                                |
+| CURRENCY        | string[3]   | Currency in which the instrument’s price is expressed (or nominal currency for bonds traded as a % of nominal).                                                                                                                        |
+| EXPIRATION_DATE | string[8]   | Date when a derivative expires (YYYYMMDD)                                                                                                                                                                                              |
+| STRIKE_PRICE    | double      | Exercise price for options / warrants                                                                                                                                                                                                  |
+| LOT_SIZE        | double      | All standard order sizes must be an integer multiple of the Lot Size                                                                                                                                                                   |
+| TICK_SIZE_TYPE  | string[8]   | Indicates the type of tick size carried by TICK_SIZE. Values are Static or Variable.                                                                                                                                                   |
+| TICK_SIZE       | string[200] | Tick size / minimum price increment. All order prices must be a multiple of the tick size.                                                                                                                                             |
+| OMDSEQ          | uint        | Sequence number allowing ticks of different types at the same timestamp to be sorted into the correct chronological order.  e.g. if a trade and a quote have the same timestamp, the one with the lower value of OMDSEQ arrived first. |
