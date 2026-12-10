@@ -41,75 +41,95 @@ The following fields have Enumerations:
 
 |   Enumeration ID | Enumeration Description                                       |
 |------------------|---------------------------------------------------------------|
-|               10 | StephenAvenue Securities Inc.                                 |
-|              100 | TSX Buy-ins                                                   |
-|              101 | Societe Generale Capital Canada Inc.                          |
-|               11 | Jefferies Securities Inc.                                     |
-|              123 | Citigroup Global Markets Canada                               |
-|              124 | Questrade Inc.                                                |
+|                1 | Anonymous                                                     |
+|                2 | RBC Capital Markets                                           |
+|                3 | Altacorp Capital Inc.                                         |
+|                4 | Cantor Fitzgerald Canada Corporation                          |
+|                5 | Citadel Securities Canada ULC                                 |
+|                6 | INFOR Financial Inc.                                          |
+|                7 | TD Securities Inc.                                            |
+|                8 | Eight Capital                                                 |
+|                9 | BMO Nesbitt Burns Inc.                                        |
+|               11 | Macquarie Capital Markets Canada Ltd.                         |
+|               12 | Electronic Transaction Clearing Canada Inc.                   |
 |               13 | Instinet Canada Ltd.                                          |
-|               14 | Virtu Canada Corp.                                            |
+|               14 | ITG Canada Corp.                                              |
 |               15 | UBS Securities Canada Inc./UBS Valeurs Mobilieres Canada Inc. |
-|              150 | Generation IACP Inc.                                          |
 |               16 | Paradigm Capital Inc.                                         |
 |               17 | Integral Wealth Securities Limited                            |
+|               18 | Echelon Wealth Partners Inc.                                  |
 |               19 | Desjardins Securities Inc.                                    |
-|                2 | RBC Capital Markets                                           |
-|              200 | Acumen Capital Finance Partners Ltd.                          |
-|              203 | Assante Capital Management Ltd.                               |
-|              205 | Lightyear Capital Inc.                                        |
-|              206 | Moomoo Financial Canada Inc                                   |
-|              208 | Kingwest and Company                                          |
-|               21 | PGM Global Inc.                                               |
+|               21 | Pavilion Global Markets Ltd.                                  |
 |               22 | Fidelity Clearing Canada ULC                                  |
-|              222 | JP Morgan Securities Canada Inc.                              |
 |               23 | State Street Global Markets Canada Inc.                       |
-|               24 | Clarus Securities Inc                                         |
+|               24 | Clarus Securities Inc.                                        |
 |               25 | Odlum Brown Ltd.                                              |
-|               26 | Wells Fargo Securities Canada Ltd.                            |
-|               28 | CI Investment Services Inc.                                   |
-|                3 | ATB Securities Inc.                                           |
-|              300 | CSE Buy-ins                                                   |
-|              301 | NEO Buy-ins                                                   |
+|               27 | Dundee Securities Ltd.                                        |
+|               28 | BBS Securities Inc.                                           |
 |               33 | Canaccord Genuity Corp.                                       |
 |               34 | Maison Placements Canada Inc.                                 |
 |               35 | Friedberg Mercantile Group                                    |
 |               36 | W.D. Latimer Co. Ltd.                                         |
-|               38 | Liquidnet Canada Inc                                          |
+|               38 | Liquidnet Canada Inc.                                         |
 |               39 | Merrill Lynch Canada Inc.                                     |
-|                4 | Cantor Fitzgerald Canada Corporation                          |
+|               42 | Global Maxfin Capital Inc.                                    |
 |               43 | Caldwell Securities Ltd.                                      |
+|               47 | Timber Hill Canada Company                                    |
 |               48 | Laurentian Bank Securities Inc.                               |
-|                5 | Citadel Securities Canada ULC                                 |
 |               53 | Morgan Stanley Canada Ltd.                                    |
 |               55 | Velocity Trade Capital Ltd.                                   |
 |               56 | Edward Jones                                                  |
-|               57 | Interactive Brokers Canada Inc                                |
-|               59 | Ventum Financial Corp.                                        |
-|                6 | INFOR Financial Inc.                                          |
+|               57 | Interactive Brokers Canada Inc.                               |
+|               58 | Qtrade Securities Inc.                                        |
+|               59 | PI Financial Corp.                                            |
 |               62 | Haywood Securities Inc.                                       |
 |               65 | Goldman Sachs Canada Inc.                                     |
-|               68 | Leede Financial Inc.                                          |
-|                7 | TD Securities Inc.                                            |
+|               68 | Leede Jones Gable Inc.                                        |
+|               70 | Manulife Securities Incorporated                              |
+|               72 | Credit Suisse Securities (Canada), Inc.                       |
 |               73 | Cormark Securities Inc./Valeurs Mobilieres Cormark Inc.       |
-|               76 | iA Private Wealth Inc.                                        |
+|               74 | GMP Securities Limited                                        |
+|               76 | Industrial Alliance Securities Inc.                           |
 |               77 | Peters & Co. Ltd.                                             |
-|               79 | CIBC World Markets  Inc.                                      |
+|               79 | CIBC World Markets Inc.                                       |
 |               80 | National Bank Financial Inc.                                  |
+|               81 | HSBC Securities (Canada) Inc.                                 |
 |               82 | Stifel Nicolaus Canada Inc.                                   |
-|               83 | Research Capital Corporation                                  |
+|               83 | Mackie Research Capital Corp.                                 |
 |               84 | Independent Trading Group                                     |
 |               85 | Scotia Capital Inc.                                           |
 |               86 | Pictet Canada L.P.                                            |
 |               87 | Beacon Securities Ltd.                                        |
-|               88 | AvisoßFinancial Inc.                                          |
+|               88 | Credential Securities Inc.                                    |
 |               89 | Raymond James Ltd.                                            |
-|                9 | BMO Nesbitt Burns Inc.                                        |
 |               90 | Barclays Capital Canada Inc.                                  |
 |               91 | JonesTrading Canada Inc.                                      |
 |               92 | Pollitt & Co. Inc.                                            |
 |               94 | Hampton Securities Ltd.                                       |
-|               98 | Red Cloud Securites Inc.                                      |
+|               97 | M Partners Inc.                                               |
+|               99 | JitneyTrade Inc.                                              |
+|              100 | TSX Buy-Ins                                                   |
+|              101 | Société Générale Capital Canada Inc.                          |
+|              102 | Lakeshore Securities Inc.                                     |
+|              123 | Citigroup Global Markets Canada                               |
+|              124 | Questrade Inc.                                                |
+|              132 | Acker Finley Inc.                                             |
+|              143 | Pershing Securities Canada Ltd.                               |
+|              150 | Trapeze Capital Corp.                                         |
+|              200 | Acumen Capital Finance Partners Ltd.                          |
+|              201 | Altus Securities Inc.                                         |
+|              203 | Assante Capital Management Ltd.                               |
+|              205 | Lightyear Capital Inc.                                        |
+|              207 | Gravitas Securities Inc.                                      |
+|              208 | Kingwest and Company                                          |
+|              212 | Virtu Financial Canada, ULC                                   |
+|              217 | Kingsdale Capital Markets Inc.                                |
+|              218 | Emerging Equities Inc.                                        |
+|              222 | JP Morgan Securities Canada Inc.                              |
+|              234 | Clearpool Execution Services (Canada) Ltd.                    |
+|              261 | NBCN CLEARING INC.                                            |
+|              300 | CSE Buy-Ins                                                   |
+|              301 | NEO Exchange                                                  |
 
 #### BYPASS - Enumeration
 
@@ -176,75 +196,95 @@ The following fields have Enumerations:
 
 |   Enumeration ID | Enumeration Description                                       |
 |------------------|---------------------------------------------------------------|
-|               10 | StephenAvenue Securities Inc.                                 |
-|              100 | TSX Buy-ins                                                   |
-|              101 | Societe Generale Capital Canada Inc.                          |
-|               11 | Jefferies Securities Inc.                                     |
-|              123 | Citigroup Global Markets Canada                               |
-|              124 | Questrade Inc.                                                |
+|                1 | Anonymous                                                     |
+|                2 | RBC Capital Markets                                           |
+|                3 | Altacorp Capital Inc.                                         |
+|                4 | Cantor Fitzgerald Canada Corporation                          |
+|                5 | Citadel Securities Canada ULC                                 |
+|                6 | INFOR Financial Inc.                                          |
+|                7 | TD Securities Inc.                                            |
+|                8 | Eight Capital                                                 |
+|                9 | BMO Nesbitt Burns Inc.                                        |
+|               11 | Macquarie Capital Markets Canada Ltd.                         |
+|               12 | Electronic Transaction Clearing Canada Inc.                   |
 |               13 | Instinet Canada Ltd.                                          |
-|               14 | Virtu Canada Corp.                                            |
+|               14 | ITG Canada Corp.                                              |
 |               15 | UBS Securities Canada Inc./UBS Valeurs Mobilieres Canada Inc. |
-|              150 | Generation IACP Inc.                                          |
 |               16 | Paradigm Capital Inc.                                         |
 |               17 | Integral Wealth Securities Limited                            |
+|               18 | Echelon Wealth Partners Inc.                                  |
 |               19 | Desjardins Securities Inc.                                    |
-|                2 | RBC Capital Markets                                           |
-|              200 | Acumen Capital Finance Partners Ltd.                          |
-|              203 | Assante Capital Management Ltd.                               |
-|              205 | Lightyear Capital Inc.                                        |
-|              206 | Moomoo Financial Canada Inc                                   |
-|              208 | Kingwest and Company                                          |
-|               21 | PGM Global Inc.                                               |
+|               21 | Pavilion Global Markets Ltd.                                  |
 |               22 | Fidelity Clearing Canada ULC                                  |
-|              222 | JP Morgan Securities Canada Inc.                              |
 |               23 | State Street Global Markets Canada Inc.                       |
-|               24 | Clarus Securities Inc                                         |
+|               24 | Clarus Securities Inc.                                        |
 |               25 | Odlum Brown Ltd.                                              |
-|               26 | Wells Fargo Securities Canada Ltd.                            |
-|               28 | CI Investment Services Inc.                                   |
-|                3 | ATB Securities Inc.                                           |
-|              300 | CSE Buy-ins                                                   |
-|              301 | NEO Buy-ins                                                   |
+|               27 | Dundee Securities Ltd.                                        |
+|               28 | BBS Securities Inc.                                           |
 |               33 | Canaccord Genuity Corp.                                       |
 |               34 | Maison Placements Canada Inc.                                 |
 |               35 | Friedberg Mercantile Group                                    |
 |               36 | W.D. Latimer Co. Ltd.                                         |
-|               38 | Liquidnet Canada Inc                                          |
+|               38 | Liquidnet Canada Inc.                                         |
 |               39 | Merrill Lynch Canada Inc.                                     |
-|                4 | Cantor Fitzgerald Canada Corporation                          |
+|               42 | Global Maxfin Capital Inc.                                    |
 |               43 | Caldwell Securities Ltd.                                      |
+|               47 | Timber Hill Canada Company                                    |
 |               48 | Laurentian Bank Securities Inc.                               |
-|                5 | Citadel Securities Canada ULC                                 |
 |               53 | Morgan Stanley Canada Ltd.                                    |
 |               55 | Velocity Trade Capital Ltd.                                   |
 |               56 | Edward Jones                                                  |
-|               57 | Interactive Brokers Canada Inc                                |
-|               59 | Ventum Financial Corp.                                        |
-|                6 | INFOR Financial Inc.                                          |
+|               57 | Interactive Brokers Canada Inc.                               |
+|               58 | Qtrade Securities Inc.                                        |
+|               59 | PI Financial Corp.                                            |
 |               62 | Haywood Securities Inc.                                       |
 |               65 | Goldman Sachs Canada Inc.                                     |
-|               68 | Leede Financial Inc.                                          |
-|                7 | TD Securities Inc.                                            |
+|               68 | Leede Jones Gable Inc.                                        |
+|               70 | Manulife Securities Incorporated                              |
+|               72 | Credit Suisse Securities (Canada), Inc.                       |
 |               73 | Cormark Securities Inc./Valeurs Mobilieres Cormark Inc.       |
-|               76 | iA Private Wealth Inc.                                        |
+|               74 | GMP Securities Limited                                        |
+|               76 | Industrial Alliance Securities Inc.                           |
 |               77 | Peters & Co. Ltd.                                             |
-|               79 | CIBC World Markets  Inc.                                      |
+|               79 | CIBC World Markets Inc.                                       |
 |               80 | National Bank Financial Inc.                                  |
+|               81 | HSBC Securities (Canada) Inc.                                 |
 |               82 | Stifel Nicolaus Canada Inc.                                   |
-|               83 | Research Capital Corporation                                  |
+|               83 | Mackie Research Capital Corp.                                 |
 |               84 | Independent Trading Group                                     |
 |               85 | Scotia Capital Inc.                                           |
 |               86 | Pictet Canada L.P.                                            |
 |               87 | Beacon Securities Ltd.                                        |
-|               88 | AvisoßFinancial Inc.                                          |
+|               88 | Credential Securities Inc.                                    |
 |               89 | Raymond James Ltd.                                            |
-|                9 | BMO Nesbitt Burns Inc.                                        |
 |               90 | Barclays Capital Canada Inc.                                  |
 |               91 | JonesTrading Canada Inc.                                      |
 |               92 | Pollitt & Co. Inc.                                            |
 |               94 | Hampton Securities Ltd.                                       |
-|               98 | Red Cloud Securites Inc.                                      |
+|               97 | M Partners Inc.                                               |
+|               99 | JitneyTrade Inc.                                              |
+|              100 | TSX Buy-Ins                                                   |
+|              101 | Société Générale Capital Canada Inc.                          |
+|              102 | Lakeshore Securities Inc.                                     |
+|              123 | Citigroup Global Markets Canada                               |
+|              124 | Questrade Inc.                                                |
+|              132 | Acker Finley Inc.                                             |
+|              143 | Pershing Securities Canada Ltd.                               |
+|              150 | Trapeze Capital Corp.                                         |
+|              200 | Acumen Capital Finance Partners Ltd.                          |
+|              201 | Altus Securities Inc.                                         |
+|              203 | Assante Capital Management Ltd.                               |
+|              205 | Lightyear Capital Inc.                                        |
+|              207 | Gravitas Securities Inc.                                      |
+|              208 | Kingwest and Company                                          |
+|              212 | Virtu Financial Canada, ULC                                   |
+|              217 | Kingsdale Capital Markets Inc.                                |
+|              218 | Emerging Equities Inc.                                        |
+|              222 | JP Morgan Securities Canada Inc.                              |
+|              234 | Clearpool Execution Services (Canada) Ltd.                    |
+|              261 | NBCN CLEARING INC.                                            |
+|              300 | CSE Buy-Ins                                                   |
+|              301 | NEO Exchange                                                  |
 
 #### SPECIAL_TERMS - Enumeration
 
@@ -283,9 +323,9 @@ The following fields have Enumerations:
 
 #### TRADE_TYPE - Enumeration
 
-| Enumeration ID   | Enumeration Description                                                    |                                         |
-|------------------|----------------------------------------------------------------------------|-----------------------------------------|
-|                  | ‘Values are exchange-specific - e.g. if the CLOUD_DB field is set to “TSX” | refer to the TRADE_TYPE values for TSX’ |
+| Enumeration ID   | Enumeration Description   |
+|------------------|---------------------------|
+| ‘””’             | As for underlying venues  |
 
 #### TRADE_VENUE - Enumeration
 

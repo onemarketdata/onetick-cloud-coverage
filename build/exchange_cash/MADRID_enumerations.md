@@ -5,6 +5,7 @@ Trades, quotes, bars and book depth from the Madrid Stock Exchange’s SIBE elec
 The following fields have Enumerations:
 
 * AUCTION_TYPE - Type of auction from which an indicative auction price / auction imbalance originates.
+* BUYER - ID of the market participant on the buy side of a trade
 * BOOK_TYPE - Type of order book or trading mechanism through which a trade was executed.
 * MKT_PHASE - Indicates the instrument’s current market phase, as specified by the trading venue
 * MMT_ALGO_IND - Identifies whether a trade involved an algorithmic order.
@@ -22,6 +23,7 @@ The following fields have Enumerations:
 * MMT_TRANS_CAT - Identifies various special categories of trade.
 * MMT_TRD_MODE - Trading period during which an on-book trade was executed, or origin of an off-book trade report (on-exchange / off-exchange / SI).
 * OMD_STATUS - Indicates an instrument’s current trading status. Values are normalized across all DBs.
+* SELLER - ID of the market participant on the sell side of a trade
 * TRADE_PERIOD - Market period during which a trade was executed.
 * TRADE_TYPE [until 20221111] -
 
@@ -40,6 +42,92 @@ The following fields have Enumerations:
 | o                | Opening auction (extended hours)        |
 | p                | Auction initiated by market participant |
 | u                | Unscheduled auction (extended hours)    |
+
+#### BUYER - Enumeration
+
+|   Enumeration ID | Enumeration Description                  |
+|------------------|------------------------------------------|
+|              821 | AHORRO Y CORPORACION FINANCIERA S.A. SVB |
+|              822 | J.P. MORGAN SECURITIES PLC SUC ESPAÑA    |
+|              824 | MORGAN STANLEY, S.V., S.A.U.             |
+|              825 | AURIGA GLOBAL INVESTORS S.V., S.A.       |
+|              826 | MORGAN STANLEY EUROPE, SE                |
+|              829 | UBS LIMITED                              |
+|              830 | DEUTSCHE BANK A.G, SUCURSAL EN LONDRES   |
+|              832 | GVC GAESCO BEKA, S.V., S.A.              |
+|              834 | CITIGROUP GLOBAL MARKETS LIMITED         |
+|              835 | BARCLAYS CAPITAL SECURITIES LIMITED      |
+|              836 | BESTINVER, SOCIEDAD DE VALORES, S.A.     |
+|              837 | KEPLER CHEUVREUX, S.A, S.V               |
+|              839 | CECABANK, S.A.                           |
+|              355 | AURIGA GLOBAL INVESTORS S.V., S.A.       |
+|              366 | BANCO INVERSIS, S.A.                     |
+|              369 | SOCIETE GENERALE SUCURSAL EN ESPAÑA      |
+|              370 | SANTANDER INVESTMENT BOLSA,SDAD.VALORES  |
+|              373 | BANCO BILBAO VIZCAYA ARGENTARIA, S.A.    |
+|              378 | AHORRO Y CORPORACION FINANCIERA S.A. SVB |
+|              382 | BANKINTER, SECURITIES SOCIEDAD DE VALORE |
+|              387 | BANCO MEDIOLANUM, S.A.                   |
+|              389 | CAIXABANK S.A.                           |
+|              392 | RENTA 4 BANCO, S.A.                      |
+|              394 | GVC GAESCO BEKA, S.V., S.A.              |
+|              397 | BANCO DE SABADELL, S.A.                  |
+|              399 | GVC GAESCO BEKA, S.V., S.A.              |
+|              403 | BNP PARIBAS S.A. SUCURSAL EN ESPAÑA      |
+|              404 | BANCO DE SABADELL, S.A.                  |
+|              407 | CM CAPITAL MARKETS BOLSA S.V., S.A.      |
+|              410 | BANCO MEDIOLANUM, S.A.                   |
+|              416 | LINK SECURITIES, SOCIEDAD DE VALORES,S.A |
+|              419 | GVC GAESCO BEKA, S.V., S.A.              |
+|              426 | CAIXABANK S.A.                           |
+|              427 | GVC GAESCO BEKA, S.V., S.A.              |
+|              431 | SOCIETE GENERALE SUCURSAL EN ESPAÑA      |
+|              435 | AURIGA GLOBAL INVESTORS S.V., S.A.       |
+|              438 | BANCO INVERSIS, S.A.                     |
+|              441 | GESTION DE PATRIMONIOS MOBIL.AVB         |
+|              443 | DEUTSCHE BANK A.G, SUCURSAL EN LONDRES   |
+|              444 | SOLVENTIS A.V., S.A.                     |
+|              465 | BANCO ALCALA, S.A.                       |
+|              467 | BANKINTER, SECURITIES SOCIEDAD DE VALORE |
+|              472 | SANTANDER INVESTMENT BOLSA,SDAD.VALORES  |
+|              474 | AHORRO Y CORPORACION FINANCIERA S.A. SVB |
+|              475 | RENTA 4 BANCO, S.A.                      |
+|              484 | BANCO BILBAO VIZCAYA ARGENTARIA, S.A.    |
+|              561 | FINECO, S.V., S.A.                       |
+|              573 | NORBOLSA, SOCIEDAD DE VALORES, S.A.      |
+|              575 | BANCO BILBAO VIZCAYA ARGENTARIA, S.A.    |
+|              577 | SANTANDER INVESTMENT BOLSA,SDAD.VALORES  |
+|              581 | CONSULNOR SER. FINANCIEROS, S.V., S.A.U. |
+|              582 | RENTA 4 BANCO, S.A.                      |
+|              583 | CAJA LABORAL POPULAR COOP. DE CREDITO    |
+|              584 | CAIXABANK S.A.                           |
+|              588 | BANCO DE SABADELL, S.A.                  |
+|              802 | BANCO INVERSIS, S.A.                     |
+|              816 | RENTA 4 BANCO, S.A.                      |
+|              819 | CREDIT SUISSE SECURITIES S.V.,S.A.       |
+|              820 | BANCO BILBAO VIZCAYA ARGENTARIA, S.A.    |
+|              831 | MEDIACION BURSATIL, SOCIEDAD DE VALORES  |
+|              833 | MERCADOS Y GESTION DE VALORES,S.A.A.V.B. |
+|              838 | SANTANDER INVESTMENT BOLSA,SDAD.VALORES  |
+|              843 | BANKINTER, SECURITIES SOCIEDAD DE VALORE |
+|              845 | LINK SECURITIES, SOCIEDAD DE VALORES,S.A |
+|              846 | POPULAR BOLSA, SOCIEDAD DE VALORES, S.A. |
+|              847 | GESTION DE PATRIMONIOS MOBIL.AVB         |
+|              851 | CAIXABANK S.A.                           |
+|              854 | INTERMONEY VALORES,SOCIEDAD DE VALORES   |
+|              856 | FINANDUERO,S.V.B.,S.A.                   |
+|              860 | GEFONSA, S.A., A.V.                      |
+|              869 | GVC GAESCO BEKA, S.V., S.A.              |
+|              871 | BNP PARIBAS S.A. SUCURSAL EN ESPAÑA      |
+|              872 | BANCO DE SABADELL, S.A.                  |
+|              880 | MERRILL LYNCH CAPITAL MARKETS ESPAÑA,S.A |
+|              883 | BANCO MEDIOLANUM, S.A.                   |
+|              889 | IBERCAJA BANCO, S.A.U.                   |
+|              890 | SOCIETE GENERALE SUCURSAL EN ESPAÑA      |
+|              891 | CM CAPITAL MARKETS BOLSA S.V., S.A.      |
+|              894 | SELF TRADE BANK, S.A.                    |
+|              896 | BANCO INVERSIS, S.A.                     |
+|             9897 | JB CAPITAL MARKETS, S.V., S.A.           |
 
 #### BOOK_TYPE - Enumeration
 
@@ -260,6 +348,95 @@ The following fields have Enumerations:
 | o                | Order management              |
 | p                | Post-market                   |
 | t                | Trading at last price         |
+
+#### SELLER - Enumeration
+
+|   Enumeration ID | Enumeration Description                  |
+|------------------|------------------------------------------|
+|             8821 | BANCO PORTUGUES DE INVESTIMENTO, S.A.    |
+|             8822 | J.P. MORGAN SECURITIES PLC SUC ESPAÑA    |
+|             8824 | MORGAN STANLEY, S.V., S.A.U.             |
+|             8825 | AURIGA GLOBAL INVESTORS S.V., S.A.       |
+|             8826 | MORGAN STANLEY EUROPE, SE                |
+|             8829 | UBS LIMITED                              |
+|             8830 | DEUTSCHE BANK A.G, SUCURSAL EN LONDRES   |
+|             8832 | TOWER RESEARCH CAPITAL EUROPE LIMITED    |
+|             8834 | CITIGROUP GLOBAL MARKETS LIMITED         |
+|             8835 | BARCLAYS CAPITAL SECURITIES LIMITED      |
+|             8836 | SOLVENTIS A.V., S.A.                     |
+|             8837 | KEPLER CHEUVREUX, S.A, S.V               |
+|             8839 | CECABANK, S.A.                           |
+|             9355 | AURIGA GLOBAL INVESTORS S.V., S.A.       |
+|             9366 | BANCO INVERSIS, S.A.                     |
+|             9369 | SOCIETE GENERALE SUCURSAL EN ESPAÑA      |
+|             9370 | SANTANDER INVESTMENT BOLSA,SDAD.VALORES  |
+|             9373 | BANCO BILBAO VIZCAYA ARGENTARIA, S.A.    |
+|             9378 | AHORRO Y CORPORACION FINANCIERA S.A. SVB |
+|             9382 | BANKINTER, SECURITIES SOCIEDAD DE VALORE |
+|             9387 | BANCO MEDIOLANUM, S.A.                   |
+|             9389 | CAIXABANK S.A.                           |
+|             9392 | RENTA 4 BANCO, S.A.                      |
+|             9394 | GVC GAESCO BEKA, S.V., S.A.              |
+|             9397 | BANCO DE SABADELL, S.A.                  |
+|             9399 | GVC GAESCO BEKA, S.V., S.A.              |
+|             9403 | BNP PARIBAS S.A. SUCURSAL EN ESPAÑA      |
+|             9404 | BANCO DE SABADELL, S.A.                  |
+|             9407 | CM CAPITAL MARKETS BOLSA S.V., S.A.      |
+|             9410 | BANCO MEDIOLANUM, S.A.                   |
+|             9416 | LINK SECURITIES, SOCIEDAD DE VALORES,S.A |
+|             9419 | GVC GAESCO BEKA, S.V., S.A.              |
+|             9426 | CAIXABANK S.A.                           |
+|             9427 | GVC GAESCO BEKA, S.V., S.A.              |
+|             9431 | SOCIETE GENERALE SUCURSAL EN ESPAÑA      |
+|             9435 | AURIGA GLOBAL INVESTORS S.V., S.A.       |
+|             9438 | BANCO INVERSIS, S.A.                     |
+|             9441 | GESTION DE PATRIMONIOS MOBIL.AVB         |
+|             9443 | DEUTSCHE BANK A.G, SUCURSAL EN LONDRES   |
+|             9444 | SOLVENTIS A.V., S.A.                     |
+|             9465 | BANCO ALCALA, S.A.                       |
+|             9467 | BANKINTER, SECURITIES SOCIEDAD DE VALORE |
+|             9472 | SANTANDER INVESTMENT BOLSA,SDAD.VALORES  |
+|             9474 | AHORRO Y CORPORACION FINANCIERA S.A. SVB |
+|             9475 | RENTA 4 BANCO, S.A.                      |
+|             9484 | BANCO BILBAO VIZCAYA ARGENTARIA, S.A.    |
+|             9561 | FINECO, S.V., S.A.                       |
+|             9573 | NORBOLSA, SOCIEDAD DE VALORES, S.A.      |
+|             9575 | BANCO BILBAO VIZCAYA ARGENTARIA, S.A.    |
+|             9577 | SANTANDER INVESTMENT BOLSA,SDAD.VALORES  |
+|             9581 | CONSULNOR SER. FINANCIEROS, S.V., S.A.U. |
+|             9582 | RENTA 4 BANCO, S.A.                      |
+|             9583 | CAJA LABORAL POPULAR COOP. DE CREDITO    |
+|             9584 | CAIXABANK S.A.                           |
+|             9588 | BANCO DE SABADELL, S.A.                  |
+|             9802 | BANCO INVERSIS, S.A.                     |
+|             9816 | RENTA 4 BANCO, S.A.                      |
+|             9819 | CREDIT SUISSE SECURITIES S.V.,S.A.       |
+|             9820 | BANCO BILBAO VIZCAYA ARGENTARIA, S.A.    |
+|             9821 | AHORRO Y CORPORACION FINANCIERA S.A. SVB |
+|             9831 | MEDIACION BURSATIL, SOCIEDAD DE VALORES  |
+|             9832 | GVC GAESCO BEKA, S.V., S.A.              |
+|             9833 | MERCADOS Y GESTION DE VALORES,S.A.A.V.B. |
+|             9836 | BESTINVER, SOCIEDAD DE VALORES, S.A.     |
+|             9838 | SANTANDER INVESTMENT BOLSA,SDAD.VALORES  |
+|             9843 | BANKINTER, SECURITIES SOCIEDAD DE VALORE |
+|             9845 | LINK SECURITIES, SOCIEDAD DE VALORES,S.A |
+|             9846 | POPULAR BOLSA, SOCIEDAD DE VALORES, S.A. |
+|             9847 | GESTION DE PATRIMONIOS MOBIL.AVB         |
+|             9851 | CAIXABANK S.A.                           |
+|             9854 | INTERMONEY VALORES,SOCIEDAD DE VALORES   |
+|             9856 | FINANDUERO,S.V.B.,S.A.                   |
+|             9860 | GEFONSA, S.A., A.V.                      |
+|             9869 | GVC GAESCO BEKA, S.V., S.A.              |
+|             9871 | BNP PARIBAS S.A. SUCURSAL EN ESPAÑA      |
+|             9872 | BANCO DE SABADELL, S.A.                  |
+|             9880 | MERRILL LYNCH CAPITAL MARKETS ESPAÑA,S.A |
+|             9883 | BANCO MEDIOLANUM, S.A.                   |
+|             9889 | IBERCAJA BANCO, S.A.U.                   |
+|             9890 | SOCIETE GENERALE SUCURSAL EN ESPAÑA      |
+|             9891 | CM CAPITAL MARKETS BOLSA S.V., S.A.      |
+|             9894 | SELF TRADE BANK, S.A.                    |
+|             9896 | BANCO INVERSIS, S.A.                     |
+|             9897 | JB CAPITAL MARKETS, S.V., S.A.           |
 
 #### TRADE_PERIOD - Enumeration
 

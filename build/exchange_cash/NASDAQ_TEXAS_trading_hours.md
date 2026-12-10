@@ -8,7 +8,7 @@ Trading Hours are divided into multiple sessions
 
 | Session Name   | Time Zone        | Start Time   | End Time   |
 |----------------|------------------|--------------|------------|
-| PRE_MARKET     | America/New_York | 04:00        | 09:30      |
+| PRE_MARKET     | America/New_York | 07:00        | 09:30      |
 | MARKET         | America/New_York | 09:30        | 16:00      |
-| POST_MARKET    | America/New_York | 16:00        | 20:00      |
+| POST_MARKET    | America/New_York | 16:00        | 19:00      |
 
