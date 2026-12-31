@@ -2,6 +2,7 @@
 
 Daily end-of-day statistics for every US-listed option, with history from August 2016, including volume, open interest, implied volatility, closing quote and calculated Greeks. Use it to screen option chains, track open interest and build volatility surfaces without processing the full OPRA tick feed in US_OPTIONS.
 
+* MIC List: OPRA
 * Country: USA United States [US]
 * Mkt Hours: 00:00-24:00
 * Time Zone: America/Chicago

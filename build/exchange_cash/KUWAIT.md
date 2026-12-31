@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from Boursa Kuwait, with history from November 2020, covering Kuwaiti equities, bonds, funds and Islamic instruments on its Premier, Main and Auction markets. Index data includes the Premier Market, Main Market and All-Share Market indices.
 
+* MIC List: XKUW
 * Country: Kuwait [KW]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Kuwait

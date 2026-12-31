@@ -2,6 +2,7 @@
 
 Index values for Toronto Stock Exchange indices, with history from February 2017. Key indices include the S&P/TSX Composite, S&P/TSX 60 and S&P/TSX Venture Composite, plus S&P/TSX sector indices.
 
+* MIC List: XTSE
 * Country: Canada [CA]
 * Mkt Hours: 09:00-16:00
 * Time Zone: America/Toronto

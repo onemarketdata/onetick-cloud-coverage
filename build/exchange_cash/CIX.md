@@ -2,6 +2,7 @@
 
 Trades, Quotes and Book depth from CIX Trading, a Toronto-based alternative trading system (ATS) and Canadian equity marketplace that launched live trading on September 2026.   A consolidated tape for all Canadian equity markets is provided in the CA_COMP dataset.
 
+* MIC List: ASPC ASPV INCC
 * Country: Canada [CA]
 * Mkt Hours: 09:00-16:00
 * Time Zone: America/Toronto
@@ -32,9 +33,10 @@ Includes the following coverage:
 | Total           |           6092 | 100%         |
 
 
-Consists of 1 Databases
+Consists of 2 Databases
 
 * `CIX`  - Tick Data
+* `CIX_DAILY`  - End of Day Metrics
 
 
 
@@ -49,5 +51,16 @@ Database includes the following tick types:
 * PRL_FULL - Full orderbook data, showing updates to each individual order (MBO)
 * QTE - Best bid / offer quotes
 * TRD - Trades
+
+
+
+
+
+## CIX_DAILY
+
+Database includes the following tick types:
+
+* DAY - Daily price and statistical data, e.g. closing price, settlement price, open interest
+* STAT - Static data, e.g. ISIN, description, security type
 
 

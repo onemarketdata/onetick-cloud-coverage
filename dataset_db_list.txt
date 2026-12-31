@@ -98,6 +98,7 @@ CFE	CFE_BARS	1 Minute Bars
 CFE	CFE_DAILY	End of Day Metrics
 CFE	CFE_LATEST	Tick Data
 CIX	CIX	Tick Data
+CIX	CIX_DAILY	End of Day Metrics
 CME	CME	Tick Data
 CME	CME_BARS	1 Minute Bars
 CME	CME_DAILY	End of Day Metrics
@@ -399,6 +400,7 @@ NZX	NZX_DAILY	End of Day Metrics
 NZX_DAIRY	NZX_DAIRY	Tick Data
 NZX_IDX	NZX_IDX	Tick Data
 NZX_IDX	NZX_IDX_DAILY	End of Day Metrics
+ODX	ODX	Tick Data
 OKX	OKX	Tick Data
 OKX	OKX_DAILY	End of Day Metrics
 OMEGA	OMEGA	Tick Data

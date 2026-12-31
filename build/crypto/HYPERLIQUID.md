@@ -2,6 +2,7 @@
 
 Trades, Quotes and Book depth from Hyperliquid, with history from June 2026. Hyperliquid is a decentralized exchange running a fully on-chain order book on its own Layer-1 blockchain, focused on perpetual futures, spot trading and pre-IPO assets, so its full order book is publicly verifiable.
 
+* MIC List:
 * Country: Global [Global]
 * Mkt Hours: 00:00-24:00
 * Time Zone: UTC

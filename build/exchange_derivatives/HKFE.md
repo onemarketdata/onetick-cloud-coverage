@@ -2,6 +2,7 @@
 
 Futures and spreads with Trades, Quotes and bars from the Hong Kong Futures Exchange (HKFE), part of HKEX, with history from November 2009. Key contracts include Hang Seng Index, Mini-Hang Seng Index, Hang Seng China Enterprises Index and Hang Seng TECH Index futures, and USD/CNH futures.
 
+* MIC List: XHKF
 * Country: Hong Kong SAR China [HK]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Hong_Kong

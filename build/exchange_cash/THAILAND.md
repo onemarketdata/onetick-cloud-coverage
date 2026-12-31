@@ -2,6 +2,7 @@
 
 Trades, quotes, bars and book depth from the Stock Exchange of Thailand (SET), with history from September 2014, covering the SET main board and the Market for Alternative Investment (mai). Index data includes the SET Index, SET50 and SET100.
 
+* MIC List: XBKK XBKF XMAI
 * Country: Thailand [TH]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Bangkok

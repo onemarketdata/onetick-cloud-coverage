@@ -2,6 +2,7 @@
 
 Futures and spreads with Trades, Quotes and bars from SGX’s commodity derivatives market, with history from August 2019. SGX is the world’s leading market for iron ore derivatives, and also lists rubber, freight, coal and other Asian commodity contracts.
 
+* MIC List: XSES XSCE
 * Country: Singapore [SG]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Singapore

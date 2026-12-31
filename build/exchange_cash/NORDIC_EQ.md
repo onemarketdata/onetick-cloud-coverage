@@ -2,6 +2,7 @@
 
 Trades, quotes, bars and book depth, with real-time data, from Nasdaq’s Nordic exchanges in Stockholm, Copenhagen, Helsinki and Iceland, with history from October 2008, including First North Growth Market for smaller companies. Covered stocks include constituents of the OMX Stockholm 30, OMX Copenhagen 25 and OMX Helsinki 25; index values are in NORDIC_IDX. A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
 
+* MIC List: XSTO XCSE XHEL XICE FNSE FNDK FNFI FNIS SSME DSME FSME DSTO DCSE DHEL DICE DNSE DNDK DNFI DNIS DOSE MSTO MCSE MHEL MICE MNSE MNDK MNFI MNIS MOSE ONSE ESTO NAPA XSAT SPDK SPFI SPNO
 * Country: Sweden Denmark Finland Iceland [SE DK FI IS]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/Stockholm

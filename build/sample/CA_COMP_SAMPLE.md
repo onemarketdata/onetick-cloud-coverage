@@ -2,6 +2,7 @@
 
 A sample of the CA_COMP consolidated tape database covering a subset of symbols across all Canadian equity marketplaces, including TSX, TSX Venture, Cboe Canada, CSE, TSX Alpha, Nasdaq CXC/CX2 and Canadian ATSs, between January 2, 2024 and March 31, 2024. It includes consolidated trades, quotes, NBBO and bars for evaluating how liquidity in Canadian stocks is split across venues. The full database covers constituents of the S&P/TSX Composite and S&P/TSX 60.
 
+* MIC List: XTSE XTSX XTNX NEOE NEON NEOD XCNQ PURE CSE2 XATS XATX ADRK OMGA LYNX CHIC XCX2 XCXD MATN XICX LICA
 * Country: Canada [CA]
 * Mkt Hours: 09:00-16:00
 * Time Zone: America/Toronto

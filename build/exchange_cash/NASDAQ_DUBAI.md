@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from Nasdaq Dubai, the international exchange in the Dubai International Financial Centre (DIFC), with history from June 2014. It lists equities, ETFs, bonds, futures and Sukuk (Islamic bonds), trades in US dollars, and is one of the world’s largest venues for listing Sukuk.
 
+* MIC List: DIFX
 * Country: UAE [AE]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Dubai

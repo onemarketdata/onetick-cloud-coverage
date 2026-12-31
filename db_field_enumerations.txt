@@ -5636,11 +5636,20 @@ EURONEXT	UPDATE_TYPE	D	Delete
 EURONEXT	UPDATE_TYPE	M	Modify
 EURONEXT_COM	MMT_CROSS_IND	-	Not a cross trade
 EURONEXT_COM	MMT_CROSS_IND	X	Agency cross trade
+EURONEXT_COM	MMT_DEFERRAL_TYPE	-	No deferral / unspecified
+EURONEXT_COM	MMT_DIVIDEND_IND	-	Not applicable
+EURONEXT_COM	MMT_DUP_IND	-	Unique trade report
 EURONEXT_COM	MMT_MKT_MECH	1	Central Limit Order Book
 EURONEXT_COM	MMT_MKT_MECH	4	Off Book
+EURONEXT_COM	MMT_MKT_MECH	6	Request for Quote
 EURONEXT_COM	MMT_MOD_IND	-	New trade
 EURONEXT_COM	MMT_MOD_IND	A	Amended trade
 EURONEXT_COM	MMT_MOD_IND	C	Trade cancellation
+EURONEXT_COM	MMT_OFF_BOOK_AUTO_IND	-	Not applicable
+EURONEXT_COM	MMT_PRICE_FORMING_IND	J	Trade not contributing to the price discovery process
+EURONEXT_COM	MMT_PRICE_FORMING_IND	P	Plain vanilla (price-forming) trade
+EURONEXT_COM	MMT_PRICE_FORMING_IND	Z	Price not applicable
+EURONEXT_COM	MMT_PUB_MODE	-	Immediate publication
 EURONEXT_COM	MMT_TRANS_CAT	-	Not applicable
 EURONEXT_COM	MMT_TRANS_CAT	Y	Exchange for Physical
 EURONEXT_COM	MMT_TRANS_CAT	Z	Package trade
@@ -5670,11 +5679,20 @@ EURONEXT_COM	TRADE_TYPE	8	Basis trade
 EURONEXT_COM	TRADE_TYPE	9	Large in Scale Package Trade
 EURONEXT_FUT	MMT_CROSS_IND	-	Not a cross trade
 EURONEXT_FUT	MMT_CROSS_IND	X	Agency cross trade
+EURONEXT_FUT	MMT_DEFERRAL_TYPE	-	No deferral / unspecified
+EURONEXT_FUT	MMT_DIVIDEND_IND	-	Not applicable
+EURONEXT_FUT	MMT_DUP_IND	-	Unique trade report
 EURONEXT_FUT	MMT_MKT_MECH	1	Central Limit Order Book
 EURONEXT_FUT	MMT_MKT_MECH	4	Off Book
+EURONEXT_FUT	MMT_MKT_MECH	6	Request for Quote
 EURONEXT_FUT	MMT_MOD_IND	-	New trade
 EURONEXT_FUT	MMT_MOD_IND	A	Amended trade
 EURONEXT_FUT	MMT_MOD_IND	C	Trade cancellation
+EURONEXT_FUT	MMT_OFF_BOOK_AUTO_IND	-	Not applicable
+EURONEXT_FUT	MMT_PRICE_FORMING_IND	J	Trade not contributing to the price discovery process
+EURONEXT_FUT	MMT_PRICE_FORMING_IND	P	Plain vanilla (price-forming) trade
+EURONEXT_FUT	MMT_PRICE_FORMING_IND	Z	Price not applicable
+EURONEXT_FUT	MMT_PUB_MODE	-	Immediate publication
 EURONEXT_FUT	MMT_TRANS_CAT	-	Not applicable
 EURONEXT_FUT	MMT_TRANS_CAT	Y	Exchange for Physical
 EURONEXT_FUT	MMT_TRANS_CAT	Z	Package trade
@@ -9784,6 +9802,7 @@ NEXTRADE	TRADE_TYPE	BKT	Basket trade
 NEXTRADE	TRADE_TYPE	CL	Trade at closing price
 NEXTRADE	TRADE_PERIOD	E	Extended hours (early session)
 NEXTRADE	TRADE_PERIOD	L	Extended hours (late session)
+NEXTRADE	TRADE_PERIOD	O	Opening auction
 NEXTRADE	TRADE_PERIOD	T	Trading at last price
 NEXTRADE	TRADE_PERIOD	U	Unscheduled auction
 NEXTRADE	TRADE_PERIOD	o	Opening auction (extended hours)
@@ -10646,6 +10665,20 @@ NZX_DAIRY	OMD_STATUS	n	No market phase / Unspecified
 NZX_DAIRY	OMD_STATUS	o	Order management
 NZX_DAIRY	OMD_STATUS	p	Post-market
 NZX_DAIRY	OMD_STATUS	t	Trading at last price
+ODX	AGGRESSOR_SIDE	""	Undefined (e.g. off-book trades, trades against hidden liquidity)
+ODX	AGGRESSOR_SIDE	B	Buy
+ODX	AGGRESSOR_SIDE	S	Sell
+ODX	TRADE_TYPE	""	Regular trade
+ODX	TRADE_PERIOD	-	Regular trading
+ODX	BOOK_TYPE	0	Lit order book
+ODX	TRADE_SESSION	Day	Day session
+ODX	QUOTE_SESSION	Day	Day session
+ODX	MKT_PHASE	C	End of day
+ODX	MKT_PHASE	E	Closed
+ODX	MKT_PHASE	M	End of trading
+ODX	MKT_PHASE	O	Start of day
+ODX	MKT_PHASE	Q	Continuous trading
+ODX	MKT_PHASE	S	Accepting orders
 OKX	AGGRESSOR_SIDE	B	Buy
 OKX	AGGRESSOR_SIDE	S	Sell
 OKX	QUOTE_VENUE	OKX	OKX

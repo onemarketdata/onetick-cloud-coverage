@@ -2,6 +2,7 @@
 
 Trades, quotes, bars and book depth from the Athens Stock Exchange (ATHEX), Greece’s stock exchange, with history from August 2013. Founded in 1876, ATHEX came under the control of Euronext in November 2025 and was rebranded Euronext Athens in 2026. Its regulated securities market trades Greek stocks, bonds and ETFs. Covered stocks include constituents of the ATHEX Composite Share Price Index and the FTSE/ATHEX Large Cap index.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
 
+* MIC List: ASEX XATH ENAX
 * Country: Greece [GR]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/Athens

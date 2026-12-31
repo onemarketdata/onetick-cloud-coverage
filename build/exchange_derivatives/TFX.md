@@ -2,6 +2,7 @@
 
 Futures and spreads with Trades, Quotes and bars from the Tokyo Financial Exchange (TFX), with history from August 2019. TFX lists yen short-term interest rate futures such as three-month Euroyen futures, plus exchange-traded FX margin (Click 365) and equity index (Click Kabu 365) contracts popular with Japanese retail traders.
 
+* MIC List: XTFF
 * Country: Japan [JP]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Tokyo

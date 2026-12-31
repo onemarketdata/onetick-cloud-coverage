@@ -2,6 +2,7 @@
 
 Trades, Quotes and Book depth from Coinbase’s US exchange, with spot history from September 2024 and futures from August 2026. Coinbase is the largest US-based cryptocurrency exchange, founded in 2012 by Brian Armstrong and Fred Ehrsam and publicly traded on Nasdaq (COIN), and is known as a major regulated spot venue offering trading and custody for a wide range of digital assets.
 
+* MIC List:
 * Country: Global [Global]
 * Mkt Hours: 00:00-24:00
 * Time Zone: UTC

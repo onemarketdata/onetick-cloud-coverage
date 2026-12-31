@@ -2,6 +2,7 @@
 
 Futures and spreads with Trades, Quotes and bars for Japanese Government Bond (JGB) futures on Osaka Exchange, Japan’s largest derivatives exchange, with history from March 2014. The 10-year JGB future is the benchmark for hedging Japanese interest rate risk.
 
+* MIC List: XOSE
 * Country: Japan [JP]
 * Mkt Hours: 08:45-15:02
 * Time Zone: Asia/Tokyo

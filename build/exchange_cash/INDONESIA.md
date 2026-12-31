@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from the Indonesia Stock Exchange (IDX), with history from May 2016, covering Indonesian equities, bonds and ETFs. Index data includes the IDX Composite (Jakarta Composite Index) and LQ45.
 
+* MIC List: XIDX
 * Country: Indonesia [ID]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Kuala_Lumpur

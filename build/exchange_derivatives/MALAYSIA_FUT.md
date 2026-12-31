@@ -2,6 +2,7 @@
 
 Futures and spreads with Trades, Quotes and bars from Bursa Malaysia Derivatives, with history from December 2009. Its crude palm oil futures (FCPO) are the global price benchmark for palm oil, and it also lists FTSE Bursa Malaysia KLCI index futures (FKLI) and interest rate futures.
 
+* MIC List: XKLS
 * Country: Malaysia [MY]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Kuala_Lumpur

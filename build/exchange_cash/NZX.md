@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from NZX, New Zealand’s stock exchange, with history from December 2014, covering the NZX Main Board, debt market and funds. Covered stocks include constituents of the S&P/NZX 50; index values are in NZX_IDX.
 
+* MIC List: XNZE
 * Country: New Zealand [NZ]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Pacific/Auckland

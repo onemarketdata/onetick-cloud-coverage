@@ -2,6 +2,7 @@
 
 Futures, options and spreads with Trades, Quotes and bars from Thailand Futures Exchange (TFEX), part of the Stock Exchange of Thailand group, with history from November 2020. Key contracts include SET50 index futures and options, single-stock futures, gold futures and USD/THB futures.
 
+* MIC List: TFEX
 * Country: Thailand [TH]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Bangkok

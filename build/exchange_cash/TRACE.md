@@ -2,6 +2,7 @@
 
 Over-the-counter bond trade reports from FINRA’s Trade Reporting and Compliance Engine (TRACE), with history from March 2026, covering corporate bonds, US Treasuries, agency debt and securitized products such as MBS, ABS and CMOs. FINRA member broker-dealers must report transactions in TRACE-eligible fixed income securities under SEC-approved rules, with corporate and agency bond trades reported within 15 minutes. Large trades are disseminated with capped sizes, such as 5MM+ for investment-grade corporate and agency bonds.
 
+* MIC List: FINR
 * Country: USA United States [US]
 * Mkt Hours: 08:00-18:30
 * Time Zone: America/New_York

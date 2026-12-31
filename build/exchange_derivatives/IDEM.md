@@ -2,6 +2,7 @@
 
 Futures and spreads with Trades, Quotes and bars from Euronext Derivatives Milan (formerly IDEM), Borsa Italiana’s derivatives market, now part of Euronext, with history from April 2011. Key contracts include FTSE MIB index futures and mini futures, single-stock futures on Italian companies, and Italian power futures.
 
+* MIC List: XDMI
 * Country: Italy [IT]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/Rome

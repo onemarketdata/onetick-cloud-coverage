@@ -2,6 +2,7 @@
 
 Trades, quotes, bars and book depth from the Madrid Stock Exchange’s SIBE electronic platform, operated by BME (Bolsas y Mercados Españoles), with history from January 2012. Coverage includes the main Spanish market, BME Growth (formerly MAB) for smaller companies, and Latibex, the euro-denominated market for Latin American stocks. Covered stocks include IBEX 35 constituents.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
 
+* MIC List: XMAD GROW XLAT MABX
 * Country: Spain [ES]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/Madrid

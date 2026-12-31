@@ -2,6 +2,7 @@
 
 Futures, options and spreads with Trades, Quotes, bars and book depth from ICE Futures Europe’s commodity markets, with history from November 2009. It is home to Brent crude futures, the global oil benchmark, plus gasoil, UK natural gas (NBP), London cocoa, robusta coffee, white sugar and EU emissions futures.
 
+* MIC List: IFEU IFLX
 * Country: UK United Kindom [GB]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/London

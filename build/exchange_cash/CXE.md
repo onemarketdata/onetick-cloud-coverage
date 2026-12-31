@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from Cboe CXE (formerly Chi-X Europe), with history from January 2009. It is one of Cboe’s two pan-European order books, with lit, dark and off-book segments plus Cboe Large in Scale (LIS) block trading, and trades equities and ETFs across many European markets. Covered stocks include constituents of the FTSE 100, DAX, CAC 40 and EURO STOXX 50.
 
+* MIC List: CHIX CHID CHIO LISX
 * Country: Austria Belgium Switzerland Czechia Germany Denmark Spain Finland France UK United Kindom Greece Hungary Ireland Iceland Italy Luxembourg Netherlands Norway Poland Portugal Sweden [AT BE CH CY CZ DE DK ES FI FR GB GR HU IE IS IT NL NO PL PT SE]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/London

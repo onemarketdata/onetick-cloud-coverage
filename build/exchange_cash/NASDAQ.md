@@ -2,6 +2,7 @@
 
 Trades, Quotes, Auction Imbalances and Book depth from the Nasdaq Stock Market, the largest of the three U.S. equities exchanges operated by Nasdaq, Inc., with history from May 2025. Nasdaq is the world’s second-largest stock exchange by market capitalization and the listing venue for many of the largest technology companies. Full L1 history for NASDAQ from the Consolidated Tape is available in the US_COMP dataset.
 
+* MIC List: XNAS XNGS XNMS XNCM
 * Country: USA United States [US]
 * Mkt Hours: 21:00-20:00
 * Time Zone: America/New_York

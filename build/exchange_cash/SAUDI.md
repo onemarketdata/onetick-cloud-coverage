@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from the Saudi Exchange (Tadawul), the largest stock exchange in the Middle East, with history from June 2014. It covers the Main Market and the Nomu parallel market, ETFs, REITs and sukuk. Covered stocks include constituents of the Tadawul All Share Index (TASI), such as Saudi Aramco.
 
+* MIC List: XSAU
 * Country: Saudi Arabia [SA]
 * Mkt Hours: 10:00-15:00
 * Time Zone: Asia/Riyadh

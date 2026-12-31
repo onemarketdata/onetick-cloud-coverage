@@ -2,6 +2,7 @@
 
 Trades, quotes, bars and book depth from the Aquis Stock Exchange (AQSE, formerly NEX Exchange), with history from November 2020. AQSE is a UK listing venue for growth companies, with its AQSE Growth Market split into the Access and Apex segments, and its trading platform also trades other UK securities.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
 
+* MIC List: AQSE AQSD AQSF AQSG AQSL AQSN AQST NEXX NEXD NEXF NEXG NEXL NEXN NEXT
 * Country: UK United Kindom [GB]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/London

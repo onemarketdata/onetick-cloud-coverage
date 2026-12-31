@@ -2,6 +2,7 @@
 
 Quotes, trades, bars and book depth from OTC Markets Group’s OTC Link ATS, an SEC-registered alternative trading system, with history from July 2018, covering about 12,000 US and international securities on the OTCQX, OTCQB, OTCID and Pink markets. It is the main source for US OTC quotes, including many ADRs and foreign ordinary shares of large non-US companies.
 
+* MIC List: OTCM
 * Country: USA United States [US]
 * Mkt Hours: 09:30-16:00
 * Time Zone: America/New_York

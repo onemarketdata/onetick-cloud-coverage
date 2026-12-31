@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from the Qatar Stock Exchange (QSE), with history from June 2016, covering Qatari equities, ETFs and bonds. Index data includes the QE Index of 20 leading Qatari companies.
 
+* MIC List: DSMD
 * Country: Qatar [QA]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Qatar

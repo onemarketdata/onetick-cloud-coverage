@@ -76,6 +76,7 @@ The following fields have Enumerations:
 |------------------|--------------------------------------|
 | E                | Extended hours (early session)       |
 | L                | Extended hours (late session)        |
+| O                | Opening auction                      |
 | T                | Trading at last price                |
 | U                | Unscheduled auction                  |
 | o                | Opening auction (extended hours)     |

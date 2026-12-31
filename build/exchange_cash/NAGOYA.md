@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from the Nagoya Stock Exchange, with history from November 2009, covering its Premier, Main and Next markets. Many companies from the Chubu industrial region are listed there, often alongside a Tokyo listing. For consolidated Japanese data, use JP_COMP.
 
+* MIC List: XNGO
 * Country: Japan [JP]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Tokyo

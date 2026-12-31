@@ -2,6 +2,7 @@
 
 Futures and spreads with Trades, Quotes, bars, book depth and real-time data from NYMEX, CME Group’s energy exchange, with history from November 2009. NYMEX lists the global benchmark WTI crude oil futures, Henry Hub natural gas, RBOB gasoline and NY Harbor ULSD (heating oil), plus platinum and palladium futures.
 
+* MIC List: XNYM
 * Country: USA United States [US]
 * Mkt Hours: 00:00-24:00
 * Time Zone: America/Chicago

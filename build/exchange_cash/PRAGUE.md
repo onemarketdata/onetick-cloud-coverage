@@ -2,6 +2,7 @@
 
 Trades, quotes, bars and book depth from the Prague Stock Exchange, the Czech Republic’s main stock exchange, with history from January 2014, covering Czech blue chips and international shares traded in Prague. Covered stocks include constituents of the PX index.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
 
+* MIC List: XPRA XPRM
 * Country: Czechia Czech Republic [CZ]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/Prague

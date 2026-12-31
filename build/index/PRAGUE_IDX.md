@@ -2,6 +2,7 @@
 
 Index values from the Prague Stock Exchange, with history from February 2018. The main index is the PX, the benchmark of the most liquid Czech blue chips, together with its total return version (PX-TR).
 
+* MIC List: XPRA
 * Country: Czechia Czech Republic [CZ]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/Prque

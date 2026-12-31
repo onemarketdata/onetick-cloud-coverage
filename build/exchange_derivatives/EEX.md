@@ -2,6 +2,7 @@
 
 Futures with Trades, Quotes and bars from the European Energy Exchange (EEX), the Leipzig-based exchange in Deutsche Börse Group, with history from August 2019. EEX is the main European venue for power futures, such as German, French and Italian baseload and peakload contracts, and also lists natural gas, EU emissions allowances and freight contracts.
 
+* MIC List: XEEE
 * Country: Germany [DE]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/Berlin

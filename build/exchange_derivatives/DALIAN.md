@@ -2,6 +2,7 @@
 
 Futures and spreads with Trades, Quotes and bars from the Dalian Commodity Exchange (DCE), with history from November 2009. DCE is the world’s largest market for iron ore futures and lists key Chinese agricultural and chemical contracts such as soybeans, soybean meal, palm oil, corn, polyethylene and coking coal.
 
+* MIC List: XDCE
 * Country: China [CN]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Hong_Kong

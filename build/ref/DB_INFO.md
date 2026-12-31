@@ -2,6 +2,7 @@
 
 Daily archive loading statistics for OneTick cloud databases, keyed on database name, with history from January 2024. Use it to check which dates have been loaded for each database.
 
+* MIC List: -
 * Country: Global [Global]
 * Mkt Hours: 00:00-24:00
 * Time Zone: UTC

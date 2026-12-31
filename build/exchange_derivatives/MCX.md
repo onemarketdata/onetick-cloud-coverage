@@ -2,6 +2,7 @@
 
 Futures, spreads and indices with Trades, Quote and bars from the Multi Commodity Exchange of India (MCX), India’s largest commodity derivatives exchange, with history from November 2009. Key contracts include rupee-denominated gold, silver, crude oil, natural gas, copper and other base metals, plus MCX’s iCOMDEX commodity indices.
 
+* MIC List: XIMC
 * Country: India [IN]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Kolkata

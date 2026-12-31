@@ -2,6 +2,7 @@
 
 FINRA US Equity short interest summary every two weeks, plus trade reports, and daily short volume through Trade Reporting Facilities.  FINRA Daily Short Sale Volume is stored in the DAY table.  This is populated daily.  Monthly Short Sale Volume is stored in the TRD and SHORT_INT tables, and is populated monthly, approximately 8 days after the month is complete.  The TRD table reports data per day, while the SHORT_INT table reports data twice per month.
 
+* MIC List: FINR FINY FINC FINN
 * Country: USA United States [US]
 * Mkt Hours: 09:30-16:00
 * Time Zone: America/New_York

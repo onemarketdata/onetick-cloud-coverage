@@ -2,6 +2,7 @@
 
 Trades, quotes, bars and book depth, with real-time data, from Euronext Oslo Børs, Norway’s stock exchange, with history from January 2012, covering Euronext Oslo Børs, Euronext Expand and Euronext Growth Oslo. Oslo is a major venue for energy, shipping and seafood companies. Covered stocks include constituents of the OBX and OSEBX.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
 
+* MIC List: XOSL XOAS MERK
 * Country: Norway [NO]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/Oslo

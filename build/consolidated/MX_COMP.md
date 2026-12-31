@@ -2,6 +2,7 @@
 
 Consolidated trades, NBBO, exchange quotes and bars for Mexican equities from the Bolsa Mexicana de Valores (BMV) and BIVA (Bolsa Institucional de Valores), with history from June 2024. It gives a single view of Mexican stocks across both of the country’s exchanges. Covered stocks include constituents of the S&P/BMV IPC.
 
+* MIC List: XMEX BIVA
 * Country: Mexico [MX]
 * Mkt Hours: 08:30-15:11
 * Time Zone: America/Mexico_City

@@ -2,6 +2,7 @@
 
 Futures, options and spreads with Trades, Quotes and bars from Osaka Exchange’s commodity derivatives market (formerly the Tokyo Commodity Exchange, TOCOM), with history from November 2009. Key contracts include gold, platinum and silver futures, rubber and other commodity contracts that moved from TOCOM to Osaka Exchange in 2020.
 
+* MIC List: XOSE XTKT
 * Country: Japan [JP]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Tokyo

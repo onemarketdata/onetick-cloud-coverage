@@ -2,6 +2,7 @@
 
 Futures and spreads with Trades, Quotes, bars, book depth and real-time data from the Chicago Board of Trade (CBOT), part of CME Group, with history from November 2009. CBOT lists the benchmark grain and oilseed futures (corn, soybeans, wheat, soybean oil and soybean meal), US Treasury note and bond futures, and E-mini Dow futures.
 
+* MIC List: XCBT
 * Country: USA United States [US]
 * Mkt Hours: 00:00-24:00
 * Time Zone: America/Chicago

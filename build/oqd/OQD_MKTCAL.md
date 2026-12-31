@@ -2,6 +2,7 @@
 
 Historical market holiday calendars and trading hours for exchanges around the world, with history from 1960. Use it to find trading days, holidays, early closes and session times for a venue, for example to build trading calendars or align data across markets.
 
+* MIC List: -
 * Country: Global [Global]
 * Mkt Hours: 00:00-24:00
 * Time Zone: UTC

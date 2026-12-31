@@ -2,6 +2,7 @@
 
 Trades, quotes, bars and book depth from Aquis Exchange UK, a pan-European MTF trading UK and European equities, with history from September 2016. Aquis is known for subscription-based pricing, where members pay according to message traffic rather than per trade, and it operates lit and dark books. It has been owned by SIX Group since July 2025. Covered stocks include constituents of the FTSE 100 and major European indices.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
 
+* MIC List: AQXE AQXA AQXD
 * Country: Austria Belgium Switzerland Czechia Germany Denmark Spain Finland France UK United Kindom Greece Hungary Ireland Iceland Italy Luxembourg Netherlands Norway Poland Portugal Sweden [AT BE CH CY CZ DE DK ES FI FR GB GR HU IE IS IT NL NO PL PT SE]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/London

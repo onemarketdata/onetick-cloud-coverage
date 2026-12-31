@@ -2,6 +2,7 @@
 
 Futures, options and spreads from the Taiwan Futures Exchange (TAIFEX), with history from March 2026. Established in 1998, TAIFEX is Taiwan’s derivatives exchange; its flagship TAIEX options (TXO) are among the world’s most heavily traded equity index options, alongside TAIEX futures (TX) and mini and micro TAIEX futures (MTX, TMF). It also lists equity options and futures and government bond futures.
 
+* MIC List: XTAF
 * Country: Taiwan [TW]
 * Mkt Hours: 15:00-13:45
 * Time Zone: Asia/Taipei

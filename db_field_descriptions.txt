@@ -579,6 +579,7 @@ SSR_FILING_PRICE	IND	Price at which short selling orders will participate in an 
 STANDARD_MKT_SIZE	STAT	Standard Market Size used to calculate the volume-weighted spread (VW_BID_SMS, VW_ASK_SMS)
 STAT_INCLUSION_FLAG	TRD	"Y" - Trade counts towards price stats, "N" - Trade should be excluded from price stats
 STATIC_PRICE_BAND	STAT, LULD	Maximum price movement over the whole trading session
+STATIC_REF_PRICE	LULD	Reference price based on which the static high/low limit prices are calculated
 STOP_LOSS_FLAG	PRL_FULL	"Y" - Stop order, "N" - Not a stop order
 STOP_PRICE	PRL_FULL	Stop price; price limit at which a dormant stop order is activated and injected into the active order book
 STOP_STOCK	TRD, TRD_TCA	"Y" - Stopped stock trade, "N" - Not a stopped stock trade, "" - Not applicable

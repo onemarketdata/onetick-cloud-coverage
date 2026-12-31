@@ -2,6 +2,7 @@
 
 Futures, options and spreads with Trades, Quotes and bars from MIAX Futures (formerly the Minneapolis Grain Exchange, MGEX), with history from June 2025. Its main contract is Hard Red Spring Wheat futures and options, the benchmark for the high-protein wheat grown in the northern US and Canada.
 
+* MIC List: XMGE
 * Country: USA United States [US]
 * Mkt Hours: 17:00-14:20
 * Time Zone: America/New_York

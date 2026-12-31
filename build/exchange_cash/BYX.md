@@ -2,6 +2,7 @@
 
 Trades, Quotes, Auction Imbalances and Book depth from Cboe BYX, one of Cboe Global Markets’ four US equities exchanges, with history from May 2025. BYX runs its own order book for NMS securities and is known for its inverted (taker-maker) pricing model, which charges a fee for providing liquidity and pays a rebate for removing it, attracting order flow that wants queue priority. Full L1 history for Cboe BYX from the Consolidated Tape is available in the US_COMP dataset.
 
+* MIC List: BATY
 * Country: USA United States [US]
 * Mkt Hours: 09:30-16:00
 * Time Zone: America/New_York

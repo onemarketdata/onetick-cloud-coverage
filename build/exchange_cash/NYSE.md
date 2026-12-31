@@ -2,6 +2,7 @@
 
 Trades, Quotes, Auction Imbalances and Book depth from the New York Stock Exchange (NYSE), with history from May 2025. Owned by Intercontinental Exchange (ICE) and located on Wall Street in New York City, the NYSE is the world’s largest stock exchange by market capitalization of its listed companies and the primary listing venue for many of the largest US and global companies. Full L1 history for NYSE from the Consolidated Tape is available in the US_COMP dataset.
 
+* MIC List: XNYS
 * Country: USA United States [US]
 * Mkt Hours: 09:30-16:00
 * Time Zone: America/New_York

@@ -2,6 +2,7 @@
 
 A sample of the LSE database covering a subset of London Stock Exchange UK-market symbols (Main Market and AIM), between January 2, 2024 and March 31, 2024. Unlike most samples it includes book depth as well as trades, quotes and bars, so you can test order book analytics on UK stocks. The full database covers constituents of the FTSE 100, FTSE 250 and FTSE All-Share.
 
+* MIC List: XLON AIMX XLOM ECHO ECEU XPOL XPAL LIQF LEUF
 * Country: UK United Kindom [GB]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/London

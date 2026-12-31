@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from the Taipei Exchange (TPEx), Taiwan’s over-the-counter market, with history from June 2016. TPEx lists many small- and mid-cap technology companies as well as bonds and ETFs. Index data includes the TPEx Index.   A consolidated tape for both Taiwanese equity markets is provided in the TW_COMP dataset.
 
+* MIC List: ROCO
 * Country: Taiwan [TW]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Taipei

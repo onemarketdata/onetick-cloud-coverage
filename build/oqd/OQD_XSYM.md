@@ -2,6 +2,7 @@
 
 Symbology cross-reference that maps symbols in other symbologies, such as a ticker or ISIN, to OneTick’s OID instrument identifier, with history from 1960. Because mappings are dated, you can resolve a symbol as of a given date, which matters when tickers are reused or companies change symbols.
 
+* MIC List: -
 * Country: Global [Global]
 * Mkt Hours: 00:00-24:00
 * Time Zone: UTC

@@ -2,6 +2,7 @@
 
 Index values from Hang Seng Indexes, with history from February 2017. Key indices include the Hang Seng Index (HSI), Hang Seng China Enterprises Index (HSCEI) and Hang Seng TECH Index, the main benchmarks for Hong Kong and China-related stocks listed in Hong Kong.
 
+* MIC List: XHKG
 * Country: Hong Kong SAR China [HK]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Hong_Kong

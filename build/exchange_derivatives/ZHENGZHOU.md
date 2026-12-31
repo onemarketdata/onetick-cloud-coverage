@@ -2,6 +2,7 @@
 
 Futures, options and spreads with Trades, Quotes and bars from the Zhengzhou Commodity Exchange (ZCE), with history from May 2016. ZCE lists China’s main contracts for cotton, sugar, apples, rapeseed products, PTA, methanol, glass and soda ash.
 
+* MIC List: XZCE
 * Country: China [CN]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Hong_Kong

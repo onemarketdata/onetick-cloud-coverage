@@ -2,6 +2,7 @@
 
 A real-time replay of consolidated US equity trades and quotes from the SIP, published as if live so you can test intraday queries and complex event processing (CEP) / streaming subscriptions without a live feed. Data covers all US equity exchanges and FINRA trade reporting facilities and appears for the current day.
 
+* MIC List: XNYS XNAS XNGS XNMS XNCM ARCX XASE BATS BATY EDGA EDGX CBSX IEXG XBOS XCHI XCIS XISE XPSX LTSE MEMX EPRL FINR XADF FINY FINC FINN
 * Country: USA United States [US]
 * Mkt Hours: 09:30-16:00
 * Time Zone: America/New_York

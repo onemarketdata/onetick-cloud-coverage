@@ -2,6 +2,7 @@
 
 Futures, options and spreads with Trades, Quotes and bars from the Dubai Gold & Commodities Exchange (DGCX), with history from July 2019. DGCX lists gold, silver and other precious metals contracts, currency futures (especially the Indian rupee), and single stock futures on Indian and international companies.
 
+* MIC List: DGCX
 * Country: UAE [AE]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Dubai

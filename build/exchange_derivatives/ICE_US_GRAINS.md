@@ -2,6 +2,7 @@
 
 Futures, options and spreads with Trades, Quotes, bars and book depth for ICE Futures US Canadian grain contracts, with history from May 2019. The main contract is canola futures, the global benchmark for canola (rapeseed) prices.
 
+* MIC List: IFUS
 * Country: USA United States [US]
 * Mkt Hours: 00:00-24:00
 * Time Zone: America/New_York

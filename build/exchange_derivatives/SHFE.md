@@ -2,6 +2,7 @@
 
 Futures and options with Trades, Quotes and bars from the Shanghai Futures Exchange (SHFE), one of China’s main futures exchanges, with history from October 2015. SHFE lists China’s benchmark contracts for copper, aluminium, zinc, nickel, gold, silver, steel rebar, natural rubber and fuel oil.
 
+* MIC List: XSGE
 * Country: China [CN]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Hong_Kong

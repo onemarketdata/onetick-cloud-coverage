@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from the KOSDAQ market of the Korea Exchange, Korea’s market for growth, technology and small- and mid-cap companies, with history from May 2008. Index data includes the KOSDAQ Composite and KOSDAQ 150.  A consolidated tape for both Korean equity markets is provided in the KR_COMP dataset.
 
+* MIC List: XKOS
 * Country: Korea [KR]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Seoul

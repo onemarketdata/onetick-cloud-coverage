@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from the Tokyo Stock Exchange (TSE), Japan’s main stock exchange and part of Japan Exchange Group, with history from October 2008, plus the separate regional Fukuoka and Sapporo exchanges. Since April 2022 TSE equities have been listed on the Prime, Standard and Growth markets, alongside the TOKYO PRO Market for professional investors. Main benchmarks are TOPIX, calculated by TSE, and the Nikkei 225.
 
+* MIC List: XJPX XTKS XJAS XTAM XFKA XSAP
 * Country: Japan [JP]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Tokyo

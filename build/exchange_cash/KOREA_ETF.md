@@ -2,6 +2,7 @@
 
 Trades, quotes and bars for exchange-traded funds (ETFs) and exchange-traded notes (ETNs) listed on the Korea Exchange, with history from October 2016. Korea has one of Asia’s most active ETF markets, including leveraged and inverse ETFs on the KOSPI 200 and KOSDAQ 150.  A consolidated tape for both Korean equity markets is provided in the KR_COMP dataset.
 
+* MIC List: XKRX
 * Country: Korea [KR]
 * Mkt Hours: 09:00-15:30
 * Time Zone: Asia/Seoul

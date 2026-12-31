@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from the Abu Dhabi Securities Exchange (ADX), with history from June 2016, covering equities, bonds, ETFs and futures of UAE companies. Index data is included, such as the FTSE ADX General Index (FADGI), the main benchmark for Abu Dhabi-listed stocks.
 
+* MIC List: XADS
 * Country: UAE [AE]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Dubai

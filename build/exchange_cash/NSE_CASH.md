@@ -2,6 +2,7 @@
 
 Trades, quotes, bars and book depth from the National Stock Exchange of India (NSE) equity market, India’s largest stock exchange by turnover, with history from January 2012. Index data includes the NIFTY 50 and other NIFTY indices.
 
+* MIC List: XNSE
 * Country: India [IN]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Kolkata

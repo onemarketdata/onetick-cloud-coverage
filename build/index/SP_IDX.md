@@ -2,6 +2,7 @@
 
 Index values for S&P indices from S&P Dow Jones Indices, with history from January 2020. Key indices include the S&P 500, S&P MidCap 400, S&P SmallCap 600 and S&P Composite 1500, plus the S&P 500 sector indices.
 
+* MIC List: -
 * Country: USA United States [US]
 * Mkt Hours: 09:30-16:00
 * Time Zone: America/New_York

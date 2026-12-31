@@ -2,6 +2,7 @@
 
 A sample of the US_COMP consolidated tape database covering a 500 symbol subset from the US SIP (CTA and UTP), consolidated across all US equity exchanges and FINRA trade reporting facilities, between January 2, 2024 and March 31, 2024. It includes trades, quotes, NBBO and bars for NMS stocks and ETFs, excluding OTC securities.  The full subscribed dataset has history from 1993.
 
+* MIC List: XNYS XNAS XNGS XNMS XNCM ARCX XASE BATS BATY EDGA EDGX CBSX IEXG XBOS XCHI XCIS XISE XPSX LTSE MEMX EPRL FINR XADF FINY FINC FINN
 * Country: USA United States [US]
 * Mkt Hours: 09:30-16:00
 * Time Zone: America/New_York

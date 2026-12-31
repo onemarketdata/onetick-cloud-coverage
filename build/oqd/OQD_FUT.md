@@ -2,6 +2,7 @@
 
 Daily price history for global futures, with history from January 2016. It provides a compact end-of-day view of futures contracts across exchanges, useful for building continuous contracts and term structures without processing tick data.
 
+* MIC List: -
 * Country: Global [Global]
 * Mkt Hours: 00:00-24:00
 * Time Zone: UTC

@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from Bursa Malaysia’s securities market, with history from November 2008, covering the Main and ACE markets, including many Sharia-compliant securities. Covered stocks include constituents of the FTSE Bursa Malaysia KLCI.
 
+* MIC List: XKLS MESQ
 * Country: Malaysia [MY]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Kuala_Lumpur

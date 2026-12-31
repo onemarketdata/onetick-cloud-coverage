@@ -2,6 +2,7 @@
 
 Index values from the ICE Global Index Feed, with history from February 2017. It brings together indices calculated by ICE and third parties, including the US Dollar Index (DXY), ICE fixed income indices and NYSE indices such as the NYSE Composite.
 
+* MIC List: -
 * Country: Global [Global]
 * Mkt Hours: 00:00-24:00
 * Time Zone: UTC

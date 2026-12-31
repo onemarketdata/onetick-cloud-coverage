@@ -2,6 +2,7 @@
 
 Index values for Spanish indices from Bolsas y Mercados Espanoles (BME), with history from February 2017.  BME, calculates over 240 indices for Spain, covering a broad range of investment classes (equities, fixed income and derivatives).
 
+* MIC List: -
 * Country: Spain [ES]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/Madrid

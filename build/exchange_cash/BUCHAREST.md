@@ -2,6 +2,7 @@
 
 Trades and quotes from the Bucharest Stock Exchange (BVB), Romania’s stock exchange, with history from December 2014, covering its regulated market and alternative trading system. Index data is included, such as the BET index of the most traded Romanian companies.
 
+* MIC List: XBSE XCAN
 * Country: Romania [RO]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/Bucharest

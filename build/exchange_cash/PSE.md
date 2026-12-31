@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from the Philippine Stock Exchange (PSE), with history from December 2009, covering Philippine stocks, ETFs and REITs. Covered stocks include constituents of the PSE Composite Index (PSEi).
 
+* MIC List: XPHS
 * Country: Philippines [PH]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Manila

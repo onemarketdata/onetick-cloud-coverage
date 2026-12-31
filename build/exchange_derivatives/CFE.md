@@ -2,6 +2,7 @@
 
 Futures, options and spreads with Trades, Quotes, bars and real-time data from Cboe Futures Exchange (CFE), with history from June 2012. CFE is best known for VIX and Mini VIX futures, which trade the market’s expectation of 30-day S&P 500 volatility, and also lists other volatility and index products.
 
+* MIC List: XCBF
 * Country: USA United States [US]
 * Mkt Hours: 00:00-24:00
 * Time Zone: America/Chicago

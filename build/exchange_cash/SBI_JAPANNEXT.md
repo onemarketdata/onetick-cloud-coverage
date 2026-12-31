@@ -2,6 +2,7 @@
 
 Trades, quotes, bars and book depth from Japannext’s J-Market, a proprietary trading system (PTS) for Japanese equities, with history from March 2014. Japannext is one of Japan’s main alternatives to the Tokyo Stock Exchange, often offering finer price increments for TSE-listed stocks. Covered stocks include Nikkei 225 and TOPIX constituents.
 
+* MIC List: SBIJ
 * Country: Japan [JP]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Tokyo

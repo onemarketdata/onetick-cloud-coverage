@@ -2,6 +2,7 @@
 
 Futures, options and spreads with Trades, Quotes, bars, book depth and real-time data from ICE Futures Europe’s financial markets, with history from September 2014. Key contracts are short-term interest rate (STIR) futures and options such as SONIA and Euribor, long gilt futures, and FTSE 100 and MSCI index futures.
 
+* MIC List: IFLL IFLO
 * Country: UK United Kindom [GB]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/London

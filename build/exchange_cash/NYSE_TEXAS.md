@@ -2,6 +2,7 @@
 
 Trades, Quotes and Book depth from NYSE Texas, with history from May 2025. NYSE Texas is a fully electronic equities exchange headquartered in Dallas, part of the New York Stock Exchange group owned by Intercontinental Exchange (ICE). Launched in 2025 by reincorporating and rebranding NYSE Chicago, it provides a dedicated listing and trading venue for companies in Texas and the Southwest. Full L1 history for NYSE Texas from the Consolidated Tape is available in the US_COMP dataset.
 
+* MIC List: XCHI
 * Country: USA United States [US]
 * Mkt Hours: 09:30-16:00
 * Time Zone: America/New_York

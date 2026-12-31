@@ -2,6 +2,7 @@
 
 Futures, options and spreads from the SGX-NZX dairy derivatives market, with history from March 2026. Contracts are cash-settled against Global Dairy Trade (GDT) auction prices for products such as whole milk powder, skim milk powder, butter and anhydrous milk fat, plus NZ milk price futures, and are used to hedge global dairy prices.
 
+* MIC List: XSCE
 * Country: New Zealand [NZ]
 * Mkt Hours: 07:25-18:00
 * Time Zone: Asia/Singapore

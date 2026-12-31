@@ -2,6 +2,7 @@
 
 Trades, Quotes and Book depth from the Canadian Securities Exchange (CSE), Canada’s third listing exchange, with history from May 2017. CSE focuses on emerging and small-cap companies, including many junior mining, technology, cannabis and crypto issuers, and this database covers trading in CSE-listed securities. For CSE’s other books see PURE and CSE2.   A consolidated tape for all Canadian equity markets is provided in the CA_COMP dataset.
 
+* MIC List: XCNQ
 * Country: Canada [CA]
 * Mkt Hours: 09:00-16:00
 * Time Zone: America/Toronto

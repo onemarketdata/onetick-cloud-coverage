@@ -2,6 +2,7 @@
 
 Futures and spreads with Trades, Quotes, bars, book depth and real-time data from COMEX, CME Group’s metals exchange, with history from November 2009. COMEX gold, silver and copper futures (including micro contracts) are global benchmarks for metals pricing.
 
+* MIC List: XCEC
 * Country: USA United States [US]
 * Mkt Hours: 00:00-24:00
 * Time Zone: America/Chicago

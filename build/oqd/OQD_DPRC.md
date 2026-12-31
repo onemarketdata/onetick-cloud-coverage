@@ -2,6 +2,7 @@
 
 Daily price history for global equities, with history from January 1968, including daily open, high, low, close and volume. Combined with OQD_CACT you can build split- and dividend-adjusted price histories, and it can be joined with the OQD security master and symbology databases.
 
+* MIC List: -
 * Country: Global [Global]
 * Mkt Hours: 00:00-24:00
 * Time Zone: UTC

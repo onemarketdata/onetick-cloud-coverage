@@ -2,6 +2,7 @@
 
 Futures, options and spreads with Trades, Quotes, bars and book depth from Nasdaq’s Nordic derivatives markets, with history from January 2017. Key contracts include OMX Stockholm 30 index futures and options, single-stock options and futures on Nordic companies, and Nordic interest rate derivatives.
 
+* MIC List: SEED DKED FIED NOED PNED
 * Country: Sweden Denmark Finland [SE DK FI]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/Stockholm

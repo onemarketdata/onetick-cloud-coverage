@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from Germany’s regional exchanges in Berlin, Munich, Düsseldorf, Hamburg and Hanover, with history from January 2017. These venues are popular with retail investors and use market makers to quote a very wide range of German and international shares, bonds and funds, often outside Xetra hours. Use them with XETRA and FRANKFURT for a full view of German trading in stocks such as DAX constituents.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
 
+* MIC List: XBER XDUS XHAM XHAN XMUN BERA BERB BERC DUSA DUSB HAMA HAMB HANA HANB MUNA MUNB
 * Country: Germany [DE]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/Berlin

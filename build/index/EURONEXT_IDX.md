@@ -2,6 +2,7 @@
 
 Index values from Euronext, with history from January 2017. Key indices include the CAC 40 and SBF 120 (Paris), AEX and AMX (Amsterdam), BEL 20 (Brussels), PSI (Lisbon), OBX (Oslo) and ISEQ 20 (Dublin), plus Euronext’s sector and ESG indices.
 
+* MIC List: XPAR XAMS XBRU XLIS XOSL XDUB
 * Country: France Netherlands Belgium Portugal Norway Ireland [FR NL BE PT NO IE]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/Paris

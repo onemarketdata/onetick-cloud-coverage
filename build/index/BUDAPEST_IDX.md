@@ -2,6 +2,7 @@
 
 Index values from the Budapest Stock Exchange, with history from February 2017. Indices include the BUX, Hungary’s blue-chip benchmark, the BUMIX for mid and small caps, and the CETOP index of Central European blue chips.
 
+* MIC List: XBUD
 * Country: Hungary [HU]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/Budapest

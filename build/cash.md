@@ -81,6 +81,7 @@ It covers:
 * `NYSE_TEXAS` - NYSE Texas
 * `NZX` - New Zealand Exchange (NZX)
 * `OMEGA` - Omega ATS
+* `ODX` - Osaka Digital Exchange (ODX)
 * `OSLO` - Euronext Oslo - Equities
 * `OTCM` - OTC Markets (US OTC Quotes)
 * `PRAGUE` - Prague Stock Exchange

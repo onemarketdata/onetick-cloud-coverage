@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from the Singapore Exchange (SGX) securities market, with history from July 2014, covering the Mainboard and Catalist as well as ETFs, REITs and bonds. Covered stocks include constituents of the Straits Times Index (STI); index values are in ST_IDX.
 
+* MIC List: XSES XSCA
 * Country: Singapore [SG]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Singapore

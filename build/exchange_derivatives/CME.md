@@ -2,6 +2,7 @@
 
 Futures, options and spreads with Trades, Qutoes, bars and market-by-order (MBO) book depth from CME Group’s exchanges, CME, CBOT, NYMEX and COMEX, all traded on the CME Globex platform, with history from March 2019. Products span agriculture, energy, metals, interest rates, equity indices, FX and cryptocurrencies. It also covers Minneapolis hard red spring wheat contracts from MGEX (now MIAX Futures), which traded on CME Globex until 2025. This database includes MBO book depth and additional fields that are not available in the other CME databases.
 
+* MIC List: XCME XCBT XNYM XCEC XMGE
 * Country: USA United States [US]
 * Mkt Hours: 00:00-24:00
 * Time Zone: America/Chicago

@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from the Ho Chi Minh Stock Exchange (HOSE), Vietnam’s largest stock exchange, with history from August 2011. It lists just over 400 companies and trades stocks, closed-end fund certificates, ETFs, covered warrants and bonds. Index data is included, covering the VN-Index, which tracks all HOSE-listed stocks, and the VN30 of the 30 largest companies.
 
+* MIC List: XSTC
 * Country: Vietnam [VN]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Ho_Chi_Minh

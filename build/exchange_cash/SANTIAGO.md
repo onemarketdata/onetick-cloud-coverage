@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from the Santiago Stock Exchange (Bolsa de Comercio de Santiago), Chile’s main exchange, with equities from November 2008 and indices from August 2021. Index data includes the IPSA, Chile’s main equity benchmark, which has been calculated by MSCI as the MSCI IPSA since September 2026 after being run by S&P Dow Jones Indices. The exchange is now part of the nuam regional exchange group with the Lima and Colombia exchanges.
 
+* MIC List: XSGO
 * Country: Chile [CL]
 * Mkt Hours: 08:00-17:00
 * Time Zone: America/Santiago

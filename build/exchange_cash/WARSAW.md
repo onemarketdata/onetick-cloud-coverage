@@ -2,6 +2,7 @@
 
 Trades, quotes, bars and book depth from the Warsaw Stock Exchange (GPW), the largest exchange in Central and Eastern Europe, with history from February 2014, covering the main market, NewConnect for smaller companies and Catalyst bonds. Covered stocks include constituents of the WIG20, mWIG40 and WIG.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
 
+* MIC List: XWAR XGLO XNCO WETP WIPO WBON WMTF
 * Country: Poland [PL]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/Warsaw

@@ -2,6 +2,7 @@
 
 Spot prices for precious metals, specifically gold (XAU) and silver (XAG), with history from February 2014. It complements the futures data in COMEX and TDI_FUT and the currency data in GLOBAL_FX, for example to compare spot and futures prices.
 
+* MIC List: -
 * Country: Global [Global]
 * Mkt Hours: 00:00-24:00
 * Time Zone: UTC

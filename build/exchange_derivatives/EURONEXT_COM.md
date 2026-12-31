@@ -2,6 +2,7 @@
 
 Futures, options and spreads with Trades, Quotes and bars from Euronext’s commodity derivatives market (formerly MATIF), with futures from January 2011 and options from January 2025. Euronext’s milling wheat future is the European benchmark for wheat prices, and the market also lists rapeseed and corn contracts.
 
+* MIC List: XMAT XECO XEUC
 * Country: France Netherlands [FR NL]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/Paris

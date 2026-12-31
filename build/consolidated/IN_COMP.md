@@ -2,6 +2,7 @@
 
 Consolidated trades, NBBO, exchange quotes and bars for Indian equities from the National Stock Exchange of India (NSE) and BSE, including the BSE SME platform, with history from January 2012. It lets you analyse Indian stocks across both major exchanges in one database. Covered stocks include constituents of the NIFTY 50 and BSE SENSEX.
 
+* MIC List: XNSE XBOM BSME
 * Country: India [IN]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Kolkata

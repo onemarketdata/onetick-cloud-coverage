@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from the Egyptian Exchange (EGX), with history from June 2016, covering Egyptian equities and bonds on the main market and Nilex, its market for small and medium enterprises. Covered stocks include constituents of the EGX30, Egypt’s main equity benchmark.
 
+* MIC List: XCAI NILX
 * Country: Egypt [EG]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Africa/Cairo

@@ -2,6 +2,7 @@
 
 Futures, options and spreads with Trades, Quotes, bars and book depth from ICE Endex, with history from June 2021. ICE Endex is continental Europe’s leading energy exchange and hosts Dutch TTF natural gas futures, the benchmark for European gas prices, along with other European gas hubs, power and emissions contracts.
 
+* MIC List: NDEX
 * Country: Netherlands [NL]
 * Mkt Hours: 06:00-16:00
 * Time Zone: Europe/Amsterdam

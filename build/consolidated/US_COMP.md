@@ -2,6 +2,7 @@
 
 Consolidated trades, NBBO and exchange quotes, plus bars for US stocks and ETFs from the US SIPs (CTA and UTP), covering all US equity exchanges, including newer venues such as 24X National Exchange and the Texas Stock Exchange, plus FINRA trade reporting facilities. History is available from January 1993 and data is also available in real time. OTC-traded securities are excluded, and are found in the US_OTC dataset.
 
+* MIC List: XNYS XNAS XNGS XNMS XNCM ARCX XASE BATS BATY EDGA EDGX CBSX IEXG XBOS XCHI XCIS XISE XPSX LTSE MEMX EPRL 24EQ TXSE FINR XADF FINY FINC FINN
 * Country: USA United States [US]
 * Mkt Hours: 21:00-20:00
 * Time Zone: America/New_York

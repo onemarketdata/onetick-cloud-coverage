@@ -2,6 +2,7 @@
 
 Trades, Quotes and Book depth from Nextrade (NXT), South Korea’s first licensed alternative trading system, which launched in March 2025 to compete with the Korea Exchange, with history from September 2026. NXT offers pre-market and after-market sessions outside regular Korea Exchange hours and trades KOSPI- and KOSDAQ-listed stocks.  A consolidated tape for both Korean equity markets is provided in the KR_COMP dataset.
 
+* MIC List: NXTE
 * Country: Korea [KR]
 * Mkt Hours: 09:00-15:20
 * Time Zone: Asia/Seoul

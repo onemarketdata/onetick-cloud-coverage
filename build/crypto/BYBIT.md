@@ -2,6 +2,7 @@
 
 Trades, Quotes and Book depth from Bybit, the second-largest cryptocurrency exchange by volume, with spot and futures from August 2024 and options from September 2026. Bybit is especially active in USDT perpetual contracts and also offers staking and P2P trading.
 
+* MIC List:
 * Country: Global [Global]
 * Mkt Hours: 00:00-24:00
 * Time Zone: UTC

@@ -2,6 +2,7 @@
 
 Futures and spreads with Trades, Quotes and bars for SGX FX futures, with history from September 2014. SGX is one of Asia’s largest FX futures exchanges, with key contracts in USD/CNH, INR/USD and other Asian currency pairs.
 
+* MIC List: XSES XSIM
 * Country: Singapore [SG]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Asia/Singapore

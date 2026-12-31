@@ -2,6 +2,7 @@
 
 A sample of the GLOBAL_FX database with spot, forward and non-deliverable forward (NDF) rates for major and emerging-market currency pairs, between January 1, 2024 and March 31, 2024. Bars are included. The full history is from 2008.
 
+* MIC List: -
 * Country: Global [Global]
 * Mkt Hours: 00:00-24:00
 * Time Zone: UTC

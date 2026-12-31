@@ -2,6 +2,7 @@
 
 Futures, options and spreads with bars from B3’s listed derivatives segment (formerly BM&F), with futures from December 2009 and options from January 2024. Key contracts include Ibovespa and mini-Ibovespa index futures, US dollar and mini-dollar futures, DI1 interbank rate futures and agricultural futures such as live cattle and coffee.
 
+* MIC List: BVMF
 * Country: Brazil [BR]
 * Mkt Hours: 10:00-18:15
 * Time Zone: America/Sao_Paulo

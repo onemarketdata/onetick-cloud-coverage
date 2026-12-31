@@ -2,6 +2,7 @@
 
 Trades, quotes and bars from Boerse Stuttgart, Germany’s second-largest stock exchange, with history from January 2015. Boerse Stuttgart focuses on retail investors and is best known for structured products, with its Euwax segment one of Europe’s largest exchange segments for securitized derivatives. It also trades corporate bonds and uses market makers to quote a wide range of German and international shares, ETFs and funds.  A consolidated tape for all European equity markets is provided in the EU_COMP dataset.
 
+* MIC List: XSTU STUA STUB STUC STUD STUE STUF
 * Country: Germany [DE]
 * Mkt Hours: 08:00-17:00
 * Time Zone: Europe/Berlin
